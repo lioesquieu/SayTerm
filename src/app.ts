@@ -11,6 +11,7 @@ import {
   normalizedKey, ImportCheck,
 } from "./importer";
 import { speakTextToPhonetic } from "./phonetic";
+import { applySpeakOverrides } from "./pronunciation";
 import { esc, toast, confirmDialog } from "./ui";
 import {
   openTermDialog, openBulkDialog, openImportDialog, openSettingsDialog, ImportOutcome,
@@ -428,7 +429,7 @@ function renderPlaybar(): void {
 // ---------------------------------------------------------------------------
 
 async function speakTerm(term: Term, slow: boolean) {
-  const result = await speak(term.speakText, {
+  const result = await speak(applySpeakOverrides(term.speakText), {
     voiceURI: state.data.settings.voiceURI,
     rate: slow ? state.data.settings.slowRate : state.data.settings.rate,
   });
@@ -486,7 +487,7 @@ function startSequence(): void {
 const speakInSequence = async (id: string) => {
   const term = state.data.terms.find((t) => t.id === id);
   if (!term) return { completed: true, error: null };
-  const result = await speak(term.speakText, {
+  const result = await speak(applySpeakOverrides(term.speakText), {
     voiceURI: state.data.settings.voiceURI,
     rate: state.data.settings.rate,
   });

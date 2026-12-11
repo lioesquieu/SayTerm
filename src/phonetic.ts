@@ -4,6 +4,7 @@
  * 打包进单文件，断网可用、不发起任何网络请求。
  */
 import ipaRaw from "./data/ipa.txt?raw";
+import { ipaOverride } from "./pronunciation";
 
 const DICT = new Map<string, string>();
 for (const line of ipaRaw.split("\n")) {
@@ -36,6 +37,7 @@ export interface PhoneticResult {
  * - 连续 ≥2 个单字母视为缩写，按字母名读音（A P I → eɪ pi aɪ）
  * - 数字逐位转英文词再查（2 → two）
  * - 全部无法识别时返回 null
+ * - 覆盖表中的专有名词优先于词典
  */
 export function speakTextToPhonetic(text: string): PhoneticResult | null {
   const tokens = text
@@ -57,7 +59,8 @@ export function speakTextToPhonetic(text: string): PhoneticResult | null {
       const words = token.split("").map((d) => DICT.get(DIGIT_WORDS[Number(d)]));
       ipa = words.every(Boolean) ? words.join(" ") : undefined;
     } else {
-      ipa = DICT.get(token.toLowerCase());
+      // 专有名词优先用覆盖表（CMU 收录的读法常与圈内通行读法不同）
+      ipa = ipaOverride(token) ?? DICT.get(token.toLowerCase());
     }
     if (ipa) {
       parts.push(ipa);

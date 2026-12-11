@@ -1,6 +1,7 @@
 import { Term, TermStatus, STATUS_LABEL } from "./types";
 import { codeToSpeakText } from "./normalizer";
 import { speakTextToPhonetic } from "./phonetic";
+import { applySpeakOverrides } from "./pronunciation";
 import { BulkValidItem, ImportCheck, validateImportFile } from "./importer";
 import { confirmDialog, esc, openModal, ModalHandle, toast } from "./ui";
 
@@ -88,15 +89,20 @@ export function openTermDialog(opts: {
   // 自动音标实时预览；词典未收录的词提示可手填（专有名词如 Cocos）
   const refreshPhoneticHint = () => {
     const result = speakTextToPhonetic(speakEl.value);
+    const spoken = applySpeakOverrides(speakEl.value);
+    const spokenNote = spoken !== speakEl.value ? `实际朗读：${spoken}（专有名词读法）` : "";
+    const withNote = (text: string) => (spokenNote ? `${text} ${spokenNote}` : text);
     if (!result) {
-      phoneticHintEl.textContent = "自动音标：未识别，可手动填写。";
+      phoneticHintEl.textContent = withNote("自动音标：未识别，可手动填写。");
       phoneticEl.placeholder = "";
       return;
     }
     phoneticEl.placeholder = `/${result.value}/`;
-    phoneticHintEl.textContent = result.missing.length
-      ? `自动音标：/${result.value}/（${result.missing.join("、")} 未收录，可手动填写）`
-      : `自动音标：/${result.value}/`;
+    phoneticHintEl.textContent = withNote(
+      result.missing.length
+        ? `自动音标：/${result.value}/（${result.missing.join("、")} 未收录，可手动填写）`
+        : `自动音标：/${result.value}/`
+    );
   };
   refreshPhoneticHint();
 
