@@ -1,0 +1,69 @@
+# 术语点读库（sayterm）
+
+把代码里的英文标识符转换成可朗读的英文文本，集中管理，一键试听、慢速跟读、标记掌握状态的**私人技术术语点读库**。
+
+- 完全本地：单个 HTML 文件，双击打开，断网可用，不发起任何网络请求
+- 录入快：粘贴 `SpriteFrame`，自动建议 `sprite frame`，可手动修正
+- 听得快：正常 / 慢速播放、按筛选结果连续播放
+- 管得住：搜索、分类与状态筛选、批量录入、JSON 导入导出备份
+
+## 使用
+
+直接双击打开构建产物：
+
+```
+dist/index.html
+```
+
+## 开发
+
+```bash
+npm install
+npm run dev      # 本地开发服务器
+npm run build    # 类型检查 + 打包为单个 dist/index.html
+```
+
+技术栈：Vite + TypeScript，无前端框架；`vite-plugin-singlefile` 把 JS/CSS 内联进一个 HTML。
+
+## 数据与备份
+
+- 词条与设置保存在浏览器 `localStorage`（键：`dev-term-reader:v1`），刷新、重启不丢
+- **换电脑 / 清理浏览器前**：点「导出」得到 `术语点读词库-YYYYMMDD-HHmm.json`，在新机「导入」即可完整恢复（含掌握状态与练习次数）
+- 导入支持两种方式：
+  - 合并：按 `code` 去重，重复时保留本地版本
+  - 替换：清空当前词库后导入（二次确认）
+- 本地数据损坏时不会白屏，也不会覆盖原始数据：页面会提示，可导出原始内容或重置
+- `samples/示例导入文件.json` 可直接导入体验
+
+## 发音
+
+使用浏览器本地 Web Speech API（`speechSynthesis`），在「设置」中选择英语语音、正常 / 慢速语速和连续播放的词间停顿。
+
+- 发音为本地合成音，仅供参考；品牌名与引擎名以人工确认为准
+- 浏览器没有英语语音时页面会提示排查方法（macOS：系统设置 → 辅助功能 → 朗读内容 → 系统声音）
+- 正常速度播放完成会累计练习次数；慢速播放不计数
+
+## 批量录入格式
+
+每行一条，`|` 或 Tab 分隔：`code | speakText | meaning | category`，`speakText` 留空则自动生成。
+
+```text
+SpriteFrame | sprite frame | 精灵帧 | Cocos 渲染
+RigidBody2D | rigid body two D | 二维刚体 | 物理
+```
+
+## 目录结构
+
+```
+src/
+  types.ts       数据模型与常量
+  normalizer.ts  代码写法 → 朗读文本
+  store.ts       本地存储、校验、损坏恢复
+  speech.ts      语音列表、播放、连续播放状态机
+  importer.ts    批量文本解析、JSON 校验、合并/替换、导出
+  seed.ts        内置示例词
+  dialogs.ts     新增/编辑、批量添加、导入、设置对话框
+  app.ts         状态、渲染与事件
+  ui.ts          转义、toast、模态框
+  styles.css     样式（无外部字体/CDN）
+```

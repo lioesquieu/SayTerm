@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-10T12:00:00.000Z",
+  "terms": [
+    {
+      "id": "sample_01",
+      "code": "Promise",
+      "speakText": "promise",
+      "meaning": "期约",
+      "category": "TypeScript",
+      "note": "重音在第一音节",
+      "status": "learning",
+      "reviewCount": 2,
+      "lastPracticedAt": "2026-12-09T10:00:00.000Z",
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-09T10:00:00.000Z"
+    },
+    {
+      "id": "sample_02",
+      "code": "AsyncAwait",
+      "speakText": "async await",
+      "meaning": "异步等待",
+      "category": "TypeScript",
+      "note": "",
+      "status": "new",
+      "reviewCount": 0,
+      "lastPracticedAt": null,
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "sample_03",
+      "code": "Generic",
+      "speakText": "generic",
+      "meaning": "泛型",
+      "category": "TypeScript",
+      "note": "读 juh-NEH-rik，不是 JEN-er-ik",
+      "status": "new",
+      "reviewCount": 0,
+      "lastPracticedAt": null,
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "sample_04",
+      "code": "Decorator",
+      "speakText": "decorator",
+      "meaning": "装饰器",
+      "category": "TypeScript",
+      "note": "",
+      "status": "mastered",
+      "reviewCount": 5,
+      "lastPracticedAt": "2026-12-08T10:00:00.000Z",
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "id": "sample_05",
+      "code": "ViewModel",
+      "speakText": "view model",
+      "meaning": "视图模型",
+      "category": "架构",
+      "note": "",
+      "status": "new",
+      "reviewCount": 0,
+      "lastPracticedAt": null,
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "sample_06",
+      "code": "Repository",
+      "speakText": "repository",
+      "meaning": "仓储",
+      "category": "架构",
+      "note": "",
+      "status": "new",
+      "reviewCount": 0,
+      "lastPracticedAt": null,
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "sample_07",
+      "code": "LRUCache",
+      "speakText": "L R U cache",
+      "meaning": "最近最少使用缓存",
+      "category": "数据结构",
+      "note": "cache 读 cash，不是 cash-ay",
+      "status": "learning",
+      "reviewCount": 1,
+      "lastPracticedAt": "2026-12-05T10:00:00.000Z",
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "id": "sample_08",
+      "code": "Reconciliation",
+      "speakText": "reconciliation",
+      "meaning": "协调 / diff 过程",
+      "category": "框架",
+      "note": "",
+      "status": "new",
+      "reviewCount": 0,
+      "lastPracticedAt": null,
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "voiceURI": "",
+    "rate": 0.9,
+    "slowRate": 0.6,
+    "pauseBetweenTerms": 0.8
+  }
+}
