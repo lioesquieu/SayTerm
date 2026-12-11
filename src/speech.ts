@@ -7,19 +7,57 @@ export function isSpeechSupported(): boolean {
   return typeof window !== "undefined" && "speechSynthesis" in window;
 }
 
-export function getEnglishVoices(): SpeechSynthesisVoice[] {
-  if (!isSpeechSupported()) return [];
-  return window.speechSynthesis
-    .getVoices()
-    .filter((v) => v.lang.toLowerCase().startsWith("en"));
+/**
+ * 默认语音选择策略：优先知名高质量语音，避开 macOS 特效语音——
+ * Bad News、Boing、Zarvox 这类特效语音 lang 也是 en-US 且在原始列表里排序靠前，
+ * 直接取「第一个 en-US」很容易选中它们，读英文单词会非常怪。
+ */
+const PREFERRED_VOICES = [
+  "samantha", "ava", "alex", "allison", "susan", "tom", "evan", "nicky", "zoe",
+  "google us english", "google uk english female",
+  "daniel", "karen", "moira", "tessa", "serena", "kate", "oliver", "rishi",
+];
+
+const NOVELTY_VOICES = new Set([
+  "albert", "bad news", "bahh", "bells", "boing", "bubbles", "cellos",
+  "deranged", "dr. smith", "evil", "good news", "grandma", "grandpa",
+  "hysterical", "jester", "junior", "organ", "princess", "ralph",
+  "superstar", "trinoids", "whisper", "wobble", "zarvox",
+]);
+
+function voiceScore(v: SpeechSynthesisVoice): number {
+  const name = v.name.toLowerCase();
+  const preferred = PREFERRED_VOICES.findIndex((p) => name.startsWith(p));
+  if (preferred >= 0) return preferred;
+  if (NOVELTY_VOICES.has(name)) return 1000;
+  if (name.includes("natural")) return 100;
+  // 普通语音：en-US 优先，本地语音优先（断网可用）
+  return 200 + (v.lang === "en-US" ? 0 : 50) + (v.localService ? 0 : 25);
 }
 
-/** 按 voiceURI 找语音；找不到时回退到 en-US 默认语音 */
+/** 按推荐度排序：白名单 → 自然语音 → 普通 en-US → 其他变体 → 特效语音 */
+export function sortVoices(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice[] {
+  return [...voices].sort((a, b) => voiceScore(a) - voiceScore(b));
+}
+
+export function getEnglishVoices(): SpeechSynthesisVoice[] {
+  if (!isSpeechSupported()) return [];
+  return sortVoices(
+    window.speechSynthesis
+      .getVoices()
+      .filter((v) => v.lang.toLowerCase().startsWith("en"))
+  );
+}
+
+/**
+ * 按 voiceURI 找语音；未指定或已失效时回退到推荐度最高的语音。
+ * 优先本地语音（localService），保证双击打开、断网时也能正常出声。
+ */
 export function pickVoice(voiceURI: string): SpeechSynthesisVoice | null {
   const voices = getEnglishVoices();
   return (
     voices.find((v) => v.voiceURI === voiceURI) ??
-    voices.find((v) => v.lang === "en-US") ??
+    voices.find((v) => v.localService) ??
     voices[0] ??
     null
   );

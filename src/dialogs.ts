@@ -383,7 +383,7 @@ export function openSettingsDialog(opts: {
     if (!voices.some((v) => v.voiceURI === opts.settings.voiceURI) && opts.settings.voiceURI) {
       hintEl.textContent = "之前选择的语音已不存在，已回退到默认英语语音，请重新选择。";
     } else {
-      hintEl.textContent = `共 ${voices.length} 个英语语音，默认优先 en-US。`;
+      hintEl.textContent = `共 ${voices.length} 个英语语音，已按推荐度排序；默认使用本地语音，断网也能用。`; 
     }
   };
   renderVoices();
