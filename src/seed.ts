@@ -56,6 +56,7 @@ export function buildSeedTerms(): Term[] {
 export function buildTerm(input: {
   code: string;
   speakText?: string;
+  phonetic?: string;
   meaning?: string;
   category?: string;
   note?: string;
@@ -64,10 +65,12 @@ export function buildTerm(input: {
   const now = new Date().toISOString();
   const code = input.code.trim();
   const speakText = (input.speakText ?? "").trim() || codeToSpeakText(code);
+  const phonetic = (input.phonetic ?? "").replace(/^\/+|\/+$/g, "").trim();
   return {
     id: uuid(),
     code,
     speakText,
+    ...(phonetic ? { phonetic } : {}),
     meaning: (input.meaning ?? "").trim(),
     category: (input.category ?? "").trim() || "未分类",
     note: (input.note ?? "").trim(),

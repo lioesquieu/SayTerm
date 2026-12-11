@@ -1,5 +1,6 @@
 import { Term, TermStatus, STATUS_LABEL } from "./types";
 import { codeToSpeakText } from "./normalizer";
+import { speakTextToPhonetic } from "./phonetic";
 import { BulkValidItem, ImportCheck, validateImportFile } from "./importer";
 import { confirmDialog, esc, openModal, ModalHandle, toast } from "./ui";
 
@@ -10,6 +11,7 @@ import { confirmDialog, esc, openModal, ModalHandle, toast } from "./ui";
 export interface TermInput {
   code: string;
   speakText: string;
+  phonetic: string;
   meaning: string;
   category: string;
   note: string;
@@ -40,6 +42,12 @@ export function openTermDialog(opts: {
           <label for="f-speak">朗读文本（可手动修正，修改后不再被自动覆盖）</label>
           <input id="f-speak" type="text" required spellcheck="false"
                  placeholder="如 sprite frame" value="${esc(editing?.speakText ?? "")}" />
+        </div>
+        <div class="field">
+          <label for="f-phonetic">音标（可选，留空自动生成）</label>
+          <input id="f-phonetic" type="text" spellcheck="false"
+                 value="${esc(editing?.phonetic ?? "")}" />
+          <div class="hint" id="f-phonetic-hint"></div>
         </div>
         <div class="field-row">
           <div class="field">
@@ -73,15 +81,37 @@ export function openTermDialog(opts: {
   const form = handle.dialog.querySelector("form") as HTMLFormElement;
   const codeEl = form.querySelector("#f-code") as HTMLInputElement;
   const speakEl = form.querySelector("#f-speak") as HTMLInputElement;
+  const phoneticEl = form.querySelector("#f-phonetic") as HTMLInputElement;
+  const phoneticHintEl = form.querySelector("#f-phonetic-hint") as HTMLDivElement;
   const errorEl = form.querySelector("#f-error") as HTMLDivElement;
+
+  // 自动音标实时预览；词典未收录的词提示可手填（专有名词如 Cocos）
+  const refreshPhoneticHint = () => {
+    const result = speakTextToPhonetic(speakEl.value);
+    if (!result) {
+      phoneticHintEl.textContent = "自动音标：未识别，可手动填写。";
+      phoneticEl.placeholder = "";
+      return;
+    }
+    phoneticEl.placeholder = `/${result.value}/`;
+    phoneticHintEl.textContent = result.missing.length
+      ? `自动音标：/${result.value}/（${result.missing.join("、")} 未收录，可手动填写）`
+      : `自动音标：/${result.value}/`;
+  };
+  refreshPhoneticHint();
 
   // 手动改过朗读文本后，不再被自动生成覆盖（需求 6.3）
   let speakDirty = Boolean(editing);
   codeEl.addEventListener("input", () => {
-    if (!speakDirty) speakEl.value = codeToSpeakText(codeEl.value);
+    if (!speakDirty) {
+      speakEl.value = codeToSpeakText(codeEl.value);
+      // 自动生成的朗读文本不会触发 input 事件，音标预览需手动刷新
+      refreshPhoneticHint();
+    }
   });
   speakEl.addEventListener("input", () => {
     speakDirty = true;
+    refreshPhoneticHint();
   });
 
   let playAfterSave = false;
@@ -123,6 +153,7 @@ export function openTermDialog(opts: {
     const result = opts.onSubmit({
       code,
       speakText,
+      phonetic: phoneticEl.value,
       meaning: (form.querySelector("#f-meaning") as HTMLInputElement).value,
       category: (form.querySelector("#f-category") as HTMLInputElement).value,
       note: (form.querySelector("#f-note") as HTMLInputElement).value,
@@ -314,6 +345,7 @@ export interface SettingsLike {
   rate: number;
   slowRate: number;
   pauseBetweenTerms: number;
+  showPhonetic: boolean;
 }
 
 export function openSettingsDialog(opts: {
@@ -329,6 +361,13 @@ export function openSettingsDialog(opts: {
         <label for="s-voice">英语语音</label>
         <select id="s-voice"></select>
         <div class="hint" id="s-voice-hint"></div>
+      </div>
+      <div class="field">
+        <label class="checkbox-label" for="s-phonetic">
+          <input id="s-phonetic" type="checkbox" />
+          在列表中显示音标
+        </label>
+        <div class="hint">音标来自内置发音词典，未收录的词可在编辑词条时手动填写。</div>
       </div>
       <div class="field">
         <label for="s-rate">正常语速 <span id="s-rate-val"></span></label>
@@ -358,6 +397,8 @@ export function openSettingsDialog(opts: {
   rateEl.value = String(opts.settings.rate);
   slowEl.value = String(opts.settings.slowRate);
   pauseEl.value = String(opts.settings.pauseBetweenTerms);
+  const phoneticToggle = handle.dialog.querySelector("#s-phonetic") as HTMLInputElement;
+  phoneticToggle.checked = opts.settings.showPhonetic;
   const syncLabels = () => {
     (handle.dialog.querySelector("#s-rate-val") as HTMLElement).textContent = rateEl.value;
     (handle.dialog.querySelector("#s-slow-val") as HTMLElement).textContent = slowEl.value;
@@ -399,6 +440,7 @@ export function openSettingsDialog(opts: {
   });
 
   voiceEl.addEventListener("change", () => opts.onChange({ voiceURI: voiceEl.value }));
+  phoneticToggle.addEventListener("change", () => opts.onChange({ showPhonetic: phoneticToggle.checked }));
   rateEl.addEventListener("input", syncLabels);
   slowEl.addEventListener("input", syncLabels);
   pauseEl.addEventListener("input", syncLabels);

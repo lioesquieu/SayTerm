@@ -9,6 +9,7 @@ export const DEFAULT_SETTINGS: Settings = {
   rate: 0.9,
   slowRate: 0.6,
   pauseBetweenTerms: 0.8,
+  showPhonetic: true,
 };
 
 export interface LoadResult {
@@ -34,11 +35,15 @@ export function sanitizeTerm(raw: unknown): Term | null {
   const code = r.code.trim();
   const speakText = r.speakText.trim();
   const now = new Date().toISOString();
+  // 手填音标存纯文本（去掉用户习惯输入的斜杠）
+  const phonetic =
+    typeof r.phonetic === "string" ? r.phonetic.replace(/^\/+|\/+$/g, "").trim() : "";
 
   return {
     id: isNonEmptyString(r.id) ? r.id : uuid(),
     code,
     speakText,
+    phonetic: phonetic || undefined,
     meaning: typeof r.meaning === "string" ? r.meaning.trim() : "",
     category: typeof r.category === "string" && r.category.trim() ? r.category.trim() : "未分类",
     note: typeof r.note === "string" ? r.note : "",
@@ -62,6 +67,7 @@ export function sanitizeSettings(raw: unknown): Settings {
     rate: num(r.rate, DEFAULT_SETTINGS.rate, 0.5, 1.5),
     slowRate: num(r.slowRate, DEFAULT_SETTINGS.slowRate, 0.3, 1),
     pauseBetweenTerms: num(r.pauseBetweenTerms, DEFAULT_SETTINGS.pauseBetweenTerms, 0, 5),
+    showPhonetic: typeof r.showPhonetic === "boolean" ? r.showPhonetic : DEFAULT_SETTINGS.showPhonetic,
   };
 }
 

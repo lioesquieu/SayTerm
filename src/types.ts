@@ -4,6 +4,8 @@ export interface Term {
   id: string;
   code: string;
   speakText: string;
+  /** 手填音标覆盖（不含斜杠）；为空时按 speakText 自动生成 */
+  phonetic?: string;
   meaning: string;
   category: string;
   note: string;
@@ -19,6 +21,8 @@ export interface Settings {
   rate: number;
   slowRate: number;
   pauseBetweenTerms: number;
+  /** 列表中显示音标 */
+  showPhonetic: boolean;
 }
 
 export interface AppData {

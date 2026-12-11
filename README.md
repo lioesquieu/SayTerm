@@ -5,6 +5,7 @@
 - 完全本地：单个 HTML 文件，双击打开，断网可用，不发起任何网络请求
 - 录入快：粘贴 `SpriteFrame`，自动建议 `sprite frame`，可手动修正
 - 听得快：正常 / 慢速播放、按筛选结果连续播放
+- 看得清：每个词条自动显示 IPA 音标（`/ˈspraɪt ˈfreɪm/`），专有词可手填覆盖
 - 管得住：搜索、分类与状态筛选、批量录入、JSON 导入导出备份
 
 ## 使用
@@ -21,9 +22,11 @@ dist/index.html
 npm install
 npm run dev      # 本地开发服务器
 npm run build    # 类型检查 + 打包为单个 dist/index.html
+npm run ipa      # 更新音标数据（cmu-pronouncing-dictionary → src/data/ipa.txt）
 ```
 
 技术栈：Vite + TypeScript，无前端框架；`vite-plugin-singlefile` 把 JS/CSS 内联进一个 HTML。
+音标词典一并内联，产物约 2.7MB（本地打开无网络开销）。
 
 ## 数据与备份
 
@@ -43,6 +46,14 @@ npm run build    # 类型检查 + 打包为单个 dist/index.html
 - 浏览器没有英语语音时页面会提示排查方法（macOS：系统设置 → 辅助功能 → 朗读内容 → 系统声音）
 - 正常速度播放完成会累计练习次数；慢速播放不计数
 
+## 音标
+
+- 音标数据来自 CMU 发音词典（ARPAbet 转 IPA，约 12.6 万词），构建时内联进单文件，断网可用
+- 按朗读文本逐词查表拼接：`Texture2D` → `texture two D` → `/ˈtɛkstʃɚ ˈtu ˈdi/`；缩写逐字母读字母名音（`A P I` → `/eɪ pi aɪ/`）
+- CMU 未收录的常见技术词（renderer、frustum、quaternion 等）由 `scripts/build-ipa.mjs` 的补充表提供
+- 仍查不到的词（生僻名、自造词）会显示 `?`，编辑词条时在「音标」框手填一次即可，之后优先显示手填值
+- 「设置」里可关闭列表音标显示
+
 ## 批量录入格式
 
 每行一条，`|` 或 Tab 分隔：`code | speakText | meaning | category`，`speakText` 留空则自动生成。
@@ -58,6 +69,7 @@ RigidBody2D | rigid body two D | 二维刚体 | 物理
 src/
   types.ts       数据模型与常量
   normalizer.ts  代码写法 → 朗读文本
+  phonetic.ts    朗读文本 → IPA 音标（内置 CMU 词典）
   store.ts       本地存储、校验、损坏恢复
   speech.ts      语音列表、播放、连续播放状态机
   importer.ts    批量文本解析、JSON 校验、合并/替换、导出
@@ -66,4 +78,7 @@ src/
   app.ts         状态、渲染与事件
   ui.ts          转义、toast、模态框
   styles.css     样式（无外部字体/CDN）
+  data/ipa.txt   生成的音标表（word\tIPA，勿手改）
+scripts/
+  build-ipa.mjs  CMU 词典 → IPA 数据生成脚本
 ```

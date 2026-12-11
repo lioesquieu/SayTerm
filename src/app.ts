@@ -10,6 +10,7 @@ import {
   parseBulkText, mergeTerms, buildExportJson, exportFileName, downloadText,
   normalizedKey, ImportCheck,
 } from "./importer";
+import { speakTextToPhonetic } from "./phonetic";
 import { esc, toast, confirmDialog } from "./ui";
 import {
   openTermDialog, openBulkDialog, openImportDialog, openSettingsDialog, ImportOutcome,
@@ -337,6 +338,19 @@ function getFiltered(): Term[] {
     .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
 }
 
+function phoneticHtml(term: Term): string {
+  if (!state.data.settings.showPhonetic) return "";
+  if (term.phonetic) {
+    return `<span class="phonetic" title="IPA 音标">/${esc(term.phonetic)}/</span>`;
+  }
+  const result = speakTextToPhonetic(term.speakText);
+  if (!result) return "";
+  const title = result.missing.length
+    ? `IPA 音标（${result.missing.join("、")} 未收录，可编辑补充）`
+    : "IPA 音标";
+  return `<span class="phonetic" title="${esc(title)}">/${esc(result.value)}/</span>`;
+}
+
 function renderList(): void {
   if (state.data.terms.length === 0) {
     listArea.innerHTML = `
@@ -386,6 +400,7 @@ function rowHtml(term: Term): string {
       </div>
       <div class="term-meta">
         <button type="button" class="term-speak" data-action="toggle" title="点击播放">读作：${esc(term.speakText)}</button>
+        ${phoneticHtml(term)}
         <span class="badge">${esc(term.category)}</span>
         <select class="status-select status-${term.status}" data-role="status" aria-label="${code} 的掌握状态">${statusOptions}</select>
         ${term.reviewCount > 0 ? `<span class="review-count">练过 ${term.reviewCount} 次</span>` : ""}
@@ -540,6 +555,7 @@ function openEditDialog(term: Term): void {
     onSubmit: (input) => {
       term.code = input.code;
       term.speakText = input.speakText;
+      term.phonetic = input.phonetic.replace(/^\/+|\/+$/g, "").trim() || undefined;
       term.meaning = input.meaning.trim();
       term.category = input.category.trim() || "未分类";
       term.note = input.note.trim();
@@ -639,6 +655,8 @@ function openSettingsDialogForApp(): void {
     onChange: (patch) => {
       Object.assign(state.data.settings, patch);
       persist();
+      // 音标开关影响列表渲染，其余设置（语音/语速）无需重绘
+      if (patch.showPhonetic !== undefined) renderList();
     },
     onPreview: () => {
       stopPlayback();

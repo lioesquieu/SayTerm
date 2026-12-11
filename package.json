@@ -7,9 +7,11 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "ipa": "node scripts/build-ipa.mjs"
   },
   "devDependencies": {
+    "cmu-pronouncing-dictionary": "^3.0.0",
     "typescript": "^5.7.0",
     "vite": "^6.0.0",
     "vite-plugin-singlefile": "^2.0.3"
