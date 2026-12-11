@@ -11,9 +11,13 @@ export function isSpeechSupported(): boolean {
  * 默认语音选择策略：优先知名高质量语音，避开 macOS 特效语音——
  * Bad News、Boing、Zarvox 这类特效语音 lang 也是 en-US 且在原始列表里排序靠前，
  * 直接取「第一个 en-US」很容易选中它们，读英文单词会非常怪。
+ *
+ * 白名单内按听感排：Ava / Zoe / Evan / Nicky 是较新一代的音色，排在老一代内置音色
+ * Samantha 前面；哪个都不存在时自然落到 Samantha。名字带 Premium / Enhanced 后缀的
+ * （如 "Ava (Premium)"）是系统另行下载的高质量版本，同一个音色内优先选它们。
  */
 const PREFERRED_VOICES = [
-  "samantha", "ava", "alex", "allison", "susan", "tom", "evan", "nicky", "zoe",
+  "ava", "zoe", "evan", "nicky", "samantha", "alex", "allison", "susan", "tom",
   "google us english", "google uk english female",
   "daniel", "karen", "moira", "tessa", "serena", "kate", "oliver", "rishi",
 ];
@@ -28,7 +32,11 @@ const NOVELTY_VOICES = new Set([
 function voiceScore(v: SpeechSynthesisVoice): number {
   const name = v.name.toLowerCase();
   const preferred = PREFERRED_VOICES.findIndex((p) => name.startsWith(p));
-  if (preferred >= 0) return preferred;
+  if (preferred >= 0) {
+    // 同一音色按版本细分：Premium > Enhanced > 内置；×3 给三个版本各留一位，总分仍低于下一档（natural = 100）
+    const version = name.includes("premium") ? 0 : name.includes("enhanced") ? 1 : 2;
+    return preferred * 3 + version;
+  }
   if (NOVELTY_VOICES.has(name)) return 1000;
   if (name.includes("natural")) return 100;
   // 普通语音：en-US 优先，本地语音优先（断网可用）

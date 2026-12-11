@@ -1,8 +1,10 @@
 # 术语点读库（sayterm）
 
+**在线试用：[lioesquieu.github.io/SayTerm](https://lioesquieu.github.io/SayTerm/)** · 无需安装，打开即用
+
 把代码里的英文标识符转换成可朗读的英文文本，集中管理，一键试听、慢速跟读、标记掌握状态的**私人技术术语点读库**。
 
-- 完全本地：单个 HTML 文件，双击打开，断网可用，不发起任何网络请求
+- 完全本地：单个 HTML 文件，双击打开，断网可用；页面自身不发起网络请求，语音是否联网取决于所选音色（默认优先本地音色）
 - 录入快：粘贴 `SpriteFrame`，自动建议 `sprite frame`，可手动修正
 - 听得快：正常 / 慢速播放、按筛选结果连续播放
 - 看得清：每个词条自动显示 IPA 音标（`/ˈspraɪt ˈfreɪm/`），专有词可手填覆盖
@@ -12,7 +14,8 @@
 
 任选其一：
 
-- 从 [Releases](https://github.com/lioesquieu/SayTerm/releases) 下载 `index.html`，双击打开即用
+- 在线试用：打开 [lioesquieu.github.io/SayTerm](https://lioesquieu.github.io/SayTerm/) 即用，`main` 分支每次推送后自动发布
+- 离线使用：从 [Releases](https://github.com/lioesquieu/SayTerm/releases) 下载 `index.html`，双击打开
 - 自行构建：`npm install && npm run build`，然后打开 `dist/index.html`
 
 ## 开发
@@ -39,9 +42,10 @@ npm run ipa      # 更新音标数据（cmu-pronouncing-dictionary → src/data/
 
 ## 发音
 
-使用浏览器本地 Web Speech API（`speechSynthesis`），在「设置」中选择英语语音、正常 / 慢速语速和连续播放的词间停顿。
+使用浏览器内置的 Web Speech API（`speechSynthesis`），在「设置」中选择英语语音、正常 / 慢速语速和连续播放的词间停顿。
 
-- 发音为本地合成音，仅供参考；品牌名与引擎名以人工确认为准
+- 发音为浏览器合成音，仅供参考；品牌名与引擎名以人工确认为准
+- 默认优先选本地音色（断网可用）；个别音色是浏览器的在线服务（如 Chrome 的 Google US English），需要联网——系统里没有本地英语音色时才会回退到它
 - 浏览器没有英语语音时页面会提示排查方法（macOS：系统设置 → 辅助功能 → 朗读内容 → 系统声音）
 - 正常速度播放完成会累计练习次数；慢速播放不计数
 
@@ -80,8 +84,11 @@ src/
   data/ipa.txt   生成的音标表（word\tIPA，勿手改）
 scripts/
   build-ipa.mjs  CMU 词典 → IPA 数据生成脚本
+.github/
+  workflows/pages.yml  推送 main 后构建并发布到 GitHub Pages
 ```
 
 ## 许可证
 
-[MIT](./LICENSE)
+- 代码：[MIT](./LICENSE)
+- 音标数据：派生自 [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict)（Copyright © 1993–2015 Carnegie Mellon University，[BSD 2-Clause 许可](https://github.com/cmusphinx/cmudict/blob/master/LICENSE)），经 npm 包 [cmu-pronouncing-dictionary](https://github.com/words/cmu-pronouncing-dictionary)（ISC）读取后转换为 IPA，随构建产物内联分发，版权归 Carnegie Mellon University 所有

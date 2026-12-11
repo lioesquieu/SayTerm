@@ -2,6 +2,9 @@
  * CMU 发音词典（ARPAbet）→ IPA，生成 src/data/ipa.txt。
  * 每行 `word\tipa`，运行时按行解析；比 JSON 省约 20% 体积。
  *
+ * 数据来源：npm 包 cmu-pronouncing-dictionary（ISC），底层为 CMU Pronouncing Dictionary
+ * （Copyright © 1993–2015 Carnegie Mellon University，BSD 2-Clause），署名要求见 README「许可证」。
+ *
  * 更新数据时手动执行：npm run ipa
  */
 import { dictionary } from "cmu-pronouncing-dictionary";
