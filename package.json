@@ -1,7 +1,7 @@
 {
   "name": "sayterm",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "开发术语点读词库：代码标识符 → 朗读文本 → 听音跟读",
   "type": "module",
   "scripts": {

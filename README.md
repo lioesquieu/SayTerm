@@ -10,11 +10,10 @@
 
 ## 使用
 
-直接双击打开构建产物：
+任选其一：
 
-```
-dist/index.html
-```
+- 从 [Releases](https://github.com/lioesquieu/SayTerm/releases) 下载 `index.html`，双击打开即用
+- 自行构建：`npm install && npm run build`，然后打开 `dist/index.html`
 
 ## 开发
 
@@ -82,3 +81,7 @@ src/
 scripts/
   build-ipa.mjs  CMU 词典 → IPA 数据生成脚本
 ```
+
+## 许可证
+
+[MIT](./LICENSE)
