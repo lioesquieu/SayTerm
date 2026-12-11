@@ -243,6 +243,7 @@ button { font-family: inherit; }
   color: var(--muted);
 }
 .empty h3 { margin: 0 0 6px; color: var(--text); font-size: 16px; }
+.empty p b { color: var(--text); }
 .empty .modal-actions { justify-content: center; margin-top: 14px; }
 
 /* ---------- 底部播放条 ---------- */

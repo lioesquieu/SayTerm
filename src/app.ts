@@ -10,6 +10,7 @@ import {
   parseBulkText, mergeTerms, buildExportJson, exportFileName, downloadText,
   normalizedKey, ImportCheck,
 } from "./importer";
+import { codeToSpeakText } from "./normalizer";
 import { speakTextToPhonetic } from "./phonetic";
 import { applySpeakOverrides } from "./pronunciation";
 import { esc, toast, confirmDialog } from "./ui";
@@ -191,6 +192,7 @@ function wireEvents(root: HTMLElement): void {
       if (emptyBtn.dataset.empty === "add") openNewDialog();
       else if (emptyBtn.dataset.empty === "bulk") openBulkDialogForApp();
       else if (emptyBtn.dataset.empty === "clear") clearFilters();
+      else if (emptyBtn.dataset.empty === "add-dict") addFromDict();
       return;
     }
     const actionBtn = (e.target as HTMLElement).closest("[data-action]") as HTMLElement | null;
@@ -356,8 +358,26 @@ function phoneticHtml(term: Term): string {
   return `<span class="phonetic" title="${esc(title)}">/${esc(result.value)}/</span>`;
 }
 
+/** 搜索词能被词典完整读出、且库中没有同 code 词条时，返回「从词典添加」所需信息 */
+function dictHit(): { code: string; speakText: string; ipa: string } | null {
+  const code = state.query.trim();
+  if (!code || findByCode(code)) return null;
+  // 朗读文本与新增词条留空时的行为一致（驼峰拆词等），词典命中与音标都以它为准
+  const speakText = codeToSpeakText(code);
+  const result = speakTextToPhonetic(speakText);
+  if (!result || result.missing.length > 0) return null;
+  return { code, speakText, ipa: result.value };
+}
+
 function renderList(): void {
-  if (state.data.terms.length === 0) {
+  const filtered = getFiltered();
+  if (filtered.length > 0) {
+    listArea.innerHTML = `<ul class="term-list">${filtered.map(rowHtml).join("")}</ul>`;
+    return;
+  }
+  // 无结果时，若搜索词能被词典完整读出，给出「从词典添加」的出路
+  const hit = dictHit();
+  if (state.data.terms.length === 0 && !hit) {
     listArea.innerHTML = `
       <div class="empty">
         <h3>词库还是空的</h3>
@@ -369,19 +389,17 @@ function renderList(): void {
       </div>`;
     return;
   }
-  const filtered = getFiltered();
-  if (filtered.length === 0) {
-    listArea.innerHTML = `
-      <div class="empty">
-        <h3>没有匹配词条</h3>
-        <p>换个关键词，或清空筛选条件再试。</p>
-        <div class="modal-actions">
-          <button type="button" class="btn btn-primary" data-empty="clear">清空筛选</button>
-        </div>
-      </div>`;
-    return;
-  }
-  listArea.innerHTML = `<ul class="term-list">${filtered.map(rowHtml).join("")}</ul>`;
+  listArea.innerHTML = `
+    <div class="empty">
+      <h3>没有匹配词条</h3>
+      ${hit
+        ? `<p><b>${esc(hit.code)}</b> 不在词库中，词典读法 <span class="phonetic" title="IPA 音标">/${esc(hit.ipa)}/</span></p>`
+        : `<p>换个关键词，或清空筛选条件再试。</p>`}
+      <div class="modal-actions">
+        ${hit ? `<button type="button" class="btn btn-primary" data-empty="add-dict">添加到词库</button>` : ""}
+        <button type="button" class="btn${hit ? "" : " btn-primary"}" data-empty="clear">清空筛选</button>
+      </div>
+    </div>`;
 }
 
 function rowHtml(term: Term): string {
@@ -528,6 +546,19 @@ function persist(): void {
     state.saveFailed = !ok;
     renderBanners();
   }
+}
+
+function addFromDict(): void {
+  const hit = dictHit();
+  if (!hit) return;
+  state.data.terms.unshift(buildTerm({
+    code: hit.code,
+    speakText: hit.speakText,
+    phonetic: hit.ipa,
+  }));
+  persist();
+  renderAll();
+  toast(`已添加「${hit.code}」，可点击编辑补充含义`);
 }
 
 function openNewDialog(): void {
