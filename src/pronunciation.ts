@@ -24,22 +24,28 @@ const OVERRIDES: Record<string, PronunciationOverride> = {
   // 词典已有，但读法是通用语/普通名词读法，不是圈内读法
   godot: { ipa: "ˈɡoʊdoʊ", say: "go doh" }, // 剧名读 guh-DOH，引擎读 GOD-oh
   gnome: { ipa: "ɡəˈnoʊm", say: "guh nome" }, // 词典按「侏儒」读 noʊm，桌面环境 g 要出声
-  cocos: { ipa: "ˈkoʊkɑs", say: "ko koss" }, // 词典按可可豆复数读 ˈkoʊkoʊz
-  gnu: { ipa: "ˈɡnu", say: "guh new" }, // 词典按角马读 nu，GNU 项目 g 发音
+  cocos: { ipa: "ˈkoʊkɔs", say: "ko koss" }, // 词典按可可豆复数读 ˈkoʊkoʊz
+  gnu: { ipa: "ˈɡnu", say: "guh new" }, // 官方定义为单音节 g-noo；朗读取 Stallman 常用的两音节读法
 
   // 词典未收录，TTS 只能按拼写猜
   nginx: { ipa: "ˌɛndʒɪnˈɛks", say: "engine x" },
-  kubernetes: { ipa: "ˌkjubɚˈnɛtɪs", say: "coo ber net iss" },
+  kubernetes: { ipa: "ˌkjubɚˈnɛtiz", say: "coo ber net ease" }, // 词尾读 -eez（ease），读成 -iss 是常见错误
   yaml: { ipa: "ˈjæməl", say: "yamul" }, // "ul" 会读成字母 U-L，合并成一个词
   json: { ipa: "ˈdʒeɪsən", say: "jason" },
   qt: { ipa: "ˈkjut", say: "cute" },
   khronos: { ipa: "ˈkroʊnɑs", say: "kroh nos" },
-  krita: { ipa: "ˈkritə", say: "kree ta" },
+  krita: { ipa: "ˈkritɑ", say: "kree ta" }, // 开发团队读 Kree-ta
   aseprite: { ipa: "ˈeɪspraɪt", say: "ace prite" }, // 官网：ace-prite
+
+  // 词典重音记法不规范：CMU 标了两个主重音（ˈpriˈfæb），读音本身没错，只修显示
+  prefab: { ipa: "ˌpriˈfæb" },
 };
 
 /** 允许所有格命中：godot's → godot */
 const POSSESSIVE = /['’]s$/i;
+
+/** 以咝音结尾的音标，所有格读 /ɪz/ 而不是 /z/ */
+const SIBILANT = /(?:s|z|ʃ|ʒ|tʃ|dʒ)$/;
 
 function lookup(word: string): PronunciationOverride | undefined {
   const lower = word.toLowerCase();
@@ -49,8 +55,9 @@ function lookup(word: string): PronunciationOverride | undefined {
 export function ipaOverride(word: string): string | undefined {
   const override = lookup(word);
   if (!override) return undefined;
-  // 所有格直接按词典习惯接 z（godot's → ˈɡoʊdoʊz）
-  return POSSESSIVE.test(word) ? `${override.ipa}z` : override.ipa;
+  // 所有格：一般直接接 z（godot's → ˈɡoʊdoʊz）；以咝音结尾时读 ɪz（cocos's → ˈkoʊkɔsɪz）
+  if (!POSSESSIVE.test(word)) return override.ipa;
+  return `${override.ipa}${SIBILANT.test(override.ipa) ? "ɪz" : "z"}`;
 }
 
 /** 播放前把命中的专有名词换成交给 TTS 的朗读文本 */
