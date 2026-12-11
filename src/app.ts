@@ -116,7 +116,11 @@ export function mountApp(root: HTMLElement): void {
 
   if (loaded.fresh) {
     persist();
-    toast("已载入 30 条示例词条，可随时修改或删除");
+    toast(`已载入 ${state.data.terms.length} 条示例词条，可随时修改或删除`);
+  } else if (loaded.migratedTerms > 0) {
+    // 旧数据自动补齐新增的「易读错」词条，仅新增、不改动已有词条
+    persist();
+    toast(`已补充 ${loaded.migratedTerms} 条常见读错词，可在「易读错」分类查看`);
   }
 
   if (isSpeechSupported()) {

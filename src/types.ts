@@ -31,7 +31,8 @@ export interface AppData {
   settings: Settings;
 }
 
-export const SCHEMA_VERSION = 1;
+/** v2：默认词库补充「易读错」分类（老数据加载时自动补齐） */
+export const SCHEMA_VERSION = 2;
 export const UNCATEGORIZED = "未分类";
 
 export const STATUS_LABEL: Record<TermStatus, string> = {

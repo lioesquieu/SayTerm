@@ -1,5 +1,5 @@
 import { AppData, SCHEMA_VERSION, Settings, Term, isTermStatus, uuid } from "./types";
-import { buildSeedTerms } from "./seed";
+import { buildPronunciationSeedTerms, buildSeedTerms } from "./seed";
 
 export const STORAGE_KEY = "dev-term-reader:v1";
 const CORRUPTED_KEY = "dev-term-reader:v1:corrupted";
@@ -20,10 +20,17 @@ export interface LoadResult {
   fresh: boolean;
   /** localStorage 不可用 */
   storageUnavailable: boolean;
+  /** 旧数据补齐新增默认词条的数量（0 表示无迁移） */
+  migratedTerms: number;
 }
 
 function isNonEmptyString(v: unknown): v is string {
   return typeof v === "string" && v.trim() !== "";
+}
+
+/** 与 importer.ts 的 normalizedKey 同口径（此处内联避免 store ↔ importer 循环依赖） */
+function normalizedCode(code: string): string {
+  return code.trim().toLowerCase();
 }
 
 /** 校验单条词条；导入场景必需字段缺失即报错，可选字段给默认值 */
@@ -82,6 +89,7 @@ export function loadData(): LoadResult {
       error: null,
       fresh: false,
       storageUnavailable: true,
+      migratedTerms: 0,
     };
   }
 
@@ -95,6 +103,7 @@ export function loadData(): LoadResult {
       error: null,
       fresh: true,
       storageUnavailable: false,
+      migratedTerms: 0,
     };
   }
 
@@ -117,11 +126,24 @@ export function loadData(): LoadResult {
       if (!term) throw new Error("存在缺少必需字段（code / speakText）的词条");
       terms.push(term);
     }
+    // v1 → v2：只补新增的「易读错」词条，不重新加入用户可能删掉的其它示例词
+    let migratedTerms = 0;
+    if (obj.schemaVersion < 2) {
+      const keys = new Set(terms.map((t) => normalizedCode(t.code)));
+      for (const term of buildPronunciationSeedTerms()) {
+        const key = normalizedCode(term.code);
+        if (keys.has(key)) continue;
+        keys.add(key);
+        terms.push(term);
+        migratedTerms++;
+      }
+    }
     return {
       data: { schemaVersion: SCHEMA_VERSION, terms, settings: sanitizeSettings(obj.settings) },
       error: null,
       fresh: false,
       storageUnavailable: false,
+      migratedTerms,
     };
   } catch (e) {
     // 保留原始副本，绝不覆盖
@@ -135,6 +157,7 @@ export function loadData(): LoadResult {
       error: e instanceof Error ? e.message : "本地数据解析失败",
       fresh: false,
       storageUnavailable: false,
+      migratedTerms: 0,
     };
   }
 }

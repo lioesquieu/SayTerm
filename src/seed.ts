@@ -35,9 +35,29 @@ const SEED_ROWS: Array<[string, string, string, string]> = [
   ["Camera", "camera", "相机", "渲染"],
 ];
 
-export function buildSeedTerms(): Term[] {
+/**
+ * 常见读错词（schema v2 新增）。
+ * speakText 保留原拼写，音标与朗读由 pronunciation.ts 的覆盖表提供，
+ * 因此读法只需在覆盖表里改一处。
+ */
+const PRONUNCIATION_SEED_ROWS: Array<[string, string, string, string]> = [
+  ["Godot", "godot", "Godot 游戏引擎", "易读错"],
+  ["GNOME", "gnome", "GNOME 桌面环境", "易读错"],
+  ["Cocos", "cocos", "Cocos 游戏引擎", "易读错"],
+  ["GNU", "gnu", "GNU 自由软件项目", "易读错"],
+  ["Nginx", "nginx", "Nginx 反向代理服务器", "易读错"],
+  ["Kubernetes", "kubernetes", "Kubernetes 容器编排平台", "易读错"],
+  ["YAML", "yaml", "YAML 配置格式", "易读错"],
+  ["JSON", "json", "JSON 数据交换格式", "易读错"],
+  ["Qt", "qt", "Qt 跨平台应用框架", "易读错"],
+  ["Khronos", "khronos", "Khronos 图形标准组织", "易读错"],
+  ["Krita", "krita", "Krita 数字绘画软件", "易读错"],
+  ["Aseprite", "aseprite", "Aseprite 像素画工具", "易读错"],
+];
+
+function rowsToTerms(rows: Array<[string, string, string, string]>): Term[] {
   const now = new Date().toISOString();
-  return SEED_ROWS.map(([code, speakText, meaning, category]) => ({
+  return rows.map(([code, speakText, meaning, category]) => ({
     id: uuid(),
     code,
     speakText,
@@ -50,6 +70,15 @@ export function buildSeedTerms(): Term[] {
     createdAt: now,
     updatedAt: now,
   }));
+}
+
+export function buildSeedTerms(): Term[] {
+  return rowsToTerms([...SEED_ROWS, ...PRONUNCIATION_SEED_ROWS]);
+}
+
+/** 仅供 schema v1 → v2 迁移：老词库只补这批新增词，不重发其它示例词 */
+export function buildPronunciationSeedTerms(): Term[] {
+  return rowsToTerms(PRONUNCIATION_SEED_ROWS);
 }
 
 /** 从批量文本等来源构造一条新词条；speakText 为空时自动生成 */
