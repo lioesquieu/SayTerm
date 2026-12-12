@@ -54,6 +54,7 @@ npm run ipa      # 更新音标数据（cmu-pronouncing-dictionary → src/data/
 ## 音标
 
 - 音标数据来自 CMU 发音词典（ARPAbet 转 IPA，约 12.6 万词），构建时内联进单文件，断网可用
+- CMU 把非重读音节的弱化元音一律记作 AH0（丢掉 /ɪ/ 与 /ə/ 的区别，`promise` 和 `famous` 同一个符号），构建脚本按拼写还原：`-ed` / `-es` 屈折和 `-ist` / `-ice` / `-age` / `-ace` / `-ise` / `-id` / `-it` 结尾读 `/ɪ/`（`promise` → `/ˈprɑmɪs/`、`image` → `/ˈɪmɪdʒ/`），`-ous` / `-ion` / `-al` / `-en` 等仍读 `/ə/`
 - 按朗读文本逐词查表拼接：`Texture2D` → `texture two D` → `/ˈtɛkstʃɚ ˈtu ˈdi/`；缩写逐字母读字母名音（`A P I` → `/eɪ pi aɪ/`）
 - CMU 未收录的常见技术词（renderer、frustum、quaternion 等）由 `scripts/build-ipa.mjs` 的补充表提供
 - 仍查不到的词（生僻名、自造词）会显示 `?`，编辑词条时在「音标」框手填一次即可，之后优先显示手填值

@@ -248,8 +248,8 @@ abolishes	əˈbɑlɪʃɪz
 abolishing	əˈbɑlɪʃɪŋ
 abolition	ˌæbəˈlɪʃən
 abolitionism	ˌæbəˈlɪʃəˌnɪzəm
-abolitionist	ˌæbəˈlɪʃənəst
-abolitionists	ˌæbəˈlɪʃənəsts
+abolitionist	ˌæbəˈlɪʃənɪst
+abolitionists	ˌæbəˈlɪʃənɪsts
 abominable	əˈbɑmənəbəl
 abomination	əˌbɑməˈneɪʃən
 abominations	əˌbɑməˈneɪʃənz
@@ -319,7 +319,7 @@ abreu	əˈbru
 abridge	əˈbrɪdʒ
 abridged	əˈbrɪdʒd
 abridgement	əˈbrɪdʒmənt
-abridges	əˈbrɪdʒəz
+abridges	əˈbrɪdʒɪz
 abridging	əˈbrɪdʒɪŋ
 abril	əˈbrɪl
 abroad	əˈbrɔd
@@ -532,12 +532,12 @@ accompanied	əˈkʌmpənid
 accompanies	əˈkʌmpəniz
 accompaniment	əˈkʌmpnɪmənt
 accompaniments	əˈkʌmpnɪmənts
-accompanist	əˈkʌmpənəst
+accompanist	əˈkʌmpənɪst
 accompany	əˈkʌmpəni
 accompanying	əˈkʌmpəniɪŋ
 accompli	ˌɑˈkɑmpli
-accomplice	əˈkɑmpləs
-accomplices	əˈkɑmpləsəz
+accomplice	əˈkɑmplɪs
+accomplices	əˈkɑmplɪsɪz
 accomplish	əˈkɑmplɪʃ
 accomplished	əˈkɑmplɪʃt
 accomplishes	əˈkɑmplɪʃɪz
@@ -577,7 +577,7 @@ accouterments	əˈkutɚmənts
 accoutrement	əˈkutɚmənt
 accoutrements	əˈkutɚmənts
 accra	ˈɑˌkrɑ
-accredit	əˌkrɛdət
+accredit	əˌkrɛdɪt
 accreditation	əˌkrɛdəˈteɪʃən
 accreditations	əˌkrɛdəˈteɪʃənz
 accredited	əˈkrɛdɪtɪd
@@ -688,7 +688,7 @@ achorn	ˈækɚn
 achtenberg	ˈæktɛnbɚɡ
 achterberg	ˈæktɚbɚɡ
 achy	ˈeɪki
-acid	ˈæsəd
+acid	ˈæsɪd
 acidic	əˈsɪdɪk
 acidification	əˌsɪdəfəˈkeɪʃən
 acidified	əˈsɪdəˌfaɪd
@@ -697,7 +697,7 @@ acidify	əˈsɪdəˌfaɪ
 acidity	əˈsɪdəti
 acidly	ˈæsədli
 acidosis	ˌæsəˈdoʊsəs
-acids	ˈæsədz
+acids	ˈæsɪdz
 aciduria	ˌæsəˈdʊriə
 acierno	ɑˈsɪrnoʊ
 ack	ˈæk
@@ -831,8 +831,8 @@ actively	ˈæktɪvli
 actives	ˈæktɪvz
 activision	ˈæktɪˌvɪʒən
 activism	ˈæktɪˌvɪzəm
-activist	ˈæktəvəst
-activists	ˈæktəvəsts
+activist	ˈæktəvɪst
+activists	ˈæktəvɪsts
 activists'	ˈæktɪvɪsts
 activities	ækˈtɪvətiz
 activity	ækˈtɪvəti
@@ -884,7 +884,7 @@ ada's	ˈeɪdəz
 adabel	ˈædəbɛl
 adabelle	ˈædəbəl
 adachi	ɑˈdɑki
-adage	ˈædədʒ
+adage	ˈædɪdʒ
 adagio	əˈdɑʒiˌoʊ
 adah	ˈædɑ
 adair	əˈdɛr
@@ -945,7 +945,7 @@ adcox	ədˈkɑks
 add	ˈæd
 addair	əˈdɛr
 addams	ˈædəmz
-added	ˈædəd
+added	ˈædɪd
 addendum	əˈdɛndəm
 addendums	əˈdɛndəmz
 addeo	ˈɑdioʊ
@@ -1260,7 +1260,7 @@ advancement	ədˈvænsmənt
 advancements	ədˈvænsmənts
 advancer	ədˈvænsɚ
 advancers	ədˈvænsɚz
-advances	ədˈvænsəz
+advances	ədˈvænsɪz
 advancing	ədˈvænsɪŋ
 advani	ædˈvɑni
 advanta	ædˈvæntə
@@ -1439,7 +1439,7 @@ affects	əˈfɛkts
 affeldt	ˈæfɪlt
 afferent	ˈæfɚənt
 affiant	ˈæfiənt
-affidavit	ˌæfəˈdeɪvət
+affidavit	ˌæfəˈdeɪvɪt
 affidavits	ˌæfɪˈdeɪvɪts
 affiliate	əˈfɪliˌeɪt
 affiliate's	əˈfɪliˌeɪts
@@ -1484,7 +1484,7 @@ afford	əˈfɔrd
 affordability	əˌfɔrdəˈbɪləti
 affordable	əˈfɔrdəbəl
 affordably	əˈfɔrdəbli
-afforded	əˈfɔrdəd
+afforded	əˈfɔrdɪd
 affording	əˈfɔrdɪŋ
 affords	əˈfɔrdz
 affricate	ˈæfrəkət
@@ -1558,7 +1558,7 @@ afterglow	ˈæftɚˌɡloʊ
 afterglows	ˈæftɚˌɡloʊz
 afterhours	ˈæftɚˌhaʊɚz
 afterimage	ˈæftɚˌɪmɪdʒ
-afterimages	ˈæftɚˌɪmɪdʒəz
+afterimages	ˈæftɚˌɪmɪdʒɪz
 afterlife	ˈæftɚˌlaɪf
 afterlives	ˈæftɚˌlaɪvz
 aftermarket	ˈæftɚˌmɑrkɪt
@@ -1586,7 +1586,7 @@ ag's	ˈæɡz
 aga	ˈɑɡə
 agache	ˈæɡætʃ
 agache's	ˈæɡætʃəz
-agaches	ˈæɡætʃəz
+agaches	ˈæɡætʃɪz
 again	əˈɡɛn
 against	əˈɡɛnst
 agamemnon	ˌæɡəˈmɛmˌnɑn
@@ -1631,7 +1631,7 @@ ageratums	əˈdʒɛrətəmz
 agers	ˈeɪdʒɚz
 agers'	ˈeɪdʒɚz
 agerton	ˈeɪɡɚtən
-ages	ˈeɪdʒəz
+ages	ˈeɪdʒɪz
 agfa	ˈæɡfə
 aggarwal	əˈɡɑrwəl
 aggie	ˈæɡi
@@ -1753,7 +1753,7 @@ agrico	əˈɡrikoʊ
 agricola	ˌæɡrɪˈkoʊlə
 agricole	ˈæɡrɪˌkoʊl
 agricultural	ˌæɡrəˈkʌltʃɚəl
-agriculturalist	ˌæɡrəˈkʌltʃɚələst
+agriculturalist	ˌæɡrəˈkʌltʃɚəlɪst
 agriculturally	ˌæɡrɪˈkʌltʃɚəli
 agriculture	ˈæɡrɪˌkʌltʃɚ
 agriculture's	ˈæɡrɪˌkʌltʃɚz
@@ -1869,7 +1869,7 @@ aida	aɪˈidə
 aidan	ˈeɪdɑn
 aide	ˈeɪd
 aide's	ˈeɪdz
-aided	ˈeɪdəd
+aided	ˈeɪdɪd
 aiden	ˌeɪˈdɛn
 aidenn	ˌeɪˈdɛn
 aides	ˈeɪdz
@@ -2188,7 +2188,7 @@ alarm's	əˈlɑrmz
 alarmed	əˈlɑrmd
 alarming	əˈlɑrmɪŋ
 alarmingly	əˈlɑrmɪŋli
-alarmist	əˈlɑrməst
+alarmist	əˈlɑrmɪst
 alarmists	əˈlɑrmɪsts
 alarms	əˈlɑrmz
 alaron	əˈlɛrən
@@ -2505,10 +2505,10 @@ aliberti	ɑliˈbɛrti
 alibi	ˈæləˌbaɪ
 alibis	ˈæləˌbaɪz
 alibrandi	ˌælɪˈbrændi
-alice	ˈæləs
-alice's	ˈæləsəz
+alice	ˈælɪs
+alice's	ˈæləsɪz
 alicea	əˈlɪsiə
-alices	ˈæləsəz
+alices	ˈælɪsɪz
 alicia	əˈlɪʃə
 alicia's	əˈlɪʃəz
 alida	ɑˈlidə
@@ -2619,7 +2619,7 @@ allegations	ˌæləˈɡeɪʃənz
 allege	əˈlɛdʒ
 alleged	əˈlɛdʒd
 allegedly	əˈlɛdʒədli
-alleges	əˈlɛdʒəz
+alleges	əˈlɛdʒɪz
 alleghany	ˈæləˌɡeɪni
 alleghenies	ˌæləˈɡeɪniz
 allegheny	ˌæləˈɡeɪni
@@ -2667,9 +2667,9 @@ allergenic	ˈælɚdʒənɪk
 allergens	ˈælɚdʒənz
 allergic	əˈlɝdʒɪk
 allergies	ˈælɚdʒiz
-allergist	ˈælɚdʒəst
-allergist's	ˈælɚdʒəsts
-allergists	ˈælɚdʒəsts
+allergist	ˈælɚdʒɪst
+allergist's	ˈælɚdʒɪsts
+allergists	ˈælɚdʒɪsts
 allergy	ˈælɚdʒi
 allers	ˈɔlɚz
 allert	ˈælɚt
@@ -2697,7 +2697,7 @@ allgood	ˈɔlˌɡʊd
 alli	ˈæli
 alliance	əˈlaɪəns
 alliance's	əˈlaɪənsɪz
-alliances	əˈlaɪənsəz
+alliances	əˈlaɪənsɪz
 alliant	əˈlaɪənt
 alliant's	əˈlaɪənts
 allianz	ˈæliənz
@@ -3175,7 +3175,7 @@ amarin	ˈæmɚɪn
 amaris	ˈæmɚɪs
 amaro	ɑˈmɑroʊ
 amaryllis	ˌæmɚˈɪləs
-amaryllises	ˌæmɚˈɪləsəz
+amaryllises	ˌæmɚˈɪlɪsɪz
 amasa	ˈæməsə
 amason	ˈæməsən
 amass	əˈmæs
@@ -3264,7 +3264,7 @@ ambrosius	ˈæmbrəsiɪs
 ambs	ˈæmz
 ambuehl	ˈæmbʊl
 ambulance	ˈæmbjələns
-ambulances	ˈæmbjələnsəz
+ambulances	ˈæmbjələnsɪz
 ambulate	ˈæmbjəˌleɪt
 ambulator	ˈæmbjəˌleɪtɚ
 ambulatory	ˈæmbjələˌtɔri
@@ -3304,7 +3304,7 @@ amelita	ɑmɛˈlitə
 amell	ɑˈmeɪl
 amen	eɪˈmɛn
 amenable	əˈmɛnəbəl
-amenaces	əˈmɛnəsəz
+amenaces	əˈmɛnɪsɪz
 amend	əˈmɛnd
 amendable	əˈmɛndəbəl
 amended	əˈmɛndɪd
@@ -3476,7 +3476,7 @@ amor	ˈæmɚ
 amoral	eɪˈmɔrəl
 amore	ˈɑmɔr
 amorette	ˈæmɚˌɛt
-amorist	ˈæmɚəst
+amorist	ˈæmɚɪst
 amorita	ɑmɔˈritə
 amorosi	ɑmɔˈroʊsi
 amoroso	ɑmɔˈroʊsoʊ
@@ -3596,7 +3596,7 @@ amyotrophic	ˌæmaɪəˈtroʊfɪk
 amyx	ˈæmɪks
 an	ˈæn
 ana	ˈɑnə
-anabaptist	ˌænəˈbæptəst
+anabaptist	ˌænəˈbæptɪst
 anable	ˈeɪnəbəl
 anabolic	ˌænəˈbɑlɪk
 anac	ˈænæk
@@ -3691,7 +3691,7 @@ anatoly	ˌænəˈtoʊli
 anatomic	ˌænəˈtɑmɪk
 anatomical	ˌænəˈtɑməkəl
 anatomically	ˌænəˈtɑməkli
-anatomist	əˈnætəməst
+anatomist	əˈnætəmɪst
 anatomy	əˈnætəmi
 anawalt	ˌænəˈwɑlt
 anaya	ɑˈnɑjə
@@ -3709,7 +3709,7 @@ ancho	ˈæntʃoʊ
 anchondo	ɑnˈkoʊndoʊ
 anchor	ˈæŋkɚ
 anchor's	ˈæŋkɚz
-anchorage	ˈæŋkɚədʒ
+anchorage	ˈæŋkɚɪdʒ
 anchored	ˈæŋkɚd
 anchoring	ˈæŋkɚɪŋ
 anchorman	ˈæŋkɚˌmæn
@@ -3846,12 +3846,12 @@ anencephalic	æˌnɛnsəˈfælɪk
 anencephaly	ænɪnˈsɛfəli
 anestachio	ˌænɪˈstætʃioʊ
 anesthesia	ˌænɪsˈθiʒə
-anesthesiologist	ˌænəsˌθiziˈɑlədʒəst
-anesthesiologists	ˌænəsˌθiziˈɑlədʒəsts
+anesthesiologist	ˌænəsˌθiziˈɑlədʒɪst
+anesthesiologists	ˌænəsˌθiziˈɑlədʒɪsts
 anesthesiology	ˌænəsθiziˈɑlədʒi
 anesthetic	ˌænəsˈθɛtɪk
 anesthetics	ˌænəsˈθɛtɪks
-anesthetist	əˈnɛsθətəst
+anesthetist	əˈnɛsθətɪst
 anette	əˈnɛt
 aneurism	ˈænjʊˌrɪzəm
 aneurysm	ˈænjʊˌrɪzəm
@@ -3994,8 +3994,8 @@ animator	ˈænəˌmeɪtɚ
 animators	ˈænəˌmeɪtɚz
 anime	ˌænɪˈmeɪ
 animism	ˈænəˌmɪzəm
-animist	ˈænəməst
-animists	ˈænəməsts
+animist	ˈænəmɪst
+animists	ˈænəmɪsts
 animosities	ˌænəˈmɑsətiz
 animosity	ˌænəˈmɑsəti
 animous	ˈænɪməs
@@ -4004,7 +4004,7 @@ aninat	ˈænɪnæt
 anion	ˈæˌnaɪɔn
 anions	ˈæˌnaɪɔnz
 anisa	æˈnisə
-anise	ˈænəs
+anise	ˈænɪs
 aniseed	ˈænəˌsid
 anisette	ˌænəˈsɛt
 aniston	ˈænəstən
@@ -4191,13 +4191,13 @@ answered	ˈænsɚd
 answering	ˈænsɚɪŋ
 answers	ˈænsɚz
 ant	ˈænt
-antacid	ænˈtæsəd
-antacids	ænˈtæsədz
+antacid	ænˈtæsɪd
+antacids	ænˈtæsɪdz
 antagonism	ænˈtæɡəˌnɪzəm
 antagonisms	ænˈtæɡəˌnɪzəmz
-antagonist	ænˈtæɡənəst
+antagonist	ænˈtæɡənɪst
 antagonistic	ænˌtæɡəˈnɪstɪk
-antagonists	ænˈtæɡənəsts
+antagonists	ænˈtæɡənɪsts
 antagonize	ænˈtæɡəˌnaɪz
 antagonized	ænˈtæɡəˌnaɪzd
 antagonizing	ænˈtæɡəˌnaɪzɪŋ
@@ -4253,8 +4253,8 @@ anthrobot	ˈænθroʊˌbʌt
 anthropocentric	ˌænθrəpəˈsɛntrɪk
 anthropogenic	ˌænθrəpəˈdʒɛnɪk
 anthropological	ˌænθrəpəˈlɑdʒəkəl
-anthropologist	ˌænθrəˈpɑlədʒəst
-anthropologists	ˌænθrəˈpɑlədʒəsts
+anthropologist	ˌænθrəˈpɑlədʒɪst
+anthropologists	ˌænθrəˈpɑlədʒɪsts
 anthropology	ˌænθrəˈpɑlədʒi
 anthropomorphic	ˌænθrəpəˈmɔrfɪk
 anthropomorphism	ˌænθrəpəˈmɔrfɪzəm
@@ -4262,7 +4262,7 @@ anti	ˈænˌti
 anti-catholicism	ˈæntikəˈθɔləˌsɪzəm
 anti-doping	ˌæntiˈdoʊpɪŋ
 anti-federalist	ˌæntiˈfɛdrəlɪst
-anti-federalists	ˌæntiˈfɛdrələsts
+anti-federalists	ˌæntiˈfɛdrəlɪsts
 anti-infective	ˈæntiɪnˈfɛktɪv
 anti-war	ˌæntiˈwɔr
 antiabortion	ˈæntiəˈbɔrʃən
@@ -4500,7 +4500,7 @@ apfel	ˈæpfəl
 apfelbaum	ˈæpfəlˌbaʊm
 apgar	ˈæpɡɚ
 aphasia	əˈfeɪʒə
-aphid	ˈæfəd
+aphid	ˈæfɪd
 aphids	ˈæfɪdz
 aphorism	ˈæfɚˌɪzəm
 aphorisms	ˈæfɚˌɪzəmz
@@ -4537,8 +4537,8 @@ apologise	əˈpɑləˌdʒaɪz
 apologised	əˈpɑləˌdʒaɪzd
 apologises	əˈpɑləˌdʒaɪzɪz
 apologising	əˈpɑləˌdʒaɪzɪŋ
-apologist	əˈpɑlədʒəst
-apologists	əˈpɑlədʒəsts
+apologist	əˈpɑlədʒɪst
+apologists	əˈpɑlədʒɪsts
 apologize	əˈpɑləˌdʒaɪz
 apologized	əˈpɑləˌdʒaɪzd
 apologizes	əˈpɑləˌdʒaɪzɪz
@@ -4572,7 +4572,7 @@ appalls	əˈpɔlz
 apparatchik	ˌæpɚˈætʃɪk
 apparatchiks	ˌæpɚˈætʃɪks
 apparatus	ˌæpɚˈætəs
-apparatuses	ˌæpɚˈætəsəz
+apparatuses	ˌæpɚˈætəsɪz
 apparel	əˈpærəl
 apparent	əˈpɛrənt
 apparently	əˈpɛrəntli
@@ -4586,7 +4586,7 @@ appealingly	əˈpilɪŋli
 appeals	əˈpilz
 appear	əˈpɪr
 appearance	əˈpɪrəns
-appearances	əˈpɪrənsəz
+appearances	əˈpɪrənsɪz
 appeared	əˈpɪrd
 appearing	əˈpɪrɪŋ
 appears	əˈpɪrz
@@ -4652,7 +4652,7 @@ appleton	ˈæpəltən
 applewhite	ˈæpəlˌwaɪt
 appleyard	ˈæpəlˌjɑrd
 appliance	əˈplaɪəns
-appliances	əˈplaɪənsəz
+appliances	əˈplaɪənsɪz
 applicability	ˌæpləkəˈbɪləti
 applicable	ˈæpləkəbəl
 applicant	ˈæplɪkənt
@@ -4705,9 +4705,9 @@ apprehending	ˌæprɪˈhɛndɪŋ
 apprehension	ˌæprɪˈhɛnʃən
 apprehensions	ˌæprɪˈhɛnʃənz
 apprehensive	ˌæprɪˈhɛnsɪv
-apprentice	əˈprɛntəs
+apprentice	əˈprɛntɪs
 apprenticed	əˈprɛntəst
-apprentices	əˈprɛntəsɪz
+apprentices	əˈprɛntɪsɪz
 apprenticeship	əˈprɛntəsˌʃɪp
 apprenticeships	əˈprɛntəsˌʃɪps
 apprise	əˈpraɪz
@@ -4717,7 +4717,7 @@ appro	ˈæproʊ
 approach	əˈproʊtʃ
 approachable	əˈproʊtʃəbəl
 approached	əˈproʊtʃt
-approaches	əˈproʊtʃəz
+approaches	əˈproʊtʃɪz
 approaching	əˈproʊtʃɪŋ
 approbation	ˌæprəˈbeɪʃən
 appropriate	əˈproʊpriət
@@ -4816,8 +4816,8 @@ arable	ˈærəbəl
 arabs	ˈærəbz
 arabs'	ˈærəbz
 araby	ˈærəˌbi
-arachnid	əˈræknəd
-arachnids	ɚˈæknədz
+arachnid	əˈræknɪd
+arachnids	ɚˈæknɪdz
 arafat	ˈɛrəfæt
 arafat's	ˈɑrəˌfɑts
 aragon	ˈɛrəˌɡɑn
@@ -4944,7 +4944,7 @@ archer's	ˈɑrtʃɚz
 archerd	ˈɑrkɚd
 archers	ˈɑrtʃɚz
 archery	ˈɑrtʃɚi
-arches	ˈɑrtʃəz
+arches	ˈɑrtʃɪz
 archetypal	ˈɑrkˈtaɪpəl
 archetype	ˈɑrkɪˌtaɪp
 archetypes	ˈɑrkɪˌtaɪps
@@ -5120,7 +5120,7 @@ arias	ˈɑriəz
 arias's	ˈɑriəsɪz
 aric	ˈærɪk
 arico	ɑˈrikoʊ
-arid	ˈærəd
+arid	ˈærɪd
 arida	əˈridə
 arie	ˈɛri
 ariel	ˈɛriəl
@@ -5132,7 +5132,7 @@ ariola	ɑriˈoʊlə
 aris	ɚˈis
 arise	ɚˈaɪz
 arisen	ɚˈɪzən
-arises	ɚˈaɪzəz
+arises	ɚˈaɪzɪz
 arising	ɚˈaɪzɪŋ
 arison	ˈɛrɪsən
 arispe	ɑˈrispi
@@ -5257,7 +5257,7 @@ arming	ˈɑrmɪŋ
 armington	ˈɑrmɪŋtən
 arminie	ˈɑrmɪni
 armistead	ˈɑrmɪˌstɛd
-armistice	ˈɑrməstəs
+armistice	ˈɑrməstɪs
 armitage	ˈɑrmɪtɪdʒ
 armoire	ˈɑmwɑr
 armoires	ˈɑmwɑrz
@@ -5443,8 +5443,8 @@ arses	ˈɑrsɪz
 arshia	ˈɑrʃjə
 arslanian	ˌɑrˈsleɪniən
 arson	ˈɑrsən
-arsonist	ˈɑrsənəst
-arsonists	ˈɑrsənəsts
+arsonist	ˈɑrsənɪst
+arsonists	ˈɑrsənɪsts
 arsons	ˈɑrsənz
 arsov	ˈɑrsəv
 art	ˈɑrt
@@ -5502,8 +5502,8 @@ artis	ˈɑrtɪs
 artisan	ˈɑrtəzən
 artisanal	ˌɑrˈtɪzənəl
 artisans	ˈɑrtəzənz
-artist	ˈɑrtəst
-artist's	ˈɑrtəsts
+artist	ˈɑrtɪst
+artist's	ˈɑrtɪsts
 artistic	ɑrˈtɪstɪk
 artistically	ɑrˈtɪstɪkli
 artistry	ˈɑrtɪstri
@@ -5645,7 +5645,7 @@ ashen	ˈæʃən
 ashenberg	ˈæʃənbɚɡ
 ashenfelter	ˈæʃənˌfɛltɚ
 asher	ˈæʃɚ
-ashes	ˈæʃəz
+ashes	ˈæʃɪz
 asheville	ˈæʃˌvɪl
 ashey	ˈæʃi
 ashford	ˈæʃfɚd
@@ -5799,7 +5799,7 @@ assays	ˈæˌseɪz
 assed	ˈæst
 asselin	ˈæsɪlɪn
 asselstine	ˈæsəlˌstaɪn
-assemblage	əˈsɛmblədʒ
+assemblage	əˈsɛmblɪdʒ
 assemble	əˈsɛmbəl
 assembled	əˈsɛmbəld
 assembler	əˈsɛmblɚ
@@ -5823,7 +5823,7 @@ assertive	əˈsɝtɪv
 assertively	əˈsɝtɪvli
 assertiveness	əˈsɝtɪvnəs
 asserts	əˈsɝts
-asses	ˈæsəz
+asses	ˈæsɪz
 assess	əˈsɛs
 assessed	əˈsɛst
 assesses	əˈsɛsɪz
@@ -6021,9 +6021,9 @@ athans	ˈæθənz
 athas	ˈeɪðəz
 athearn	ˈeɪθɚn
 atheism	əˈθaɪsəm
-atheist	ˈeɪθiəst
+atheist	ˈeɪθiɪst
 atheistic	ˌeɪθiˈɪstɪk
-atheists	ˈeɪθiəsts
+atheists	ˈeɪθiɪsts
 athena	əˈθinə
 athenaeum	ˌæθəˈniəm
 athenaios	ˌæθəˈnaɪoʊs
@@ -6268,7 +6268,7 @@ audibles	ˈɑdəbəlz
 audibly	ˈɑdəbli
 audience	ˈɑdiəns
 audience's	ˈɑdiənsəz
-audiences	ˈɑdiənsəz
+audiences	ˈɑdiənsɪz
 audino	ˌɔˈdinoʊ
 audio	ˈɑdiˌoʊ
 audiophile	ˌɔˈdioʊˌfil
@@ -6295,7 +6295,7 @@ auditoriums	ˌɔdɪˈtɔriəmz
 auditors	ˈɑdətɚz
 auditors'	ˈɔdɪtɚz
 auditory	ˈɔdɪˌtɔri
-audits	ˈɑdəts
+audits	ˈɑdɪts
 audran	ˈɔdrən
 audrey	ˈɔdri
 audric	ˈɔdrɪk
@@ -6575,7 +6575,7 @@ avant-garde	əˈvɑntˈɡɑrd
 avantek	əˈvɑntɛk
 avanti	əˈvɑnti
 avants	ɑˈvɔnts
-avarice	ˈævɚəs
+avarice	ˈævɚɪs
 avasso	əˈvɑˌsoʊ
 avatar	ˈævəˌtɑr
 avatars	ˈævəˌtɑrz
@@ -6652,7 +6652,7 @@ aviator	ˈeɪviˌeɪtɚ
 aviators	ˈeɪvieɪtɚz
 aviazione	ˌæviˌæziˈoʊni
 avice	ˈɑvaɪs
-avid	ˈævəd
+avid	ˈævɪd
 avidly	ˈævədli
 avignon	ˈævɪnˌjɔn
 avila	əˈvɪlə
@@ -7055,7 +7055,7 @@ backhoe	ˈbækˌhoʊ
 backhoes	ˈbækˌhoʊz
 backing	ˈbækɪŋ
 backlash	ˈbæˌklæʃ
-backlashes	ˈbæˌklæʃəz
+backlashes	ˈbæˌklæʃɪz
 backless	ˈbækləs
 backlight	ˈbæˌklaɪt
 backlights	ˈbæˌklaɪts
@@ -7089,14 +7089,14 @@ backsides	ˈbækˌsaɪdz
 backslap	ˈbækˌslæp
 backslapping	ˈbækˌslæpɪŋ
 backslash	ˈbækˌslæʃ
-backslashes	ˈbækˌslæʃəz
+backslashes	ˈbækˌslæʃɪz
 backslide	ˈbækˌslaɪd
 backsliding	ˈbækˌslaɪdɪŋ
 backspin	ˈbækspɪn
 backstage	ˈbækˈsteɪdʒ
 backstairs	ˈbækˌstɛrz
 backstitch	ˈbækstɪtʃ
-backstitches	ˈbækstɪtʃəz
+backstitches	ˈbækstɪtʃɪz
 backstop	ˈbækˌstɑp
 backstreet	ˈbækˌstit
 backstreets	ˈbækˌstits
@@ -7207,7 +7207,7 @@ bagels	ˈbeɪɡəlz
 bagent	ˈbeɪdʒənt
 bagful	ˈbæɡˌfʊl
 bagg	ˈbæɡ
-baggage	ˈbæɡədʒ
+baggage	ˈbæɡɪdʒ
 bagge	ˈbæɡ
 bagged	ˈbæɡd
 baggerly	ˈbæɡɚli
@@ -7383,7 +7383,7 @@ balan	ˈbeɪlən
 balance	ˈbæləns
 balanced	ˈbælənst
 balancer	ˈbælənsɚ
-balances	ˈbælənsəz
+balances	ˈbælənsɪz
 balanchine	ˈbælənˌtʃin
 balanchine's	ˈbælənˌtʃinz
 balancing	ˈbælənsɪŋ
@@ -7675,7 +7675,7 @@ banda	ˈbændə
 bandag	ˈbænˌdæɡ
 bandage	ˈbændɪdʒ
 bandaged	ˈbændədʒd
-bandages	ˈbændədʒəz
+bandages	ˈbændɪdʒɪz
 bandai	ˌbænˈdaɪ
 bandaid	ˈbændeɪd
 bandana	ˌbænˈdænə
@@ -7690,9 +7690,9 @@ bandicoot	ˈbændɪˌkut
 bandicoots	ˈbændɪˌkuts
 bandied	ˈbændid
 banding	ˈbændɪŋ
-bandit	ˈbændət
+bandit	ˈbændɪt
 banditry	ˈbændətri
-bandits	ˈbændəts
+bandits	ˈbændɪts
 bandleader	ˈbændlidɚ
 bandleaders	ˈbændlidɚz
 bandolier	ˌbændəˈlɪr
@@ -7860,11 +7860,11 @@ bapna	ˈbɑpnə
 baptism	ˈbæptɪzəm
 baptismal	bæpˈtɪzməl
 baptisms	ˈbæpˌtɪzəmz
-baptist	ˈbæptəst
+baptist	ˈbæptɪst
 baptista	ˌbæpˈtɪstə
 baptiste	bəpˈtɪst
 baptistery	ˈbæptəstri
-baptists	ˈbæptəsts
+baptists	ˈbæptɪsts
 baptize	bæpˈtaɪz
 baptized	bæpˈtaɪzd
 bar	ˈbɑr
@@ -8036,7 +8036,7 @@ barge	ˈbɑrdʒ
 barged	ˈbɑrdʒd
 barger	ˈbɑrdʒɚ
 bargeron	ˈbɑrɡɚən
-barges	ˈbɑrdʒəz
+barges	ˈbɑrdʒɪz
 barging	ˈbɑrdʒɪŋ
 bargman	ˈbɑrɡmən
 bargmann	ˈbɑrɡmən
@@ -8381,7 +8381,7 @@ basement	ˈbeɪsmənt
 basements	ˈbeɪsmənts
 basenji	bəˈsɛndʒi
 baser	ˈbeɪsɚ
-bases	ˈbeɪsəz
+bases	ˈbeɪsɪz
 basey	ˈbeɪsi
 basford	ˈbæsfɚd
 basgall	ˈbæsɡəl
@@ -8484,7 +8484,7 @@ bastard	ˈbæstɚd
 bastard's	ˈbæstɚdz
 bastards	ˈbæstɚdz
 baste	ˈbeɪst
-basted	ˈbeɪstəd
+basted	ˈbeɪstɪd
 bastedo	bɑˈsteɪdoʊ
 basten	ˈbeɪstən
 bastian	ˈbæstʃɪn
@@ -8516,7 +8516,7 @@ batch	ˈbætʃ
 batchelder	ˈbæˌtʃɛldɚ
 batcheller	ˈbætʃəlɚ
 batchelor	ˈbætʃəlɚ
-batches	ˈbætʃəz
+batches	ˈbætʃɪz
 batching	ˈbætʃɪŋ
 batdorf	ˈbætdɔrf
 bate	ˈbeɪt
@@ -8805,7 +8805,7 @@ beachcombers	ˈbitʃˌkoʊmɚz
 beached	ˈbitʃt
 beachem	ˈbikɪm
 beacher	ˈbitʃɚ
-beaches	ˈbitʃəz
+beaches	ˈbitʃɪz
 beachfront	ˈbitʃfrɑnt
 beachfronts	ˈbitʃfrɑnts
 beachhead	ˈbitʃˌhɛd
@@ -8872,7 +8872,7 @@ bearable	ˈbɛrəbəl
 bearably	ˈbɛrəbli
 bearce	ˈbɝs
 beard	ˈbɪrd
-bearded	ˈbɪrdəd
+bearded	ˈbɪrdɪd
 bearden	ˈbɪrdən
 beardmore	ˈbɪrdˌmɔr
 beards	ˈbɪrdz
@@ -8920,7 +8920,7 @@ beatnik	ˈbitnɪk
 beatniks	ˈbitnɪks
 beato	biˈætoʊ
 beaton	ˈbitən
-beatrice	ˈbiətrəs
+beatrice	ˈbiətrɪs
 beatrice's	ˈbiətrɪsɪz
 beatrix	ˈbitrɪks
 beats	ˈbits
@@ -8976,7 +8976,7 @@ beazer	ˈbizɚ
 beazley	ˈbizˌli
 bebb	ˈbɛb
 bebber	ˈbɛbɚ
-bebbits	ˈbɛbəts
+bebbits	ˈbɛbɪts
 bebe	ˈbibi
 bebe's	ˈbibiz
 bebear	bəˈbɪr
@@ -9335,7 +9335,7 @@ beiersdorf	ˈbaɪrzˌdɔrf
 beige	ˈbeɪʒ
 beige's	ˈbeɪʒəz
 beigel	ˈbaɪɡəl
-beiges	ˈbeɪʒəz
+beiges	ˈbeɪʒɪz
 beighley	ˈbeɪɡli
 beightol	ˈbeɪtəl
 beijer	ˈbaɪr
@@ -9593,7 +9593,7 @@ belsky	ˈbɛlski
 belson	ˈbɛlsən
 belt	ˈbɛlt
 belt's	ˈbɛlts
-belted	ˈbɛltəd
+belted	ˈbɛltɪd
 belter	ˈbɛltɚ
 belth	ˈbɛlθ
 belting	ˈbɛltɪŋ
@@ -10559,8 +10559,8 @@ bickner	ˈbɪknɚ
 bicksler	ˈbɪkslɚ
 bickwit	ˈbɪkwɪt
 bicoastal	bɪˈkoʊstəl
-bicuspid	baɪˈkʌspəd
-bicuspids	baɪˈkʌspədz
+bicuspid	baɪˈkʌspɪd
+bicuspids	baɪˈkʌspɪdz
 bicycle	ˈbaɪsɪkəl
 bicycled	ˈbaɪsɪkəld
 bicycles	ˈbaɪsɪkəlz
@@ -10913,7 +10913,7 @@ bio	ˌbaɪˈoʊ
 bio's	ˌbaɪˈoʊz
 biochem	ˈbaɪətʃəm
 biochemical	ˌbaɪoʊˈkɛməkəl
-biochemist	ˌbaɪoʊˈkɛməst
+biochemist	ˌbaɪoʊˈkɛmɪst
 biochemistry	ˌbaɪoʊˈkɛməstri
 biocine	ˈbaɪəˌsin
 biocontrol	ˌbaɪəˈkɑntrɑl
@@ -11124,8 +11124,8 @@ bischofberger	ˈbɪʃɔfbɚɡɚ
 bischoff	ˈbɪskhɔf
 biscoe	bɪˈskoʊ
 biscotti	bɪˈskɔti
-biscuit	ˈbɪskət
-biscuits	ˈbɪskəts
+biscuit	ˈbɪskɪt
+biscuits	ˈbɪskɪts
 bise	ˈbaɪz
 bisek	ˈbɪsɪk
 bisel	ˈbɪsəl
@@ -11467,9 +11467,9 @@ blassie's	ˈblæsiz
 blassingame	blɑsɪŋˈɡɑmi
 blast	ˈblæst
 blastdown	ˈblæstˌdaʊn
-blasted	ˈblæstəd
+blasted	ˈblæstɪd
 blaster	ˈblæstɚ
-blastfurnace	ˈblæstˌfɝnəs
+blastfurnace	ˈblæstˌfɝnɪs
 blasting	ˈblæstɪŋ
 blastoderm	ˈblæstədɚm
 blastoff	ˈblæˌstɔf
@@ -11675,7 +11675,7 @@ blockers	ˈblɑkɚz
 blockhead	ˈblɑkˌhɛd
 blockheads	ˈblɑkˌhɛdz
 blockhouse	ˈblɑkˌhaʊs
-blockhouses	ˈblɑkˌhaʊsəz
+blockhouses	ˈblɑkˌhaʊsɪz
 blocking	ˈblɑkɪŋ
 blocks	ˈblɑks
 blocs	ˈblɑks
@@ -11768,14 +11768,14 @@ blossoms	ˈblɑsəmz
 blot	ˈblɑt
 blotch	ˈblɑttʃ
 blotched	ˈblɑttʃt
-blotches	ˈblɑttʃəz
+blotches	ˈblɑttʃɪz
 blotchier	ˈblɑttʃiɚ
 blotchiest	ˈblɑttʃiəst
 blotching	ˈblɑttʃɪŋ
 blotchy	ˈblɑttʃi
 blotnick	ˈblɑtnɪk
 blots	ˈblɑts
-blotted	ˈblɑtəd
+blotted	ˈblɑtɪd
 blotter	ˈblɑtɚ
 blotting	ˈblɑtɪŋ
 blouch	ˈblaʊtʃ
@@ -11783,7 +11783,7 @@ blough	ˈblaʊ
 blouin	blˈwin
 blount	ˈblaʊnt
 blouse	ˈblaʊs
-blouses	ˈblaʊsəz
+blouses	ˈblaʊsɪz
 blow	ˈbloʊ
 blowdried	ˈbloʊˌdraɪd
 blowdries	ˈbloʊˌdraɪz
@@ -11814,7 +11814,7 @@ blowpipe	ˈbloʊˌpaɪp
 blowpipes	ˈbloʊˌpaɪps
 blows	ˈbloʊz
 blowtorch	ˈbloʊˌtɔrtʃ
-blowtorches	ˈbloʊˌtɔrtʃəz
+blowtorches	ˈbloʊˌtɔrtʃɪz
 blowup	ˈbloʊˌʌp
 blowy	ˈbloʊi
 bloxham	ˈblɑksəm
@@ -11837,7 +11837,7 @@ blueberry	ˈbluˌbɛri
 bluebird	ˈbluˌbɝd
 bluebirds	ˈbluˌbɝdz
 blueblood	ˈbluˌblʌd
-blueblooded	ˈbluˌblʌdəd
+blueblooded	ˈbluˌblʌdɪd
 bluebloods	ˈbluˌblʌdz
 bluebonnet	ˈbluˌbɑnət
 bluebonnets	ˈbluˌbɑnəts
@@ -11907,7 +11907,7 @@ blundering	ˈblʌndɚɪŋ
 blunders	ˈblʌndɚz
 blunk	ˈblʌŋk
 blunt	ˈblʌnt
-blunted	ˈblʌntəd
+blunted	ˈblʌntɪd
 blunter	ˈblʌntɚ
 bluntest	ˈblʌntəst
 blunting	ˈblʌntɪŋ
@@ -11927,7 +11927,7 @@ blurton	ˈblɝtən
 blurts	ˈblɝts
 blush	ˈblʌʃ
 blushed	ˈblʌʃt
-blushes	ˈblʌʃəz
+blushes	ˈblʌʃɪz
 blushing	ˈblʌʃɪŋ
 blust	ˈblʌst
 bluster	ˈblʌstɚ
@@ -11955,7 +11955,7 @@ board	ˈbɔrd
 board's	ˈbɔrdz
 boarda	ˈbɔrdə
 boardbent	ˈbɔrdˌbɛnt
-boarded	ˈbɔrdəd
+boarded	ˈbɔrdɪd
 boarder	ˈbɔrdɚ
 boarders	ˈbɔrdɚz
 boardgame	ˈbɔrdˌɡeɪm
@@ -11977,7 +11977,7 @@ boart	ˈbɔrt
 boas	ˈboʊəz
 boase	ˈboʊz
 boast	ˈboʊst
-boasted	ˈboʊstəd
+boasted	ˈboʊstɪd
 boastful	ˈboʊstfəl
 boasting	ˈboʊstɪŋ
 boasts	ˈboʊsts
@@ -12426,7 +12426,7 @@ bolstering	ˈboʊlstɚɪŋ
 bolsters	ˈboʊlstɚz
 bolt	ˈboʊlt
 bolte	ˈboʊlt
-bolted	ˈboʊltəd
+bolted	ˈboʊltɪd
 bolten	ˈboʊltən
 bolter	ˈboʊltɚ
 bolthouse	ˈboʊltˌhaʊs
@@ -12500,7 +12500,7 @@ bond's	ˈbɑndz
 bondage	ˈbɑndɪdʒ
 bondar	bənˈdɑr
 bonde	ˈbɑnd
-bonded	ˈbɑndəd
+bonded	ˈbɑndɪd
 bonderman	ˈbɑndɚmən
 bondholder	ˈbɑndˌhoʊldɚ
 bondholders	ˈbɑndˌhoʊldɚz
@@ -13156,7 +13156,7 @@ bouncy	ˈbaʊnsi
 bound	ˈbaʊnd
 boundaries	ˈbaʊndɚiz
 boundary	ˈbaʊndɚi
-bounded	ˈbaʊndəd
+bounded	ˈbaʊndɪd
 bounder	ˈbaʊndɚ
 bounding	ˈbaʊndɪŋ
 boundless	ˈbaʊndləs
@@ -13420,7 +13420,7 @@ bracelet	ˈbreɪslət
 bracelets	ˈbreɪslɪts
 bracer	ˈbreɪsɚ
 bracero	brɑˈtʃɛroʊ
-braces	ˈbreɪsəz
+braces	ˈbreɪsɪz
 bracewell	ˈbreɪˌswɛl
 bracey	ˈbreɪsi
 brach	ˈbrætʃ
@@ -13544,7 +13544,7 @@ brainstorms	ˈbreɪnˌstɔrmz
 braintree	ˈbreɪnˌtri
 brainwash	ˈbreɪnˌwɑʃ
 brainwashed	ˈbreɪnˌwɑʃt
-brainwashes	ˈbreɪnˌwɑʃəz
+brainwashes	ˈbreɪnˌwɑʃɪz
 brainwashing	ˈbreɪnˌwɑʃɪŋ
 brainy	ˈbreɪni
 braise	ˈbreɪz
@@ -13605,7 +13605,7 @@ branch's	ˈbræntʃɪz
 branche	ˈbræntʃ
 brancheau	brənˈʃoʊ
 branched	ˈbræntʃt
-branches	ˈbræntʃəz
+branches	ˈbræntʃɪz
 branching	ˈbræntʃɪŋ
 branchlet	ˈbræntʃlət
 branchlets	ˈbræntʃləts
@@ -13880,7 +13880,7 @@ bream	ˈbrim
 brean	ˈbrin
 brearley	ˈbrɝli
 breast	ˈbrɛst
-breasted	ˈbrɛstəd
+breasted	ˈbrɛstɪd
 breastfed	ˈbrɛstˌfɛd
 breastfeed	ˈbrɛstfid
 breastfeeding	ˈbrɛstfidɪŋ
@@ -14154,7 +14154,7 @@ bridgeman	ˈbrɪdʒmən
 bridgeport	ˈbrɪdʒˌpɔrt
 bridger	ˈbrɪdʒɚ
 bridgers	ˈbrɪdʒɚz
-bridges	ˈbrɪdʒəz
+bridges	ˈbrɪdʒɪz
 bridgestone	ˈbrɪdʒˌstoʊn
 bridgestone's	ˈbrɪdʒˌstoʊnz
 bridget	ˈbrɪdʒət
@@ -14337,7 +14337,7 @@ britains	ˈbrɪtənz
 britannia	brɪˈtæniə
 britannica	brɪˈtænɪkə
 britcher	ˈbrɪtʃɚ
-britches	ˈbrɪtʃəz
+britches	ˈbrɪtʃɪz
 brite	ˈbraɪt
 britian	ˈbrɪʃən
 british	ˈbrɪtɪʃ
@@ -14576,7 +14576,7 @@ brony	ˈbroʊˌni
 bronze	ˈbrɑnz
 bronzed	ˈbrɑnzd
 bronzen	ˈbrɑnzən
-bronzes	ˈbrɑnzəz
+bronzes	ˈbrɑnzɪz
 brooch	ˈbrutʃ
 brood	ˈbrud
 brooded	ˈbrudɪd
@@ -14787,7 +14787,7 @@ bruins	ˈbruɪnz
 bruinsma	bruˈɪnsmə
 bruise	ˈbruz
 bruised	ˈbruzd
-bruises	ˈbruzəz
+bruises	ˈbruzɪz
 bruising	ˈbruzɪŋ
 brule	ˈbrul
 bruley	ˈbruli
@@ -15091,8 +15091,8 @@ buddenhagen	ˈbʌdɪnhəɡən
 buddha	ˈbudə
 buddha's	ˈbudəz
 buddhism	ˈbudɪzəm
-buddhist	ˈbudəst
-buddhists	ˈbudəsts
+buddhist	ˈbudɪst
+buddhists	ˈbudɪsts
 buddie	ˈbʌdi
 buddier	ˈbʌdiɚ
 buddiers	ˈbʌdiɚz
@@ -15107,7 +15107,7 @@ budged	ˈbʌdʒd
 budget	ˈbʌdʒɪt
 budget's	ˈbʌdʒɪts
 budgetary	ˈbʌdʒɪˌtɛri
-budgeted	ˈbʌdʒɪtəd
+budgeted	ˈbʌdʒɪtɪd
 budgeteer	ˌbʌdʒɪˈtɪr
 budgeteers	ˌbʌdʒɪˈtɪrz
 budgeting	ˈbʌdʒɪtɪŋ
@@ -15421,7 +15421,7 @@ bunce	ˈbʌns
 bunch	ˈbʌntʃ
 bunche	ˈbʌntʃ
 bunched	ˈbʌntʃt
-bunches	ˈbʌntʃəz
+bunches	ˈbʌntʃɪz
 bunching	ˈbʌntʃɪŋ
 bunchy	ˈbʌntʃi
 bund	ˈbʌnd
@@ -15847,7 +15847,7 @@ bushel	ˈbʊʃəl
 bushell	ˈbʊʃəl
 bushels	ˈbʊʃəlz
 busher	ˈbʊʃɚ
-bushes	ˈbʊʃəz
+bushes	ˈbʊʃɪz
 bushey	ˈbʊʃi
 bushings	ˈbʊʃɪŋz
 bushkin	ˈbʊʃˌkɪn
@@ -15870,7 +15870,7 @@ busily	ˈbɪzəli
 business	ˈbɪznəs
 business'	ˈbɪznɪs
 business's	ˈbɪznɪsɪz
-businesses	ˈbɪznəsəz
+businesses	ˈbɪznəsɪz
 businesses'	ˈbɪzˌnɛsɪz
 businessland	ˈbɪznɪˌslænd
 businesslike	ˈbɪznɪˌslaɪk
@@ -15904,7 +15904,7 @@ bussell	ˈbʌsəl
 bussen	ˈbʌsən
 busser	ˈbʌsɚ
 bussert	ˈbʌsɚt
-busses	ˈbʌsəz
+busses	ˈbʌsɪz
 bussey	ˈbʌsi
 bussi	ˈbʌsi
 bussie	ˈbʌsi
@@ -16021,7 +16021,7 @@ buttonville	ˈbʌtənˌvɪl
 buttram	ˈbʌˌtræm
 buttress	ˈbʌtrəs
 buttressed	ˈbʌtrəst
-buttresses	ˈbʌtrəsəz
+buttresses	ˈbʌtrəsɪz
 buttressing	ˈbʌtrəsɪŋ
 buttrey	ˈbʌtri
 buttrick	ˈbʌtrɪk
@@ -16174,7 +16174,7 @@ cabanas	kəˈbænəz
 cabaniss	ˈkæbənɪs
 cabaret	ˌkæbɚˈeɪ
 cabarets	ˌkæbɚˈeɪz
-cabbage	ˈkæbədʒ
+cabbage	ˈkæbɪdʒ
 cabbages	ˈkæbɪdʒɪz
 cabbie	ˈkæbi
 cabbies	ˈkæbiz
@@ -16234,7 +16234,7 @@ cabriolet	ˌkæbrioʊˈleɪ
 cabs	ˈkæbz
 cac	ˈkæk
 cac's	ˈkæks
-cacace	ˈkækəs
+cacace	ˈkækɪs
 cacaci	kəˈkɑsi
 cacao	kəˈkeɪoʊ
 caccamise	kɑˈkɑmɪs
@@ -16329,7 +16329,7 @@ cafeterias	ˌkæfəˈtɪriəz
 cafetizer	ˈkæfɪˌtaɪzɚ
 caffee	ˈkæfi
 caffeinate	ˈkæfɪˌneɪt
-caffeinated	ˈkæfɪˌneɪtəd
+caffeinated	ˈkæfɪˌneɪtɪd
 caffeine	kæˈfin
 cafferty	ˈkæfɚti
 caffery	ˈkæfɚi
@@ -16488,7 +16488,7 @@ cali	ˈkɑli
 calia	ˈkɑliə
 caliber	ˈkæləbɚ
 calibrate	ˈkæləˌbreɪt
-calibrated	ˈkæləˌbreɪtəd
+calibrated	ˈkæləˌbreɪtɪd
 calibration	ˌkæləˈbreɪʃən
 calico	ˈkæləˌkoʊ
 calida	kɑˈlidə
@@ -16521,7 +16521,7 @@ call	ˈkɔl
 call's	ˈkɔlz
 calla	ˈkælə
 callable	ˈkɔləbəl
-callace	ˈkæləs
+callace	ˈkælɪs
 callaghan	ˈkæləhæn
 callaham	ˈkæləˌhæm
 callahan	ˈkæləˌhæn
@@ -16638,7 +16638,7 @@ calvin	ˈkælvən
 calvin's	ˈkælvənz
 calvina	kɑlˈvinə
 calving	ˈkævɪŋ
-calvinist	ˈkælvənəst
+calvinist	ˈkælvənɪst
 calvino	ˌkɔlˈvinoʊ
 calvo	ˈkɑlvoʊ
 calypso	kəˈlɪpˌsoʊ
@@ -16783,7 +16783,7 @@ campsite	ˈkæmpˌsaɪt
 campsites	ˈkæmpˌsaɪts
 campton	ˈkæmptən
 campus	ˈkæmpəs
-campuses	ˈkæmpəsəz
+campuses	ˈkæmpəsɪz
 campuzano	kɑmpuˈzɑnoʊ
 campy	ˈkæmpi
 camro	ˈkæmroʊ
@@ -16854,7 +16854,7 @@ cancio	ˈkænsioʊ
 cancom	ˈkæŋkəm
 cancro	ˈkɑnkroʊ
 cancun	ˈkæŋkən
-candace	ˈkændəs
+candace	ˈkændɪs
 candee	ˈkænˈdi
 candela	ˌkænˈdɛlə
 candelabra	ˌkændəˈlɑbrə
@@ -16865,7 +16865,7 @@ candellin	ˈkændəlɪn
 candia	ˈkændiə
 candice	ˈkændɪs
 candice's	ˈkændɪsɪz
-candid	ˈkændəd
+candid	ˈkændɪd
 candida	ˈkændɪdə
 candidacies	ˈkændədəsiz
 candidacy	ˈkændɪdəsi
@@ -16972,7 +16972,7 @@ cano	ˈkɑnoʊ
 canoe	kəˈnu
 canoed	kəˈnud
 canoeing	kəˈnuɪŋ
-canoeist	kəˈnuəst
+canoeist	kəˈnuɪst
 canoes	kəˈnuz
 canoga	kəˈnoʊɡə
 canola	kəˈnoʊlə
@@ -17173,7 +17173,7 @@ capriati	ˌkæpriˈɑti
 capriati's	ˌkæpriˈɑtiz
 caprica	ˈkæprɪkə
 caprice	kəˈpris
-caprices	kəˈprisəz
+caprices	kəˈprisɪz
 capricious	kəˈprɪʃəs
 capriciously	kəˈprɪʃɪsli
 capricorn	ˈkæprəkɔrn
@@ -17430,7 +17430,7 @@ caribou	ˈkɛrɪˌbu
 caricature	ˈkɛrəkətʃɚ
 caricatured	kɚˈɪkətʃɚd
 caricatures	kɚˈɪkətʃɚz
-caricaturist	ˈkɛrəkətʃɚəst
+caricaturist	ˈkɛrəkətʃɚɪst
 carico	kɑˈrikoʊ
 caricom	ˈkɛrɪˌkɑm
 caricom's	ˈkɛrɪˌkɑmz
@@ -17768,10 +17768,10 @@ carteret's	ˌkɑrtɚˈɛts
 carters	ˈkɑrtɚz
 cartersville	ˈkɑrtɚzˌvɪl
 cartesian	kɑrˈtiʒən
-carthage	ˈkɑrθədʒ
+carthage	ˈkɑrθɪdʒ
 carthaginian	ˌkɑrθəˈdʒɪniən
 cartier	ˈkɑrtiɚ
-cartilage	ˈkɑrtələdʒ
+cartilage	ˈkɑrtəlɪdʒ
 carting	ˈkɑrtɪŋ
 cartland	ˈkɑrtlənd
 cartledge	ˈkɑrtˌlɛdʒ
@@ -17781,16 +17781,16 @@ cartmill	ˈkɑrtˌmɪl
 cartner	ˈkɑrtnɚ
 carton	ˈkɑrtən
 cartoneros	ˌkɑrˌtoʊˈnɛroʊs
-cartonnage	ˈkɑrtənədʒ
+cartonnage	ˈkɑrtənɪdʒ
 cartons	ˈkɑrtənz
 cartoon	kɑrˈtun
 cartooning	kɑrˈtunɪŋ
-cartoonist	kɑrˈtunəst
+cartoonist	kɑrˈtunɪst
 cartoonists	kɑrˈtunɪsts
 cartoons	kɑrˈtunz
 cartrette	ˌkɑrˈtrɛt
 cartridge	ˈkɑrtrədʒ
-cartridges	ˈkɑrtrədʒəz
+cartridges	ˈkɑrtrədʒɪz
 carts	ˈkɑrts
 cartusciello	kɑrˌtusiˈɛloʊ
 cartwheel	ˈkɑrˌtwil
@@ -17872,7 +17872,7 @@ caseload	ˈkeɪˌsloʊd
 caseloads	ˈkæsəˌloʊdz
 casera	kəˈsɛrə
 caserta	kɑˈsɛrtə
-cases	ˈkeɪsəz
+cases	ˈkeɪsɪz
 casesa	kəˈsɛsə
 casework	ˈkeɪˌswɝk
 caseworker	ˈkeɪˌswɝkɚ
@@ -18147,7 +18147,7 @@ catchall	ˈkæˌtʃɔl
 catcher	ˈkæˌtʃɝ
 catcher's	ˈkæˌtʃɝz
 catchers	ˈkæˌtʃɝz
-catches	ˈkætʃəz
+catches	ˈkætʃɪz
 catching	ˈkætʃɪŋ
 catchings	ˈkætʃɪŋz
 catchment	ˈkætʃmənt
@@ -18292,7 +18292,7 @@ causby	ˈkɔzbi
 cause	ˈkɑz
 caused	ˈkɑzd
 causer	ˈkɔzɚ
-causes	ˈkɑzəz
+causes	ˈkɑzɪz
 causeway	ˈkɑzˌweɪ
 causeways	ˈkɔzˌweɪz
 causey	ˈkɔzi
@@ -18390,7 +18390,7 @@ caymans	ˈkeɪmənz
 cayne	ˈkeɪn
 cayson	ˈkeɪsən
 cayton	ˈkeɪtən
-cayuses	ˈkaɪˌusəz
+cayuses	ˈkaɪˌusɪz
 caywood	ˈkeɪˌwʊd
 cazares	kɑˈzɑrɛs
 cazenove	ˈkæzəˌnoʊv
@@ -18453,7 +18453,7 @@ cedar	ˈsidɚ
 cedar-rapids	ˈsidɚˈræpɪdz
 cedars	ˈsidɚz
 cede	ˈsid
-ceded	ˈsidəd
+ceded	ˈsidɪd
 cedeno	tʃɛˈdɛnoʊ
 ceder	ˈsidɚ
 cederberg	ˈsidɚbɚɡ
@@ -18536,7 +18536,7 @@ celled	ˈsɛld
 celli	ˈtʃɛli
 cellini	tʃɛˈlini
 cellio	ˈtʃɛlioʊ
-cellist	ˈtʃɛləst
+cellist	ˈtʃɛlɪst
 cellmark	ˈsɛlˌmɑrk
 cellmark's	ˈsɛlˌmɑrks
 cellnet	ˈsɛlˌnɛt
@@ -18958,7 +18958,7 @@ chancellor	ˈtʃænsəlɚ
 chancellor's	ˈtʃænsəlɚz
 chancellors	ˈtʃænsəlɚz
 chancery	ˈtʃænsɚi
-chances	ˈtʃænsəz
+chances	ˈtʃænsɪz
 chancey	ˈtʃænsi
 chancy	ˈtʃænsi
 chand	ˈtʃænd
@@ -18985,7 +18985,7 @@ changeover	ˈtʃeɪnˌdʒoʊvɚ
 changeovers	ˈtʃeɪnˌdʒoʊvɚz
 changer	ˈtʃeɪndʒɚ
 changers	ˈtʃeɪndʒɚz
-changes	ˈtʃeɪndʒəz
+changes	ˈtʃeɪndʒɪz
 changing	ˈtʃeɪndʒɪŋ
 changsho	ˈtʃæŋˈʃoʊ
 chanin	ˈtʃænɪn
@@ -19061,7 +19061,7 @@ characterization	ˌkɛrəktɚɪˈzeɪʃən
 characterizations	ˌkɛrəktɚɪˈzeɪʃənz
 characterize	ˈkɛrəktɚˌaɪz
 characterized	ˈkɛrəktɚˌaɪzd
-characterizes	ˈkɛrəktɚˌaɪzəz
+characterizes	ˈkɛrəktɚˌaɪzɪz
 characterizing	ˈkɛrəktɚˌaɪzɪŋ
 characters	ˈkærəktɚz
 characters'	ˈtʃɛrəktɚz
@@ -19089,7 +19089,7 @@ chargebacks	ˈtʃɑrdʒˌbæks
 charged	ˈtʃɑrdʒd
 charger	ˈtʃɑrdʒɚ
 chargers	ˈtʃɑrdʒɚz
-charges	ˈtʃɑrdʒəz
+charges	ˈtʃɑrdʒɪz
 chargeurs	tʃɑrɡˈjurz
 charging	ˈtʃɑrdʒɪŋ
 chargit	ˈtʃɑrdʒɪt
@@ -19167,7 +19167,7 @@ charring	ˈtʃɑrɪŋ
 charron	ˈtʃɛrən
 charry	ˈtʃæri
 chart	ˈtʃɑrt
-charted	ˈtʃɑrtəd
+charted	ˈtʃɑrtɪd
 charter	ˈtʃɑrtɚ
 charter's	ˈtʃɑrtɚz
 chartered	ˈtʃɑrtɚd
@@ -19195,7 +19195,7 @@ chased	ˈtʃeɪst
 chasen	ˈtʃeɪsən
 chaser	ˈtʃeɪsɚ
 chasers	ˈtʃeɪsɚz
-chases	ˈtʃeɪsəz
+chases	ˈtʃeɪsɪz
 chasin	ˈtʃæsɪn
 chasing	ˈtʃeɪsɪŋ
 chaska	ˈtʃæskə
@@ -19236,7 +19236,7 @@ chattahoochee's	ˌtʃætəˈhutʃiz
 chattanooga	ˌtʃætəˈnuɡə
 chattanooga's	ˌtʃætəˈnuɡəz
 chattanuga	ˌtʃætəˈnuɡə
-chatted	ˈtʃætəd
+chatted	ˈtʃætɪd
 chattel	ˈtʃætəl
 chatter	ˈtʃætɚ
 chattering	ˈtʃætɚɪŋ
@@ -19272,9 +19272,9 @@ chautauquan	ʃəˈtɔkwən
 chautauquans	ʃəˈtɔkwənz
 chauvin	ʃoʊˈvæn
 chauvinism	ˈʃoʊvəˌnɪzəm
-chauvinist	ˈʃoʊvənəst
+chauvinist	ˈʃoʊvənɪst
 chauvinistic	ˌtʃoʊvəˈnɪstɪk
-chauvinists	ˈʃoʊvənəsts
+chauvinists	ˈʃoʊvənɪsts
 chavalit	tʃəˈvɑlɪt
 chavarria	tʃəˈværiə
 chavers	ˈtʃeɪvɚz
@@ -19313,7 +19313,7 @@ cheapness	ˈtʃipnəs
 cheapo	ˈtʃiˌpoʊ
 cheapskate	ˈtʃipˌskeɪt
 cheat	ˈtʃit
-cheated	ˈtʃitəd
+cheated	ˈtʃitɪd
 cheater	ˈtʃitɚ
 cheaters	ˈtʃitɚz
 cheatham	ˈtʃitəm
@@ -19442,7 +19442,7 @@ chemins	ˈtʃɛmɪnz
 chemise	ʃəˈmiz
 chemist	ˈkɛmɪst
 chemistry	ˈkɛməstri
-chemists	ˈkɛməsts
+chemists	ˈkɛmɪsts
 chemlawn	ˈkɛmˌlɔn
 chemlawn's	ˈkɛmˌlɔnz
 chemo	ˈkimoʊ
@@ -19542,7 +19542,7 @@ chessman	ˈtʃɛsmən
 chesson	ˈtʃɛsən
 chest	ˈtʃɛst
 chestang	ˈtʃɛstəŋ
-chested	ˈtʃɛstəd
+chested	ˈtʃɛstɪd
 chester	ˈtʃɛstɚ
 chesterfield	ˈtʃɛstɚˌfild
 chesterman	ˈtʃɛstɚmən
@@ -19870,7 +19870,7 @@ chlordane	ˈklɔrˌdeɪn
 chloric	ˈklɔrɪk
 chloride	ˈklɔraɪd
 chlorinate	ˈklɔrəˌneɪt
-chlorinated	ˈklɔrəˌneɪtəd
+chlorinated	ˈklɔrəˌneɪtɪd
 chlorinating	ˈklɔrəˌneɪtɪŋ
 chlorine	ˈklɔrin
 chloris	ˈklɔrɪs
@@ -19898,7 +19898,7 @@ choi	ˈtʃɔɪ
 choice	ˈtʃɔɪs
 choicer	ˈtʃɔɪsɚ
 choicers	ˈtʃɔɪsɚz
-choices	ˈtʃɔɪsəz
+choices	ˈtʃɔɪsɪz
 choicest	ˈtʃɔɪsəst
 choiniere	ˈʃɔɪniɛr
 choinski	ˈtʃɔɪnski
@@ -19934,7 +19934,7 @@ chook	ˈtʃʊk
 choon	ˈtʃun
 choong	ˈtʃuŋ
 choose	ˈtʃuz
-chooses	ˈtʃuzəz
+chooses	ˈtʃuzɪz
 choosing	ˈtʃuzɪŋ
 choosy	ˈtʃuzi
 chop	ˈtʃɑp
@@ -20368,12 +20368,12 @@ circled	ˈsɝkəld
 circles	ˈsɝkəlz
 circling	ˈsɝkəlɪŋ
 circon	ˈsɝkɑn
-circuit	ˈsɝkət
-circuit's	ˈsɝkəts
-circuited	ˈsɝkətɪd
+circuit	ˈsɝkɪt
+circuit's	ˈsɝkɪts
+circuited	ˈsɝkɪtɪd
 circuitous	sɚkˈjuɪtəs
 circuitry	ˈsɝkətri
-circuits	ˈsɝkəts
+circuits	ˈsɝkɪts
 circular	ˈsɝkjəlɚ
 circularize	ˈsɝkjəlɚˌaɪz
 circularizing	ˈsɝkjəlɚˌaɪzɪŋ
@@ -20396,7 +20396,7 @@ circumscribed	ˌsɝkəmˈskraɪbd
 circumspect	ˈsɝkəmˌspɛkt
 circumspection	ˌsɝkəmˈspɛkʃən
 circumstance	ˈsɝkəmˌstæns
-circumstances	ˈsɝkəmˌstænsəz
+circumstances	ˈsɝkəmˌstænsɪz
 circumstantial	ˌsɝkəmˈstænʃəl
 circumstantially	ˌsɝkəmˈstænʃəˌli
 circumvene	ˌsɝkəmˈvin
@@ -20407,7 +20407,7 @@ circumvention	ˌsɝkəmˈvɛntʃən
 circumvents	ˌsɝkəmˈvɛnts
 circus	ˈsɝkəs
 circus's	ˈsɝkəsɪz
-circuses	ˈsɝkəsəz
+circuses	ˈsɝkəsɪz
 cirelli	sɪˈrɛˌli
 ciresi	sɚˈɛsi
 ciriaco	ˌsɪriˈɑˌkoʊ
@@ -20448,7 +20448,7 @@ citadel's	ˈsɪtəˌdɛlz
 citation	saɪˈteɪʃən
 citations	saɪˈteɪʃənz
 cite	ˈsaɪt
-cited	ˈsaɪtəd
+cited	ˈsaɪtɪd
 cites	ˈsaɪts
 citgo	ˈsɪtɡoʊ
 citi	ˈsɪti
@@ -20672,12 +20672,12 @@ classaction	ˈklæˈsækʃən
 classactions	ˈklæˈsækʃənz
 classed	ˈklæst
 classen	ˈklæsən
-classes	ˈklæsəz
+classes	ˈklæsɪz
 classic	ˈklæsɪk
 classical	ˈklæsɪkəl
 classically	ˈklæsɪkli
 classicism	ˈklæsɪˌsɪzəm
-classicist	ˈklæsəsəst
+classicist	ˈklæsəsɪst
 classics	ˈklæsɪks
 classier	ˈklæsiɚ
 classifiable	ˈklæsəˌfaɪəbəl
@@ -20719,7 +20719,7 @@ clause	ˈklɔz
 clausell	ˈklɔzəl
 clausen	ˈklaʊsən
 clauser	ˈklɔzɚ
-clauses	ˈklɔzəz
+clauses	ˈklɔzɪz
 clausing	ˈklɔzɪŋ
 clauson	ˈklɔzən
 clauss	ˈklɔs
@@ -20799,7 +20799,7 @@ clearwater	ˈklɪrˌwɔtɚ
 cleary	ˈklɪri
 cleat	ˈklit
 cleats	ˈklits
-cleavage	ˈklivədʒ
+cleavage	ˈklivɪdʒ
 cleave	ˈkliv
 cleaveland	ˈklivlənd
 cleavenger	ˈklivɪndʒɚ
@@ -20848,7 +20848,7 @@ clemson	ˈklɛmsən
 clench	ˈklɛntʃ
 clenched	ˈklɛntʃt
 clencher	ˈklɛntʃɚ
-clenches	ˈklɛntʃəz
+clenches	ˈklɛntʃɪz
 clendaniel	ˈklɛndəˌnil
 clendenen	ˈklɛndənən
 clendenin	ˈklɛndɪnɪn
@@ -20952,7 +20952,7 @@ clinard	ˈklɪnɚd
 clinch	ˈklɪntʃ
 clinched	ˈklɪntʃt
 clincher	ˈklɪntʃɚ
-clinches	ˈklɪntʃəz
+clinches	ˈklɪntʃɪz
 clinching	ˈklɪntʃɪŋ
 cline	ˈklaɪn
 clines	ˈklaɪnz
@@ -21098,7 +21098,7 @@ cloths	ˈklɔθs
 clotilda	kləˈtɪldə
 clots	ˈklɑts
 clott	ˈklɑt
-clotted	ˈklɑtəd
+clotted	ˈklɑtɪd
 clotting	ˈklɑtɪŋ
 cloture	ˈkloʊtʃɚ
 clouatre	ˈklaʊətr
@@ -21181,7 +21181,7 @@ clustering	ˈklʌstɚɪŋ
 clusters	ˈklʌstɚz
 clutch	ˈklʌtʃ
 clutched	ˈklʌtʃt
-clutches	ˈklʌtʃəz
+clutches	ˈklʌtʃɪz
 clutching	ˈklʌtʃɪŋ
 clute	ˈklut
 clutter	ˈklʌtɚ
@@ -21215,7 +21215,7 @@ co-leaders	koʊˈlidɚz
 co-op	ˈkoʊˌɑp
 co-operative	ˌkoʊˈɑˌpɝətɪv
 co-opt	koʊˈɑpt
-co-opted	koʊˈɑptəd
+co-opted	koʊˈɑptɪd
 co-owner	ˈkoʊˌoʊnɚ
 co-wife	ˈkoʊˈwaɪf
 co-worker	ˈkoʊˈwɝkɚ
@@ -21252,7 +21252,7 @@ coarse	ˈkɔrs
 coarsening	ˈkɔrsɪnɪŋ
 coarser	ˈkɔrsɚ
 coarticulate	ˌkoʊɑrˈtɪkjuleɪt
-coarticulated	ˌkoʊɑrˈtɪkjuleɪtəd
+coarticulated	ˌkoʊɑrˈtɪkjuleɪtɪd
 coarticulates	ˌkoʊɑrˈtɪkjuleɪts
 coarticulating	ˌkoʊɑrˈtɪkjuleɪtɪŋ
 coarticulation	ˌkoʊɑrˈtɪkjuleɪʃən
@@ -21272,7 +21272,7 @@ coasts	ˈkoʊsts
 coat	ˈkoʊt
 coat's	ˈkoʊts
 coate	ˈkoʊˈeɪt
-coated	ˈkoʊtəd
+coated	ˈkoʊtɪd
 coates	ˈkoʊˈeɪts
 coatesville	ˈkoʊtsˌvɪl
 coating	ˈkoʊtɪŋ
@@ -21462,7 +21462,7 @@ coercion	koʊˈɝʃən
 coercive	koʊˈɝsɪv
 coeur	ˈkur
 coexist	ˌkoʊəɡˈzɪst
-coexisted	ˌkoʊəɡˈzɪstəd
+coexisted	ˌkoʊəɡˈzɪstɪd
 coexistence	ˌkoʊɪɡˈzɪstəns
 coexisting	ˌkoʊɪɡˈzɪstɪŋ
 coey	ˈkoʊi
@@ -21571,7 +21571,7 @@ coin	ˈkɔɪn
 coin's	ˈkɔɪnz
 coinage	ˈkɔɪnɪdʒ
 coincide	ˌkoʊɪnˈsaɪd
-coincided	ˌkoʊənˈsaɪdəd
+coincided	ˌkoʊənˈsaɪdɪd
 coincidence	koʊˈɪnsɪdəns
 coincidences	koʊˈɪnsədənsɪz
 coincident	koʊˈɪnsədənt
@@ -21640,7 +21640,7 @@ colcord	ˈkoʊlkɚd
 cold	ˈkoʊld
 cold-bay	ˈkoʊldˌbeɪ
 cold-blood	ˈkoʊldˈblʌd
-cold-blooded	ˈkoʊldˈblʌdəd
+cold-blooded	ˈkoʊldˈblʌdɪd
 colden	ˈkoʊldən
 colder	ˈkoʊldɚ
 coldest	ˈkoʊldəst
@@ -21737,7 +21737,7 @@ colleague's	ˈkɑliɡz
 colleagues	ˈkɑliɡz
 colleagues'	ˈkɑliɡz
 collect	kəˈlɛkt
-collected	kəˈlɛktəd
+collected	kəˈlɛktɪd
 collectibility	kəˌlɛktɪˈbɪlɪti
 collectible	kəˈlɛktəbəl
 collectibles	kəˈlɛktəbəlz
@@ -21953,8 +21953,8 @@ columbus'	kəˈlʌmbəs
 columbus's	kəˈlʌmbəsɪz
 column	ˈkɑləm
 columned	ˈkɑləmd
-columnist	ˈkɑləmnəst
-columnists	ˈkɑləmnəsts
+columnist	ˈkɑləmnɪst
+columnists	ˈkɑləmnɪsts
 columns	ˈkɑləmz
 colunga	koʊˈluŋɡə
 colussy	kəˈlusi
@@ -22110,7 +22110,7 @@ commemorative	kəˈmɛmrətɪv
 commence	kəˈmɛns
 commenced	kəˈmɛnst
 commencement	kəˈmɛnsmənt
-commences	kəˈmɛnsəz
+commences	kəˈmɛnsɪz
 commencing	kəˈmɛnsɪŋ
 commend	kəˈmɛnd
 commendable	kəˈmɛndəbəl
@@ -22127,7 +22127,7 @@ commentary	ˈkɑmənˌtɛri
 commentator	ˈkɑmənˌteɪtɚ
 commentator's	ˈkɑmənˌteɪtɚz
 commentators	ˈkɑmənˌteɪtɚz
-commented	ˈkɑmɛntəd
+commented	ˈkɑmɛntɪd
 commenter	ˈkɑmɛntɚ
 commenters	ˈkɑmɛntɚz
 commenting	ˈkɑmɛntɪŋ
@@ -22228,9 +22228,9 @@ communique	kəmˈjunəˌkeɪ
 communiques	kəmˌjunɪˈkeɪz
 communism	ˈkɑmjəˌnɪzəm
 communism's	ˈkɑmjəˌnɪzəmz
-communist	ˈkɑmjənəst
-communist's	ˈkɑmjənəsts
-communists	ˈkɑmjənəsts
+communist	ˈkɑmjənɪst
+communist's	ˈkɑmjənɪsts
+communists	ˈkɑmjənɪsts
 communists'	ˈkɑmjunɪsts
 communities	kəmˈjunətiz
 community	kəmˈjunəti
@@ -22309,7 +22309,7 @@ compels	kəmˈpɛlz
 compendium	kəmˈpɛndiəm
 compensable	kəmˈpɛnsəbəl
 compensate	ˈkɑmpənˌseɪt
-compensated	ˈkɑmpənˌseɪtəd
+compensated	ˈkɑmpənˌseɪtɪd
 compensates	ˈkɑmpənˌseɪts
 compensating	ˈkɑmpənˌseɪtɪŋ
 compensation	ˌkɑmpənˈseɪʃən
@@ -22366,7 +22366,7 @@ complemented	ˈkɑmpləˌmɛntɪd
 complementing	ˈkɑmpləˌmɛntɪŋ
 complements	ˈkɑmpləmənts
 complete	kəmˈplit
-completed	kəmˈplitəd
+completed	kəmˈplitɪd
 completely	kəmˈplitli
 completeness	kəmˈplitnəs
 completes	kəmˈplits
@@ -22382,12 +22382,12 @@ complexity	kəmˈplɛksəti
 compliance	kəmˈplaɪəns
 compliant	kəmˈplaɪənt
 complicate	ˈkɑmpləˌkeɪt
-complicated	ˈkɑmpləˌkeɪtəd
+complicated	ˈkɑmpləˌkeɪtɪd
 complicates	ˈkɑmplɪˌkeɪts
 complicating	ˈkɑmpləˌkeɪtɪŋ
 complication	ˌkɑmpləˈkeɪʃən
 complications	ˌkɑmpləˈkeɪʃənz
-complicit	kəmˈplɪsət
+complicit	kəmˈplɪsɪt
 complicities	kəmˈplɪsɪtiz
 complicity	kəmˈplɪsəti
 complied	kəmˈplaɪd
@@ -22403,7 +22403,7 @@ compo	ˈkɑmˌpoʊ
 component	kəmˈpoʊnənt
 components	kəmˈpoʊnənts
 comport	kəmˈpɔrt
-comported	kəmˈpɔrtəd
+comported	kəmˈpɔrtɪd
 comportment	kəmˈpɔrtmənt
 compose	kəmˈpoʊz
 composed	kəmˈpoʊzd
@@ -22425,7 +22425,7 @@ composts	ˈkɑmpoʊsts
 composure	kəmˈpoʊʒɚ
 compote	ˈkɑmpoʊt
 compound	ˈkɑmpaʊnd
-compounded	kəmˈpaʊndəd
+compounded	kəmˈpaʊndɪd
 compounding	kəmˈpaʊndɪŋ
 compounds	ˈkɑmpaʊndz
 comprehend	ˌkɑmpriˈhɛnd
@@ -22439,7 +22439,7 @@ comprehensive	ˌkɑmpriˈhɛnsɪv
 comprehensively	ˌkɑmprɪˈhɛnsɪvli
 compress	ˈkɑmprɛs
 compressed	kəmˈprɛst
-compresses	ˈkɑmprɛsəz
+compresses	ˈkɑmprɛsɪz
 compressing	kəmˈprɛsɪŋ
 compression	kəmˈprɛʃən
 compressor	kəmˈprɛsɚ
@@ -22447,7 +22447,7 @@ compressors	kəmˈprɛsɚz
 comprint	ˈkɑmˌprɪnt
 comprise	kəmˈpraɪz
 comprised	kəmˈpraɪzd
-comprises	kəmˈpraɪzəz
+comprises	kəmˈpraɪzɪz
 comprising	kəmˈpraɪzɪŋ
 compromise	ˈkɑmprəˌmaɪz
 compromised	ˈkɑmprəˌmaɪzd
@@ -22484,10 +22484,10 @@ computation	ˌkɑmpjəˈteɪʃən
 computational	ˌkɑmpjuˈteɪʃənəl
 computations	ˌkɑmpjuˈteɪʃənz
 compute	kəmpˈjut
-computed	kəmpˈjutəd
+computed	kəmpˈjutɪd
 computer	kəmpˈjutɚ
 computer's	kəmpˈjutɚz
-computer-generated	kəmpˈjutɚˈdʒɛnɚˌeɪtəd
+computer-generated	kəmpˈjutɚˈdʒɛnɚˌeɪtɪd
 computercraft	kəmpˈjutɚˌkræft
 computerization	kəmpˌjutɚɪˈzeɪʃən
 computerize	kəmpˈjutɚˌaɪz
@@ -22535,7 +22535,7 @@ conboy	ˈkɑnbɔɪ
 conca	ˈkɑŋkə
 concannon	kənˈkænən
 concatenate	kənˈkætəˌneɪt
-concatenated	kənˈkætəˌneɪtəd
+concatenated	kənˈkætəˌneɪtɪd
 concatenates	kənˈkætəˌneɪts
 concatenating	kənˈkætəˌneɪtɪŋ
 concatenation	kənˌkætəˈneɪʃən
@@ -22551,7 +22551,7 @@ conceded	kənˈsidɪd
 concedes	kənˈsidz
 conceding	kənˈsidɪŋ
 conceit	kənˈsit
-conceited	kənˈsitəd
+conceited	kənˈsitɪd
 conceivable	kənˈsivəbəl
 conceivably	kənˈsivəbli
 conceive	kənˈsiv
@@ -22581,7 +22581,7 @@ concerning	kənˈsɝnɪŋ
 concerns	kənˈsɝnz
 concerns'	kənˈsɝnz
 concert	ˈkɑnsɚt
-concerted	kənˈsɝtəd
+concerted	kənˈsɝtɪd
 concerti	kənˈtʃɛrti
 concertina	kɑnsɚˈtinə
 concertmaster	ˈkɑnsɚtˌmæstɚ
@@ -22607,7 +22607,7 @@ concise	kənˈsaɪs
 concisely	kənˈsaɪsli
 conclave	ˈkɑnˌkleɪv
 conclude	kənˈklud
-concluded	kənˈkludəd
+concluded	kənˈkludɪd
 concludes	kənˈkludz
 concluding	kənˈkludɪŋ
 conclusion	kənˈkluʒən
@@ -22615,7 +22615,7 @@ conclusions	kənˈkluʒənz
 conclusive	kənˈklusɪv
 conclusively	kənˈklusɪvli
 concoct	kənˈkɑkt
-concocted	kənˈkɑktəd
+concocted	kənˈkɑktɪd
 concocting	kənˈkɑktɪŋ
 concoction	kənˈkɑkʃən
 concoctions	kənˈkɑkʃənz
@@ -22628,7 +22628,7 @@ concourse	ˈkɑnˌkɔrs
 concourses	ˈkɑnˌkɔrsɪz
 concrete	kənˈkrit
 concretely	ˈkɑnˌkritli
-concubinage	kɑnkˈjubənədʒ
+concubinage	kɑnkˈjubənɪdʒ
 concubine	ˈkɑnkjəˌbaɪn
 concubines	ˈkɑnkjəˌbaɪnz
 concur	kənˈkɝ
@@ -22676,7 +22676,7 @@ conditions	kənˈdɪʃənz
 conditt	ˈkɑndɪt
 condo	ˈkɑndoʊ
 condolence	kənˈdoʊləns
-condolences	kənˈdoʊlənsəz
+condolences	kənˈdoʊlənsɪz
 condom	ˈkɑndəm
 condominium	ˌkɑndəˈmɪniəm
 condominiums	ˌkɑndəˈmɪniəmz
@@ -22699,7 +22699,7 @@ condron	ˈkɑndrən
 condry	ˈkɑndɚi
 conducive	kənˈdusɪv
 conduct	ˈkɑndəkt
-conducted	kənˈdʌktəd
+conducted	kənˈdʌktɪd
 conducting	kənˈdʌktɪŋ
 conduction	kənˈdʌkʃən
 conductive	kənˈdʌktɪv
@@ -22708,7 +22708,7 @@ conductor	kənˈdʌktɚ
 conductors	kənˈdʌktɚz
 conducts	kənˈdʌkts
 conduit	ˈkɑnduɪt
-conduits	ˈkɑnduəts
+conduits	ˈkɑnduɪts
 cone	ˈkoʊn
 cone's	ˈkoʊnz
 coneflower	ˈkoʊnˌflaʊɚ
@@ -22740,7 +22740,7 @@ conferee	ˌkɑnfɚˈi
 conferees	ˌkɑnfɚˈiz
 conference	ˈkɑnfɚəns
 conference's	ˈkɑnfɚənsɪz
-conferences	ˈkɑnfɚənsəz
+conferences	ˈkɑnfɚənsɪz
 conferencing	ˈkɑnfrənsɪŋ
 conferred	kənˈfɝd
 conferring	kənˈfɝɪŋ
@@ -22789,7 +22789,7 @@ confirmed	kənˈfɝmd
 confirming	kənˈfɝmɪŋ
 confirms	kənˈfɝmz
 confiscate	ˈkɑnfəˌskeɪt
-confiscated	ˈkɑnfəˌskeɪtəd
+confiscated	ˈkɑnfəˌskeɪtɪd
 confiscating	ˈkɑnfəˌskeɪtɪŋ
 confiscation	ˌkɑnfəˈskeɪʃən
 confiscatory	kənˈfɪskəˌtɔri
@@ -22810,7 +22810,7 @@ conformational	ˌkɑnfɚˈmeɪʃənəl
 conformed	kənˈfɔrmd
 conforming	kənˈfɔrmɪŋ
 conformist	kənˈfɔrmɪst
-conformists	kənˈfɔrməsts
+conformists	kənˈfɔrmɪsts
 conformity	kənˈfɔrməti
 conforms	kənˈfɔrmz
 conforti	kɑnˈfɔrti
@@ -22824,7 +22824,7 @@ confront	kənˈfrʌnt
 confrontation	ˌkɑnfrənˈteɪʃən
 confrontational	ˌkɑnfrənˈteɪʃənəl
 confrontations	ˌkɑnfrənˈteɪʃənz
-confronted	kənˈfrʌntəd
+confronted	kənˈfrʌntɪd
 confronting	kənˈfrʌntɪŋ
 confronts	kənˈfrʌnts
 confucian	kənfˈjuʃən
@@ -22848,7 +22848,7 @@ congenital	kənˈdʒɛnətəl
 conger	ˈkɔŋɚ
 congeries	ˈkɔŋdʒəˌriz
 congest	kənˈdʒɛst
-congested	kənˈdʒɛstəd
+congested	kənˈdʒɛstɪd
 congestion	kənˈdʒɛstʃən
 congestive	kənˈdʒɛstɪv
 congleton	ˈkɑŋɡəltɑn
@@ -23060,7 +23060,7 @@ consenting	kənˈsɛntɪŋ
 consentino	kɑnsɛnˈtinoʊ
 consents	kənˈsɛnts
 consequence	ˈkɑnsəkwəns
-consequences	ˈkɑnsəˌkwɛnsəz
+consequences	ˈkɑnsəˌkwɛnsɪz
 consequent	ˈkɑnsəkwənt
 consequential	ˌkɑnsəˈkwɛnʃəl
 consequently	ˈkɑnsəkwəntli
@@ -23101,7 +23101,7 @@ consigned	kənˈsaɪnd
 consignment	kənˈsaɪnmənt
 consis	ˈkɑnsɪs
 consist	kənˈsɪst
-consisted	kənˈsɪstəd
+consisted	kənˈsɪstɪd
 consistence	kənˈsɪstəns
 consistency	kənˈsɪstənsi
 consistent	kənˈsɪstənt
@@ -23121,7 +23121,7 @@ consoled	kənˈsoʊld
 consoles	kənˈsoʊlz
 consoli	kɑnˈsoʊli
 consolidate	kənˈsɑlɪˌdeɪt
-consolidated	kənˈsɑləˌdeɪtəd
+consolidated	kənˈsɑləˌdeɪtɪd
 consolidated's	kənˈsɑlɪˌdeɪtɪdz
 consolidates	kənˈsɑlɪˌdeɪts
 consolidating	kənˈsɑləˌdeɪtɪŋ
@@ -23174,7 +23174,7 @@ constellation's	ˌkɑnstəˈleɪʃənz
 constellations	ˌkɑnstəˈleɪʃənz
 consternation	ˌkɑnstɚˈneɪʃən
 constipate	ˈkɑnstəˌpeɪt
-constipated	ˈkɑnstəˌpeɪtəd
+constipated	ˈkɑnstəˌpeɪtɪd
 constipates	ˈkɑnstəˌpeɪts
 constipation	ˌkɑnstəˈpeɪʃən
 constituencies	kənˈstɪtʃuənsiz
@@ -23183,7 +23183,7 @@ constituent	kənˈstɪtʃuənt
 constituents	kənˈstɪtʃuənts
 constituents'	kənˈstɪtʃuənts
 constitute	ˈkɑnstəˌtut
-constituted	ˈkɑnstəˌtutəd
+constituted	ˈkɑnstəˌtutɪd
 constitutes	ˈkɑnstəˌtuts
 constituting	ˈkɑnstəˌtutɪŋ
 constitution	ˌkɑnstəˈtuʃən
@@ -23202,7 +23202,7 @@ constrains	kənˈstreɪnz
 constraint	kənˈstreɪnt
 constraints	kənˈstreɪnts
 constrict	kənˈstrɪkt
-constricted	kənˈstrɪktəd
+constricted	kənˈstrɪktɪd
 constricting	kənˈstrɪktɪŋ
 constriction	kənˈstrɪkʃən
 constrictions	kənˈstrɪkʃənz
@@ -23210,7 +23210,7 @@ constrictor	kənˈstrɪktɚ
 constrictors	kənˈstrɪktɚz
 construcciones	kənˈstrutʃiˌoʊneɪz
 construct	kənˈstrʌkt
-constructed	kənˈstrʌktəd
+constructed	kənˈstrʌktɪd
 constructing	kənˈstrʌktɪŋ
 construction	kənˈstrʌkʃən
 constructionist	kənˈstrʌkʃənɪst
@@ -23238,7 +23238,7 @@ consultants'	kənˈsʌlˌtʌnts
 consultation	ˌkɑnsəlˈteɪʃən
 consultations	ˌkɑnsəlˈteɪʃənz
 consultative	kənˈsʌltətɪv
-consulted	kənˈsʌltəd
+consulted	kənˈsʌltɪd
 consulting	kənˈsʌltɪŋ
 consults	kənˈsʌlts
 consumable	kənˈsuməbəl
@@ -23254,7 +23254,7 @@ consumers'	kənˈsumɚz
 consumes	kənˈsumz
 consuming	kənˈsumɪŋ
 consummate	ˈkɑnsəmət
-consummated	ˈkɑnsəˌmeɪtəd
+consummated	ˈkɑnsəˌmeɪtɪd
 consummates	ˈkɑnsəˌmeɪts
 consummating	ˈkɑnsəˌmeɪtɪŋ
 consummation	ˌkɑnsəˈmeɪʃən
@@ -23314,7 +23314,7 @@ contenders	kənˈtɛndɚz
 contending	kənˈtɛndɪŋ
 contends	kənˈtɛndz
 content	ˈkɑntɛnt
-contented	kənˈtɛntəd
+contented	kənˈtɛntɪd
 contentedly	kənˈtɛntədli
 contention	kənˈtɛnʃən
 contentioned	kənˈtɛnʃənd
@@ -23329,7 +23329,7 @@ contest's	ˈkɑntɛsts
 contestable	kənˈtɛstəbəl
 contestant	kənˈtɛstənt
 contestants	kənˈtɛstənts
-contested	kənˈtɛstəd
+contested	kənˈtɛstɪd
 contesting	kənˈtɛstɪŋ
 contests	ˈkɑntɛsts
 context	ˈkɑntɛkst
@@ -23367,9 +23367,9 @@ continuously	kənˈtɪnjuəsli
 continuum	kənˈtɪnjuəm
 contois	kənˈtwɑ
 contort	kənˈtɔrt
-contorted	kənˈtɔrtəd
+contorted	kənˈtɔrtɪd
 contortion	kənˈtɔrʃən
-contortionist	kənˈtɔrʃənəst
+contortionist	kənˈtɔrʃənɪst
 contortions	kənˈtɔrʃənz
 contorts	kənˈtɔrts
 contos	ˈkɑntoʊz
@@ -23384,7 +23384,7 @@ contraceptive	ˌkɑntrəˈsɛptɪv
 contraceptives	ˌkɑntrəˈsɛptɪvz
 contract	ˈkɑnˌtrækt
 contract's	ˈkɑnˌtrækts
-contracted	ˈkɑntræktəd
+contracted	ˈkɑntræktɪd
 contracting	ˈkɑntræktɪŋ
 contraction	kənˈtrækʃən
 contractionary	kənˈtrækʃənɛri
@@ -23397,7 +23397,7 @@ contracts	ˈkɑnˌtrækts
 contractual	kənˈtræktʃuəl
 contractually	kənˈtræktʃuəli
 contradict	ˌkɑntrəˈdɪkt
-contradicted	ˌkɑntrəˈdɪktəd
+contradicted	ˌkɑntrəˈdɪktɪd
 contradicting	ˌkɑntrəˈdɪktɪŋ
 contradiction	ˌkɑntrəˈdɪkʃən
 contradictions	ˌkɑntrəˈdɪkʃənz
@@ -23416,7 +23416,7 @@ contrary	ˈkɑntrɛri
 contras	ˈkɑntrəz
 contras'	ˈkɑntrəz
 contrast	ˈkɑntræst
-contrasted	kənˈtræstəd
+contrasted	kənˈtræstɪd
 contrasting	kənˈtræstɪŋ
 contrasts	ˈkɑntræsts
 contravene	ˈkɑntrəˌvin
@@ -23489,12 +23489,12 @@ converging	kənˈvɝdʒɪŋ
 conversant	kənˈvɝsənt
 conversation	ˌkɑnvɚˈseɪʃən
 conversational	ˌkɑnvɚˈseɪʃənəl
-conversationalist	ˌkɑnvɚˈseɪʃənələst
+conversationalist	ˌkɑnvɚˈseɪʃənəlɪst
 conversations	ˌkɑnvɚˈseɪʃənz
 converse	ˈkɑnvɚs
 conversed	kənˈvɝst
 conversely	ˈkɑnvɚsli
-converses	ˈkɑnvɚsəz
+converses	ˈkɑnvɚsɪz
 conversing	kənˈvɝsɪŋ
 conversion	kənˈvɝʒən
 conversion's	kənˈvɝʒənz
@@ -23519,7 +23519,7 @@ conveyor	kənˈveɪɚ
 conveys	kənˈveɪz
 convict	ˈkɑnvɪkt
 convict's	ˈkɑnvɪkts
-convicted	kənˈvɪktəd
+convicted	kənˈvɪktɪd
 convicting	kənˈvɪktɪŋ
 conviction	kənˈvɪkʃən
 convictions	kənˈvɪkʃənz
@@ -23535,7 +23535,7 @@ convocation	ˌkɑnvəˈkeɪʃən
 convoke	kɑnˈvoʊk
 convoked	kɑnˈvoʊkt
 convolute	ˈkɑnvəˌlut
-convoluted	ˈkɑnvəˌlutəd
+convoluted	ˈkɑnvəˌlutɪd
 convolution	ˈkɑnvəˌluʃən
 convoy	ˈkɑnˌvɔɪ
 convoys	ˈkɑnˌvɔɪz
@@ -23617,9 +23617,9 @@ coop	ˈkup
 cooped	ˈkupt
 cooper	ˈkupɚ
 cooper's	ˈkupɚz
-cooperage	ˈkupɚədʒ
+cooperage	ˈkupɚɪdʒ
 cooperate	koʊˈɑpɚˌeɪt
-cooperated	koʊˈɑpɚˌeɪtəd
+cooperated	koʊˈɑpɚˌeɪtɪd
 cooperates	koʊˈɑpɚˌeɪts
 cooperating	koʊˈɑpɚˌeɪtɪŋ
 cooperation	koʊˌɑpɚˈeɪʃən
@@ -23792,11 +23792,11 @@ corcap	ˈkɔrˌkæp
 corcoran	ˈkɔrkɚən
 cord	ˈkɔrd
 corda	ˈkɔrdə
-cordage	ˈkɔrdədʒ
+cordage	ˈkɔrdɪdʒ
 cordaro	kɚˈdɑroʊ
 cordasco	kɚˈdɑskoʊ
 corday	ˈkɔrˌdeɪ
-corded	ˈkɔrdəd
+corded	ˈkɔrdɪd
 cordeiro	kɚˈdɛroʊ
 cordelia	ˌkɔrˈdiˌliə
 cordell	ˌkɔrˈdɛl
@@ -23934,7 +23934,7 @@ cornerstones	ˈkɔrnɚˌstoʊnz
 cornet	kɔrˈnɛt
 cornett	ˈkɔrnɪt
 cornette	kɚˈnɛt
-cornettist	kɔrˈnɛtəst
+cornettist	kɔrˈnɛtɪst
 corney	ˈkɔrni
 cornfeld	ˈkɔrnˌfɛld
 cornfield	ˈkɔrnˌfild
@@ -24002,7 +24002,7 @@ corporatist	ˈkɔrpɚətɪst
 corps	ˈkɔr
 corps'	ˈkɔrz
 corpse	ˈkɔrps
-corpses	ˈkɔrpsəz
+corpses	ˈkɔrpsɪz
 corpsman	ˈkɔrmən
 corpulant	ˈkɔrpjələnt
 corpus	ˈkɔrpəs
@@ -24020,7 +24020,7 @@ corrao	ˈkɔraʊ
 correa	ˈkɔriə
 correale	ˈkɔriəl
 correct	kɚˈɛkt
-corrected	kɚˈɛktəd
+corrected	kɚˈɛktɪd
 correcting	kɚˈɛktɪŋ
 correction	kɚˈɛkʃən
 correctional	kɚˈɛkʃənəl
@@ -24033,7 +24033,7 @@ corregidor	kɚˈɛɡədɔr
 correia	kɚˈeɪiə
 correira	kɚˈɛrə
 correlate	ˈkɔrəˌleɪt
-correlated	ˈkɔrəˌleɪtəd
+correlated	ˈkɔrəˌleɪtɪd
 correlates	ˈkɔrələts
 correlating	ˈkɔrəleɪtɪŋ
 correlation	ˌkɔrəˈleɪʃən
@@ -24281,7 +24281,7 @@ cotroneo	koʊˈtroʊnioʊ
 cots	ˈkɑts
 cott	ˈkɑt
 cotta	ˈkɑtə
-cottage	ˈkɑtədʒ
+cottage	ˈkɑtɪdʒ
 cottages	ˈkɑtɪdʒɪz
 cottam	ˈkɑtəm
 cottee	koʊˈti
@@ -24391,7 +24391,7 @@ counterbalancing	ˈkaʊntɚˌbælənsɪŋ
 counterbid	ˌkaʊntɚˈbɪd
 counterbids	ˌkaʊntɚˈbɪdz
 counterchallenge	ˈkaʊntɚˌtʃæləndʒ
-counterchallenges	ˈkaʊntɚˌtʃæləndʒəz
+counterchallenges	ˈkaʊntɚˌtʃæləndʒɪz
 countercharge	ˈkaʊntɚˌtʃɑrdʒ
 countercharges	ˈkaʊntɚˌtʃɑrdʒɪz
 counterclaim	ˈkaʊntɚˌkleɪm
@@ -24490,7 +24490,7 @@ couponites	ˈkupɑnaɪts
 coupons	ˈkuˌpɔnz
 coups	ˈkuz
 cour	ˈkʊr
-courage	ˈkɝədʒ
+courage	ˈkɝɪdʒ
 courageous	kɚˈeɪdʒəs
 courageously	kɚˈeɪdʒəsli
 courant	ˈkʊrənt
@@ -24506,7 +24506,7 @@ course	ˈkɔrs
 course's	ˈkɔrsɪz
 coursen	ˈkɔrsən
 courser	ˈkɔrsɚ
-courses	ˈkɔrsəz
+courses	ˈkɔrsɪz
 coursey	ˈkɔrsi
 coursing	ˈkɔrsɪŋ
 courson	ˈkɔrsən
@@ -24592,8 +24592,8 @@ covent	ˈkʌvənt
 coventry	ˈkʌvəntri
 cover	ˈkʌvɚ
 cover-up	ˈkʌvɚˌʌp
-coverage	ˈkʌvɚədʒ
-coverages	ˈkʌvɚədʒɪz
+coverage	ˈkʌvɚɪdʒ
+coverages	ˈkʌvɚɪdʒɪz
 coverall	ˈkʌvɚˌɔl
 coveralls	ˈkʌvɚˌɔlz
 coverdale	ˈkʌvɚˌdeɪl
@@ -24629,7 +24629,7 @@ cowan	ˈkaʊən
 cowans	ˈkaʊənz
 coward	ˈkaʊɚd
 coward's	ˈkaʊɚdz
-cowardice	ˈkaʊɚdəs
+cowardice	ˈkaʊɚdɪs
 cowardly	ˈkaʊɚdli
 cowards	ˈkaʊɚdz
 cowart	ˈkaʊɑrt
@@ -24945,7 +24945,7 @@ creason	ˈkrisən
 creasy	ˈkrisi
 create	kriˈeɪt
 create-a-book	kriˌeɪtəˈbʊk
-created	kriˈeɪtəd
+created	kriˈeɪtɪd
 creates	kriˈeɪts
 creath	ˈkrɛθ
 creating	kriˈeɪtɪŋ
@@ -24964,7 +24964,7 @@ creature	ˈkritʃɚ
 creatures	ˈkritʃɚz
 crecelius	krɪˈsiliɪs
 creche	ˈkrɛʃ
-creches	ˈkrɛʃəz
+creches	ˈkrɛʃɪz
 credence	ˈkridəns
 credential	krɪˈdɛnʃəl
 credentialed	krəˈdɛnʃəld
@@ -24974,13 +24974,13 @@ credeur	krɪˈdɝ
 credibility	ˌkrɛdəˈbɪlɪti
 credible	ˈkrɛdəbəl
 credibly	ˈkrɛdəbli
-credit	ˈkrɛdət
+credit	ˈkrɛdɪt
 credit's	ˈkrɛdɪts
 creditable	ˈkrɛdətəbəl
 creditably	ˈkrɛdətəbli
 creditanstalt	ˌkrɛˈdɪtənʃˌtɔlt
 creditbank	ˈkrɛdɪtˌbæŋk
-credited	ˈkrɛdətəd
+credited	ˈkrɛdɪtɪd
 credithrift	ˌkrɛdɪˈθrɪft
 crediting	ˈkrɛdətɪŋ
 credito	krɛˈditoʊ
@@ -25041,7 +25041,7 @@ cremeens	krɪˈminz
 cremer	ˈkrimɚ
 cremin	ˈkrɛmɪn
 crenelate	ˈkrɛnəˌleɪt
-crenelated	ˈkrɛnəˌleɪtəd
+crenelated	ˈkrɛnəˌleɪtɪd
 crenshaw	ˈkrɛnˌʃɔ
 crenwelge	ˈkrɛnwɪldʒ
 creole	ˈkrioʊl
@@ -25068,7 +25068,7 @@ crespi	ˈkrɛspi
 crespin	ˈkrɛspɪn
 crespo	ˈkrɛspoʊ
 cress	ˈkrɛs
-cresses	ˈkrɛsəz
+cresses	ˈkrɛsɪz
 cressey	ˈkrɛsi
 cressler	ˈkrɛslɚ
 cressman	ˈkrɛsmən
@@ -25093,8 +25093,8 @@ cretsinger	ˈkrɛtsɪndʒɚ
 creutzfeldt	ˈkrʊtsfɛld
 crevasse	krəˈvæs
 creveling	ˈkrɛvəlɪŋ
-crevice	ˈkrɛvəs
-crevices	ˈkrɛvəsɪz
+crevice	ˈkrɛvɪs
+crevices	ˈkrɛvɪsɪz
 crevier	ˈkriviɚ
 creviston	ˈkrɛvɪstɑn
 crew	ˈkru
@@ -25420,7 +25420,7 @@ crossno	ˈkroʊsnoʊ
 crosson	ˈkrɑsən
 crossover	ˈkrɔˌsoʊvɚ
 crosspiece	ˈkrɔˌspis
-crosspieces	ˈkrɔˌspisəz
+crosspieces	ˈkrɔˌspisɪz
 crossroad	ˈkrɔsˌroʊd
 crossroads	ˈkrɔsˌroʊdz
 crosstalk	ˈkrɔˈstɔk
@@ -25432,7 +25432,7 @@ crosswhite	ˈkrɑswaɪt
 crosswise	ˈkrɔˌswaɪz
 crossword	ˈkrɔˌswɝd
 crosswords	ˈkrɔˌswɝdz
-crosthwait	ˈkrɑsθwət
+crosthwait	ˈkrɑsθwɪt
 crosthwaite	ˈkrɑsθwət
 croston	ˈkrɑstən
 croswell	ˈkrɑswɛl
@@ -25469,7 +25469,7 @@ crowbar	ˈkroʊˌbɑr
 crowborough	ˈkroʊbɚoʊ
 crowd	ˈkraʊd
 crowd's	ˈkraʊdz
-crowded	ˈkraʊdəd
+crowded	ˈkraʊdɪd
 crowden	ˈkraʊdən
 crowder	ˈkraʊdɚ
 crowding	ˈkraʊdɪŋ
@@ -25789,7 +25789,7 @@ culprits	ˈkʌlprɪts
 cult	ˈkʌlt
 cult's	ˈkʌlts
 cultic	ˈkʌltɪk
-cultist	ˈkʌltəst
+cultist	ˈkʌltɪst
 cultists	ˈkʌltɪsts
 cultivate	ˈkʌltəˌveɪt
 cultivated	ˈkʌltəˌveɪtɪd
@@ -26571,9 +26571,9 @@ dam	ˈdæm
 dam's	ˈdæmz
 dama	ˈdɑmə
 damaclean	ˈdæməklin
-damage	ˈdæmədʒ
+damage	ˈdæmɪdʒ
 damaged	ˈdæmədʒd
-damages	ˈdæmədʒəz
+damages	ˈdæmɪdʒɪz
 damaging	ˈdæmɪdʒɪŋ
 daman	ˈdeɪmən
 damaris	dəˈmɑrəs
@@ -26665,7 +26665,7 @@ dancer	ˈdænsɚ
 dancer's	ˈdænsɚz
 dancers	ˈdænsɚz
 dancers'	ˈdænsɚz
-dances	ˈdænsəz
+dances	ˈdænsɪz
 dancey	ˈdænsi
 dancin'	ˈdænsɪn
 dancing	ˈdænsɪŋ
@@ -27580,7 +27580,7 @@ declining	dɪˈklaɪnɪŋ
 declue	ˈdɛklu
 deco	ˈdɛkoʊ
 decode	dɪˈkoʊd
-decoded	dɪˈkoʊdəd
+decoded	dɪˈkoʊdɪd
 decoder	dɪˈkoʊdɚ
 decoders	dɪˈkoʊdɚz
 decodes	dɪˈkoʊdz
@@ -27634,7 +27634,7 @@ decoys	ˈdikɔɪz
 decrane	dəˈkreɪn
 decrease	dɪˈkris
 decreased	dɪˈkrist
-decreases	dɪˈkrisəz
+decreases	dɪˈkrisɪz
 decreasing	dɪˈkrisɪŋ
 decree	dɪˈkri
 decreed	dɪˈkrid
@@ -27663,7 +27663,7 @@ dedeurwaerder	dəˈdɝˌwɑrdɚ
 dedham	ˈdɛdəm
 dedic	ˈdɛdɪk
 dedicate	ˈdɛdəˌkeɪt
-dedicated	ˈdɛdəkeɪtəd
+dedicated	ˈdɛdəkeɪtɪd
 dedicates	ˈdɛdɪˌkeɪts
 dedicating	ˈdɛdɪˌkeɪtɪŋ
 dedication	ˌdɛdəˈkeɪʃən
@@ -27690,7 +27690,7 @@ dee	ˈdi
 dee's	ˈdiz
 deeb	ˈdib
 deed	ˈdid
-deeded	ˈdidəd
+deeded	ˈdidɪd
 deedee	ˈdiˈdi
 deedrick	ˈdidrɪk
 deedrick's	ˈdidrɪks
@@ -27756,7 +27756,7 @@ defazio	dɪˈfɑzioʊ
 defcon	dɛfˈkɑn
 defeasance	dɪˈfizəns
 defeat	dɪˈfit
-defeated	dɪˈfitəd
+defeated	dɪˈfitɪd
 defeating	dɪˈfitɪŋ
 defeatism	dɪˈfitɪzəm
 defeatist	dɪˈfitɪst
@@ -27779,7 +27779,7 @@ defendant	dɪˈfɛndənt
 defendant's	dɪˈfɛndənts
 defendants	dɪˈfɛndənts
 defendants'	dɪˈfɛndənts
-defended	dɪˈfɛndəd
+defended	dɪˈfɛndɪd
 defender	dɪˈfɛndɚ
 defender's	dɪˈfɛndɚz
 defenders	dɪˈfɛndɚz
@@ -27789,7 +27789,7 @@ defenestration	diˌfɛnɛˈstreɪʃən
 defense	dɪˈfɛns
 defense's	dɪˈfɛnsɪz
 defenseless	dɪˈfɛnsləs
-defenses	dɪˈfɛnsəz
+defenses	dɪˈfɛnsɪz
 defensible	dɪˈfɛnsəbəl
 defensive	dɪˈfɛnsɪv
 defensively	dɪˈfɛnsɪvli
@@ -27817,8 +27817,8 @@ defibrillators	diˈfɪbrɪˌleɪtɚz
 deficiencies	dɪˈfɪʃənsiz
 deficiency	dɪˈfɪʃənsi
 deficient	dɪˈfɪʃənt
-deficit	ˈdɛfəsət
-deficit's	ˈdɛfəsəts
+deficit	ˈdɛfəsɪt
+deficit's	ˈdɛfəsɪts
 deficits	ˈdɛfɪsɪts
 defied	dɪˈfaɪd
 defies	dɪˈfaɪz
@@ -27935,7 +27935,7 @@ degradable	dɪˈɡreɪdəbəl
 degradation	ˌdɛɡrəˈdeɪʃən
 degradations	ˌdɛɡrəˈdeɪʃənz
 degrade	dɪˈɡreɪd
-degraded	dɪˈɡreɪdəd
+degraded	dɪˈɡreɪdɪd
 degrades	dɪˈɡreɪdz
 degrading	dɪˈɡreɪdɪŋ
 degraff	ˈdɛɡrəf
@@ -27988,7 +27988,7 @@ dehumidifier	dihjuˈmɪdəfaɪɚ
 dehumidifies	dihjuˈmɪdəfaɪz
 dehumidify	dihjuˈmɪdəfaɪ
 dehydrate	dɪˈhaɪdreɪt
-dehydrated	dɪˈhaɪdreɪtəd
+dehydrated	dɪˈhaɪdreɪtɪd
 dehydration	ˌdihaɪˈdreɪʃən
 deibel	ˈdaɪbəl
 deibert	ˈdaɪbɚt
@@ -28144,7 +28144,7 @@ delee	ˈdɛli
 deleeuw	ˈdɛliu
 delegate	ˈdɛləˌɡeɪt
 delegate's	ˈdɛlɪɡəts
-delegated	ˈdɛləˌɡeɪtəd
+delegated	ˈdɛləˌɡeɪtɪd
 delegates	ˈdɛləˌɡeɪts
 delegates'	ˌdɛləˈɡeɪts
 delegating	ˈdɛləˌɡeɪtɪŋ
@@ -28157,7 +28157,7 @@ deleo	ˈdɛlioʊ
 deleon	ˈdɛliən
 deleonardis	ˈdɛliəˌnɑrdɪs
 delete	dɪˈlit
-deleted	dɪˈlitəd
+deleted	dɪˈlitɪd
 deleterious	ˌdɛləˈtɪriəs
 deletes	dɪˈlits
 deleting	dɪˈlitɪŋ
@@ -28177,7 +28177,7 @@ delgadio	dɛlˈɡædjoʊ
 delgado	dɛlˈɡɑdoʊ
 delgaudio	dɛlˈɡɔdioʊ
 delgiorno	dɛlˈdʒɔrnoʊ
-delgiudice	dɛlˈdʒudəs
+delgiudice	dɛlˈdʒudɪs
 delgrande	ˈdɛlɡrændi
 delgreco	ˌdɛlˈɡrɛkoʊ
 delgrosso	ˌdɛlˈɡroʊsoʊ
@@ -28208,7 +28208,7 @@ delicia	dɛˈlitʃə
 delicious	dɪˈlɪʃəs
 deliciously	dɪˈlɪʃəʃli
 delight	dɪˈlaɪt
-delighted	dɪˈlaɪtəd
+delighted	dɪˈlaɪtɪd
 delightful	dɪˈlaɪtfəl
 delightfully	dɪˈlaɪtfəli
 delighting	dɪˈlaɪtɪŋ
@@ -28388,7 +28388,7 @@ demain	dɪˈmeɪn
 demaio	dɪˈmɑioʊ
 deman	ˈdimən
 demand	dɪˈmænd
-demanded	dɪˈmændəd
+demanded	dɪˈmændɪd
 demanding	dɪˈmændɪŋ
 demandingly	dɪˈmændɪŋli
 demands	dɪˈmændz
@@ -28450,8 +28450,8 @@ demeree	ˈdɛmɚi
 demerger	diˈmɝdʒɚ
 demerist	dɪˈmɝɪst
 demerist's	dɪˈmɝɪsts
-demerit	diˈmɛrət
-demerits	diˈmɛrəts
+demerit	diˈmɛrɪt
+demerits	diˈmɛrɪts
 demeritt	ˈdɛmɚɪt
 demers	ˈdimɚz
 demerse	ˈdɛmɚs
@@ -28520,7 +28520,7 @@ democratizing	dɪˈmɑkrəˌtaɪzɪŋ
 democrats	ˈdɛməˌkræts
 democrats'	ˈdɛməˌkræts
 demodulate	ˌdiˌmɑdʒəˈleɪt
-demodulated	ˌdiˌmɑdʒəˈleɪtəd
+demodulated	ˌdiˌmɑdʒəˈleɪtɪd
 demodulates	ˌdiˌmɑdʒəˈleɪts
 demodulation	ˌdiˌmɑdʒəˈleɪʃən
 demographer	dɪˈmɑɡrəfɚ
@@ -28531,7 +28531,7 @@ demographics	ˌdɛməˈɡræfɪks
 demography	dɪˈmɑɡrəfi
 demolish	dɪˈmɑlɪʃ
 demolished	dɪˈmɑlɪʃt
-demolishes	dɪˈmɑlɪʃəz
+demolishes	dɪˈmɑlɪʃɪz
 demolishing	dɪˈmɑlɪʃɪŋ
 demolition	ˌdɛməˈlɪʃən
 demon	ˈdimən
@@ -28704,7 +28704,7 @@ denominator	dɪˈnɑməˌneɪtɚ
 denomme	ˈdɛnəm
 denosse	dɪˈnoʊs
 denote	dɪˈnoʊt
-denoted	dɪˈnoʊtəd
+denoted	dɪˈnoʊtɪd
 denotes	dɪˈnoʊts
 denoting	dɪˈnoʊtɪŋ
 denouement	ˌdeɪˌnuˈmɑn
@@ -28736,10 +28736,10 @@ dentin	ˈdɛntən
 dentine	ˈdɛntin
 denting	ˈdɛntɪŋ
 dentino	dɪnˈtinoʊ
-dentist	ˈdɛntəst
+dentist	ˈdɛntɪst
 dentist's	ˈdɛntɪsts
 dentistry	ˈdɛntɪstri
-dentists	ˈdɛntəsts
+dentists	ˈdɛntɪsts
 dentists'	ˈdɛntɪsts
 dentition	dɛnˈtɪʃən
 dentler	ˈdɛntlɚ
@@ -28817,7 +28817,7 @@ depeche	dɛˈpɛʃ
 depend	dɪˈpɛnd
 dependability	dɪˌpɛndəˈbɪlɪti
 dependable	dɪˈpɛndəbəl
-depended	dɪˈpɛndəd
+depended	dɪˈpɛndɪd
 dependence	dɪˈpɛndəns
 dependencies	dɪˈpɛndənsiz
 dependency	dɪˈpɛndənsi
@@ -28830,7 +28830,7 @@ depetro	dɪˈpɛtroʊ
 depew	dəpˈju
 dephillips	ˈdɛfɪlɪps
 depict	dɪˈpɪkt
-depicted	dɪˈpɪktəd
+depicted	dɪˈpɪktɪd
 depicting	dɪˈpɪktɪŋ
 depiction	dɪˈpɪkʃən
 depictions	dɪˈpɪkʃənz
@@ -28867,7 +28867,7 @@ depopulation	dɪˌpɑpjəˈleɪʃən
 deport	dɪˈpɔrt
 deportation	ˌdipɔrˈteɪʃən
 deportations	ˌdipɔrˈteɪʃənz
-deported	dɪˈpɔrtəd
+deported	dɪˈpɔrtɪd
 deportee	ˌdipɔrˈti
 deportees	ˌdipɔrˈtiz
 deporting	dɪˈpɔrtɪŋ
@@ -28900,7 +28900,7 @@ deprave	diˈpreɪv
 depraved	diˈpreɪvd
 depravity	dɪˈprævəti
 deprecate	ˈdɛprəˌkeɪt
-deprecated	ˈdɛprəˌkeɪtəd
+deprecated	ˈdɛprəˌkeɪtɪd
 deprecates	ˈdɛprəˌkeɪts
 deprecating	ˈdɛprəˌkeɪtɪŋ
 depreciable	dɪˈprɪʃəbəl
@@ -28918,7 +28918,7 @@ depress	dɪˈprɛs
 depressant	dɪˈprɛsənt
 depressants	dɪˈprɛsənts
 depressed	dɪˈprɛst
-depresses	dɪˈprɛsəz
+depresses	dɪˈprɛsɪz
 depressing	dɪˈprɛsɪŋ
 depressingly	dɪˈprɛsɪŋli
 depression	dɪˈprɛʃən
@@ -29102,7 +29102,7 @@ descartes's	deɪˈkɑrts
 descend	dɪˈsɛnd
 descendant	dɪˈsɛndənt
 descendants	dɪˈsɛndənts
-descended	dɪˈsɛndəd
+descended	dɪˈsɛndɪd
 descendent	dɪˈsɛndənt
 descendents	dɪˈsɛndənts
 descending	dɪˈsɛndɪŋ
@@ -29171,7 +29171,7 @@ deshotel	ˈdɛʃətəl
 deshotels	ˈdɛʃətəlz
 desi	ˈdɛzi
 desiccate	ˈdɛsəkeɪt
-desiccated	ˈdɛsəkeɪtəd
+desiccated	ˈdɛsəkeɪtɪd
 desiccates	ˈdɛsəkeɪts
 desiccation	ˌdɛsəˈkeɪʃən
 desiderata	ˌdeɪzɪdɚˈɑtə
@@ -29227,7 +29227,7 @@ desma	ˈdismə
 desman	ˈdɛzmən
 desmarais	ˈdɛzmɚeɪ
 desmet	ˈdɛsmɪt
-desmids	ˈdɛsmədz
+desmids	ˈdɛsmɪdz
 desmith	ˈdɛsmɪθ
 desmona	dɪˈsmoʊnə
 desmond	ˈdɛzmənd
@@ -29326,7 +29326,7 @@ detamore	dɪˈtɑmɔr
 detar	dɪˈtɑr
 detect	dɪˈtɛkt
 detectable	dɪˈtɛktəbəl
-detected	dɪˈtɛktəd
+detected	dɪˈtɛktɪd
 detecting	dɪˈtɛktɪŋ
 detection	dɪˈtɛkʃən
 detective	dɪˈtɛktɪv
@@ -29364,7 +29364,7 @@ determinedly	dəˈtɝmənədli
 determines	dəˈtɝmənz
 determining	dɪˈtɝmənɪŋ
 determinism	dɪˈtɝməˌnɪzəm
-determinist	dɪˈtɝmənəst
+determinist	dɪˈtɝmənɪst
 deterministic	dɪˌtɝməˈnɪstɪk
 deterred	dɪˈtɝd
 deterrence	dɪˈtɝəns
@@ -29388,7 +29388,7 @@ detlefsen	ˈdɛtlɪfsən
 detloff	ˈdɛtlɔf
 detmer	ˈdɛtmɚ
 detonate	ˈdɛtəˌneɪt
-detonated	ˈdɛtəˌneɪtəd
+detonated	ˈdɛtəˌneɪtɪd
 detonating	ˈdɛtəˌneɪtɪŋ
 detonation	ˌdɛtəˈneɪʃən
 detonations	ˌdɛtəˈneɪʃənz
@@ -29526,7 +29526,7 @@ deviation	ˌdiviˈeɪʃən
 deviations	diviˈeɪʃənz
 device	dɪˈvaɪs
 device's	dɪˈvaɪsɪz
-devices	dɪˈvaɪsəz
+devices	dɪˈvaɪsɪz
 devil	ˈdɛvəl
 devil's	ˈdɛvəlz
 devilbiss	ˈdɛvɪlbɪs
@@ -30012,14 +30012,14 @@ difficult	ˈdɪfəkəlt
 difficulties	ˈdɪfəkəltiz
 difficultly	ˈdɪfəkəltli
 difficulty	ˈdɪfəkəlti
-diffid	ˈdɪfəd
+diffid	ˈdɪfɪd
 diffin	ˈdɪfɪn
 diffley	ˈdɪfli
 diffract	dɪˈfrækt
 diffraction	dɪˈfrækʃən
 diffuse	dɪfˈjus
 diffused	dɪfˈjuzd
-diffuses	dɪfˈjuzəz
+diffuses	dɪfˈjuzɪz
 diffusing	dɪfˈjuzɪŋ
 diffusion	dɪfˈjuʒən
 difilippo	dɪfiˈliˌpoʊ
@@ -30063,7 +30063,7 @@ digiorgio	ˌdɪˈdʒɔrdʒiˌoʊ
 digiovanna	ˌdɪdʒoʊˈvɑˌnɑ
 digiovanni	ˌdɪdʒoʊˈvɑˌni
 digirolamo	ˌdɪdʒɪroʊˈlɑˌmoʊ
-digit	ˈdɪdʒət
+digit	ˈdɪdʒɪt
 digital	ˈdɪdʒətəl
 digital's	ˈdɪdʒətəlz
 digitalis	ˌdɪdʒəˈtæləs
@@ -30073,7 +30073,7 @@ digiti	ˈdɪdʒəˌtaɪ
 digitize	ˈdɪdʒəˌtaɪz
 digitized	ˈdɪdʒəˌtaɪzd
 digitizing	ˈdɪdʒəˌtaɪzɪŋ
-digits	ˈdɪdʒəts
+digits	ˈdɪdʒɪts
 digiulio	ˌdɪˈdʒuliˌoʊ
 digiuseppe	ˌdidʒuˈsɛˌpi
 digman	ˈdɪɡmən
@@ -30179,7 +30179,7 @@ dilts	ˈdɪlts
 diltz	ˈdɪlts
 dilullo	dɪˈluˌloʊ
 dilute	daɪˈlut
-diluted	daɪˈlutəd
+diluted	daɪˈlutɪd
 dilutes	daɪˈluts
 diluting	daɪˈlutɪŋ
 dilution	daɪˈluʃən
@@ -30398,7 +30398,7 @@ dipstick	ˈdɪpˌstɪk
 dircks	ˈdɝks
 dire	ˈdaɪr
 direct	dɚˈɛkt
-directed	dɚˈɛktəd
+directed	dɚˈɛktɪd
 directing	dɚˈɛktɪŋ
 direction	dɚˈɛkʃən
 directional	dɚˈɛkʃənəl
@@ -30506,7 +30506,7 @@ disarray	ˌdɪsɚˈeɪ
 disassemble	ˌdɪsəˈsɛmbəl
 disassembled	ˌdɪsəˈsɛmbəld
 disassociate	ˌdɪsəˈsoʊʃieɪt
-disassociated	ˌdɪsəˈsoʊʃieɪtəd
+disassociated	ˌdɪsəˈsoʊʃieɪtɪd
 disaster	dɪˈzæstɚ
 disasters	dɪˈzæstɚz
 disastrous	dɪˈzæstrəs
@@ -30546,7 +30546,7 @@ discerns	dɪˈsɝnz
 disch	ˈdɪʃ
 discharge	dɪsˈtʃɑrdʒ
 discharged	dɪsˈtʃɑrdʒd
-discharges	dɪsˈtʃɑrdʒəz
+discharges	dɪsˈtʃɑrdʒɪz
 discharging	dɪsˈtʃɑrdʒɪŋ
 discher	ˈdɪʃɚ
 dischinger	ˈdɪʃɪndʒɚ
@@ -30580,7 +30580,7 @@ discolorations	dɪˌskʌlɚˈeɪʃənz
 discolored	dɪˈskʌlɚd
 discolors	dɪˈskʌlɚz
 discombobulate	ˌdɪskəmˈbɔbjuleɪt
-discombobulated	ˌdɪskəmˈbɔbjuleɪtəd
+discombobulated	ˌdɪskəmˈbɔbjuleɪtɪd
 discombobulates	ˌdɪskəmˈbɔbjuleɪts
 discombobulating	ˌdɪskəmˈbɔbjuleɪtɪŋ
 discomfort	dɪˈskʌmfɚt
@@ -30631,10 +30631,10 @@ discovering	dɪˈskʌvɚɪŋ
 discovers	dɪˈskʌvɚz
 discovery	dɪˈskʌvɚi
 discovery's	dɪˈskʌvɚiz
-discredit	dɪˈskrɛdət
+discredit	dɪˈskrɛdɪt
 discredited	dɪˈskrɛdɪtɪd
 discrediting	dɪˈskrɛdətɪŋ
-discredits	dɪˈskrɛdəts
+discredits	dɪˈskrɛdɪts
 discreet	dɪˈskrit
 discreetly	dɪˈskritli
 discrepancies	dɪˈskrɛpənsiz
@@ -30655,7 +30655,7 @@ discursive	dɪˈskɝsɪv
 discus	ˈdɪskəs
 discuss	dɪˈskʌs
 discussed	dɪˈskʌst
-discusses	dɪˈskʌsəz
+discusses	dɪˈskʌsɪz
 discussing	dɪˈskʌsɪŋ
 discussion	dɪˈskʌʃən
 discussions	dɪˈskʌʃənz
@@ -30668,7 +30668,7 @@ dise	ˈdaɪs
 disease	dɪˈziz
 disease's	dɪˈzizɪz
 diseased	dɪˈzizd
-diseases	dɪˈzizəz
+diseases	dɪˈzizɪz
 disembark	dɪsɛmˈbɑrk
 disembarkation	dɪˌsɛmbɑrˈkeɪʃən
 disembodied	dɪsɪˈbɑdid
@@ -30705,7 +30705,7 @@ disguised	dɪsˈɡaɪzd
 disguises	dɪsˈɡaɪzɪz
 disguising	dɪsˈɡaɪzɪŋ
 disgust	dɪsˈɡʌst
-disgusted	dɪsˈɡʌstəd
+disgusted	dɪsˈɡʌstɪd
 disgusting	dɪsˈɡʌstɪŋ
 disgusts	dɪsˈɡʌsts
 dish	ˈdɪʃ
@@ -30716,7 +30716,7 @@ disheartened	dɪsˈhɑrtənd
 disheartening	dɪsˈhɑrtənɪŋ
 dished	ˈdɪʃt
 disher	ˈdɪʃɚ
-dishes	ˈdɪʃəz
+dishes	ˈdɪʃɪz
 dishevel	dɪˈʃɛvəl
 disheveled	dɪˈʃɛvəld
 dishing	ˈdɪʃɪŋ
@@ -30876,7 +30876,7 @@ dispersed	dɪˈspɝst
 dispersing	dɪˈspɝsɪŋ
 dispersion	dɪˈspɝʒən
 dispersive	dɪˈspɝsɪv
-dispirited	dɪˈspɪrətɪd
+dispirited	dɪˈspɪrɪtɪd
 dispiriting	dɪˈspɪrɪtɪŋ
 displace	dɪˈspleɪs
 displaced	dɪˈspleɪst
@@ -30916,7 +30916,7 @@ disproves	dɪˈspruvz
 disputable	dɪspˈjutəbəl
 disputation	dɪspˈjuˈteɪʃən
 dispute	dɪspˈjut
-disputed	dɪspˈjutəd
+disputed	dɪspˈjutɪd
 disputes	dɪspˈjuts
 disputing	dɪspˈjutɪŋ
 disqualification	dɪˌskwɑləfəˈkeɪʃən
@@ -30952,7 +30952,7 @@ dissatisfaction	ˌdɪsætɪsˈfækʃən
 dissatisfied	dɪˈsætəsˌfaɪd
 dissatisfy	dɪˈsætəsˌfaɪ
 dissect	daɪˈsɛkt
-dissected	daɪˈsɛktəd
+dissected	daɪˈsɛktɪd
 dissecting	daɪˈsɛktɪŋ
 dissection	daɪˈsɛkʃən
 dissections	daɪˈsɛkʃənz
@@ -30960,7 +30960,7 @@ dissects	daɪˈsɛkts
 dissemble	dɪˈsɛmbəl
 dissembling	dɪˈsɛmblɪŋ
 disseminate	dɪˈsɛməˌneɪt
-disseminated	dɪˈsɛməˌneɪtəd
+disseminated	dɪˈsɛməˌneɪtɪd
 disseminates	dɪˈsɛməˌneɪts
 disseminating	dɪˈsɛməˌneɪtɪŋ
 dissemination	dɪˌsɛməˈneɪʃən
@@ -30972,7 +30972,7 @@ dissenters	dɪˈsɛntɚz
 dissenting	dɪˈsɛntɪŋ
 dissents	dɪˈsɛnts
 dissertation	ˌdɪsɚˈteɪʃən
-disservice	dɪˈsɝvəs
+disservice	dɪˈsɝvɪs
 dissidence	ˈdɪsədəns
 dissident	ˈdɪsədənt
 dissidents	ˈdɪsədənts
@@ -31006,7 +31006,7 @@ distad	ˈdɪstəd
 distal	ˈdɪstəl
 distance	ˈdɪstəns
 distanced	ˈdɪstənst
-distances	ˈdɪstənsəz
+distances	ˈdɪstənsɪz
 distancing	ˈdɪstənsɪŋ
 distant	ˈdɪstənt
 distasi	dɪˈstɑsi
@@ -31047,13 +31047,13 @@ distinguishes	dɪˈstɪŋɡwɪʃɪz
 distinguishing	dɪˈstɪŋɡwɪʃɪŋ
 distler	ˈdɪstlɚ
 distort	dɪˈstɔrt
-distorted	dɪˈstɔrtəd
+distorted	dɪˈstɔrtɪd
 distorting	dɪˈstɔrtɪŋ
 distortion	dɪˈstɔrʃən
 distortions	dɪˈstɔrʃənz
 distorts	dɪˈstɔrts
 distract	dɪˈstrækt
-distracted	dɪˈstræktəd
+distracted	dɪˈstræktɪd
 distracting	dɪˈstræktɪŋ
 distraction	dɪˈstrækʃən
 distractions	dɪˈstrækʃənz
@@ -31065,7 +31065,7 @@ distresses	dɪˈstrɛsɪz
 distressing	dɪˈstrɛsɪŋ
 distressingly	dɪˈstrɛsɪŋli
 distribute	dɪˈstrɪbjut
-distributed	dɪˈstrɪbjətəd
+distributed	dɪˈstrɪbjətɪd
 distributes	dɪˈstrɪbjuts
 distributing	dɪˈstrɪbjutɪŋ
 distribution	ˌdɪstrəbˈjuʃən
@@ -31084,12 +31084,12 @@ districts	ˈdɪstrɪkts
 distrigas	dɪˈstriɡəs
 distron	ˈdɪˌstrɑn
 distrust	dɪˈstrʌst
-distrusted	dɪˈstrʌstəd
+distrusted	dɪˈstrʌstɪd
 distrustful	dɪˈstrʌstfəl
 distrusts	dɪˈstrʌsts
 disturb	dɪˈstɝb
 disturbance	dɪˈstɝbəns
-disturbances	dɪˈstɝbənsəz
+disturbances	dɪˈstɝbənsɪz
 disturbed	dɪˈstɝbd
 disturbing	dɪˈstɝbɪŋ
 disturbingly	dɪˈstɝbɪŋli
@@ -31099,7 +31099,7 @@ disunity	dɪsˈjunəti
 disuse	dɪsˈjus
 ditch	ˈdɪtʃ
 ditched	ˈdɪtʃt
-ditches	ˈdɪtʃəz
+ditches	ˈdɪtʃɪz
 ditching	ˈdɪtʃɪŋ
 dith	ˈdɪθ
 dither	ˈdɪðɚ
@@ -31370,7 +31370,7 @@ documenta	ˌdɑkjuˈmɛntə
 documentaries	ˌdɑkjəˈmɛntɚiz
 documentary	ˌdɑkjəˈmɛntɚi
 documentation	ˌdɑkjəmɛnˈteɪʃən
-documented	ˈdɑkjəˌmɛntəd
+documented	ˈdɑkjəˌmɛntɪd
 documenting	ˈdɑkjəməntɪŋ
 documents	ˈdɑkjəmənts
 dodaro	doʊˈdɑroʊ
@@ -31597,7 +31597,7 @@ domes	ˈdoʊmz
 domestic	dəˈmɛstɪk
 domestically	dəˈmɛstɪkli
 domesticate	dəˈmɛstəˌkeɪt
-domesticated	dəˈmɛstəˌkeɪtəd
+domesticated	dəˈmɛstəˌkeɪtɪd
 domesticates	dəˈmɛstəˌkeɪts
 domesticating	dəˈmɛstəˌkeɪtɪŋ
 domestication	dəˌmɛstəˈkeɪʃən
@@ -31610,7 +31610,7 @@ domina	doʊˈminə
 dominance	ˈdɑmənəns
 dominant	ˈdɑmənənt
 dominate	ˈdɑməˌneɪt
-dominated	ˈdɑməˌneɪtəd
+dominated	ˈdɑməˌneɪtɪd
 dominates	ˈdɑməˌneɪts
 dominating	ˈdɑməˌneɪtɪŋ
 domination	ˌdɑməˈneɪʃən
@@ -31935,13 +31935,13 @@ dorward	ˈdɔrwɚd
 dorwart	ˈdɔrwɔrt
 dory	ˈdɔri
 dos	ˈdɔs
-dosage	ˈdoʊsədʒ
+dosage	ˈdoʊsɪdʒ
 dosages	ˈdoʊsɪdʒɪz
 dosch	ˈdɔʃ
 doscher	ˈdɔʃɚ
 dose	ˈdoʊs
 doser	ˈdoʊsɚ
-doses	ˈdoʊsəz
+doses	ˈdoʊsɪz
 dosh	ˈdɑʃ
 dosher	ˈdɑʃɚ
 doshi	ˈdoʊʃi
@@ -31979,7 +31979,7 @@ dots	ˈdɑts
 dotson	ˈdɑtsən
 dott	ˈdɑt
 dottavio	doʊˈtɑvioʊ
-dotted	ˈdɑtəd
+dotted	ˈdɑtɪd
 dotter	ˈdɑtɚ
 dotterer	ˈdɑtɚɚ
 dottie	ˈdɑti
@@ -32121,7 +32121,7 @@ downey	ˈdaʊni
 downey's	ˈdaʊniz
 downfall	ˈdaʊnˌfɔl
 downgrade	ˈdaʊnˈɡreɪd
-downgraded	ˈdaʊnˈɡreɪdəd
+downgraded	ˈdaʊnˈɡreɪdɪd
 downgrades	ˈdaʊnˈɡreɪdz
 downgrading	ˈdaʊnˈɡreɪdɪŋ
 downgradings	ˈdaʊnˌɡreɪdɪŋz
@@ -32263,7 +32263,7 @@ draheim	ˈdræhaɪm
 drahos	ˈdreɪhoʊz
 drahuschak	ˈdræhəʃæk
 drain	ˈdreɪn
-drainage	ˈdreɪnədʒ
+drainage	ˈdreɪnɪdʒ
 draine	ˈdreɪn
 drained	ˈdreɪnd
 drainer	ˈdreɪnɚ
@@ -32368,7 +32368,7 @@ dred	ˈdrɛd
 dredd	ˈdrɛd
 dredge	ˈdrɛdʒ
 dredged	ˈdrɛdʒd
-dredges	ˈdrɛdʒəz
+dredges	ˈdrɛdʒɪz
 dredging	ˈdrɛdʒɪŋ
 drees	ˈdriz
 dreese	ˈdriz
@@ -32385,7 +32385,7 @@ dreisbach	ˈdraɪsˌbɑk
 dreman	ˈdrimən
 drench	ˈdrɛntʃ
 drenched	ˈdrɛntʃt
-drenches	ˈdrɛntʃəz
+drenches	ˈdrɛntʃɪz
 drenching	ˈdrɛntʃɪŋ
 drennan	ˈdrɛnən
 drennen	ˈdrɛnən
@@ -32410,7 +32410,7 @@ dressen	ˈdrɛsən
 dresser	ˈdrɛsɚ
 dresser's	ˈdrɛsɚz
 dressers	ˈdrɛsɚz
-dresses	ˈdrɛsəz
+dresses	ˈdrɛsɪz
 dressier	ˈdrɛsiɚ
 dressing	ˈdrɛsɪŋ
 dressings	ˈdrɛsɪŋz
@@ -32448,7 +32448,7 @@ driest	ˈdraɪəst
 driever	ˈdrivɚ
 drift	ˈdrɪft
 drifta	ˈdrɪftə
-drifted	ˈdrɪftəd
+drifted	ˈdrɪftɪd
 drifter	ˈdrɪftɚ
 drifters	ˈdrɪftɚz
 drifting	ˈdrɪftɪŋ
@@ -32608,8 +32608,8 @@ drugged	ˈdrʌɡd
 druggie	ˈdrʌɡi
 drugging	ˈdrʌɡɪŋ
 druggist	ˈdrʌɡɪst
-druggist's	ˈdrʌɡəsts
-druggists	ˈdrʌɡəsts
+druggist's	ˈdrʌɡɪsts
+druggists	ˈdrʌɡɪsts
 drugmaker	ˈdrʌɡˌmeɪkɚ
 drugmakers	ˈdrʌɡˌmeɪkɚz
 drugs	ˈdrʌɡz
@@ -32937,7 +32937,7 @@ dulles	ˈdʌləs
 dullest	ˈdʌləst
 dulling	ˈdʌlɪŋ
 dullness	ˈdʌlnəs
-dulmage	ˈdʌlmədʒ
+dulmage	ˈdʌlmɪdʒ
 dulong	dˈjulɔŋ
 dulski	ˈdʌlski
 dulude	dˈjuˌlud
@@ -33793,7 +33793,7 @@ economist's	ɪˈkɑnəmɪsts
 economists	ɪˈkɑnəmɪsts
 economists'	ɪˈkɑnəmɪsts
 economize	ɪˈkɑnəˌmaɪz
-economizes	ɪˈkɑnəˌmaɪzəz
+economizes	ɪˈkɑnəˌmaɪzɪz
 economizing	ɪˈkɑnəˌmaɪzɪŋ
 economos	ɛkəˈnoʊmoʊz
 economou	ɛkoʊˈnoʊmu
@@ -33867,7 +33867,7 @@ edgemon	ˈɛdʒmən
 edger	ˈɛdʒɚ
 edgerly	ˈɛdʒɚli
 edgerton	ˈɛdʒɚtən
-edges	ˈɛdʒəz
+edges	ˈɛdʒɪz
 edgett	ˈɛdʒɪt
 edgeway	ˈɛdʒˌweɪ
 edgeways	ˈɛdʒˌweɪz
@@ -33891,7 +33891,7 @@ edict	ˈidɪkt
 edicts	ˈidɪkts
 edie	ˈɛdi
 edification	ˌɛdəfəˈkeɪʃən
-edifice	ˈɛdəfəs
+edifice	ˈɛdəfɪs
 edify	ˈɛdəˌfaɪ
 edifying	ˈɛdəˌfaɪɪŋ
 ediger	ˈɛdɪɡɚ
@@ -33905,8 +33905,8 @@ edison	ˈɛdɪsən
 edison's	ˈɛdɪsənz
 edisons	ˈɛdɪsənz
 edisto	ˈɛdɪstoʊ
-edit	ˈɛdət
-edited	ˈɛdətəd
+edit	ˈɛdɪt
+edited	ˈɛdɪtɪd
 edith	ˈidɪθ
 editha	ˈɛdɪðə
 edithe	ˈɛdɪð
@@ -34357,7 +34357,7 @@ el-paso	ˈɛlˈpæsoʊ
 el-salvador	ˈɛlˈsælvəˌdɔr
 ela	ˈɛlə
 elaborate	ɪˈlæbrət
-elaborated	ɪˈlæbɚeɪtəd
+elaborated	ɪˈlæbɚeɪtɪd
 elaborately	ɪˈlæbrətli
 elaborates	ɪˈlæbɚˌeɪts
 elaborating	ɪˈlæbɚˌeɪtɪŋ
@@ -34381,7 +34381,7 @@ elastomers	ɪˈlæstəmɚz
 elat	ɛˈlæt
 elata	ɛˈlɑtə
 elate	ɪˈleɪt
-elated	ɪˈleɪtəd
+elated	ɪˈleɪtɪd
 elater	ˈɛlətɚ
 elaters	ˈɛlətɚz
 elates	ɪˈleɪts
@@ -34441,7 +34441,7 @@ elect	ɪˈlɛkt
 elect's	ɪˈlɛkts
 electability	ɪˌlɛktəˈbɪləti
 electable	ɪˈlɛktəbəl
-elected	ɪˈlɛktəd
+elected	ɪˈlɛktɪd
 electing	ɪˈlɛktɪŋ
 election	ɪˈlɛkʃən
 election's	ɪˈlɛkʃənz
@@ -34596,7 +34596,7 @@ elich	ˈɛlɪk
 elicit	ɪˈlɪsɪt
 elicited	ɪˈlɪsɪtɪd
 eliciting	ɪˈlɪsətɪŋ
-elicits	ɪˈlɪsəts
+elicits	ɪˈlɪsɪts
 elick	ˈɛlɪk
 elicker	ˈɛlɪkɚ
 elie	ˈɛli
@@ -34765,7 +34765,7 @@ eloisa	ɛˈlɔɪsə
 eloise	ɪˈlɔɪz
 elommal	ɪˈloʊməl
 elongate	ɪˈlɔŋɡeɪt
-elongated	ɪˈlɔŋɡeɪtəd
+elongated	ɪˈlɔŋɡeɪtɪd
 elongation	ˌilɔŋˈɡeɪʃən
 elope	ɪˈloʊp
 eloped	ɪˈloʊpd
@@ -34815,7 +34815,7 @@ elton	ˈɛltən
 eltringham	ˈɛltrɪŋæm
 eltzroth	ˈɛltsrɔθ
 elucidate	ɪˈlusəˌdeɪt
-elucidated	ɪˈlusəˌdeɪtəd
+elucidated	ɪˈlusəˌdeɪtɪd
 elucidative	ɪˈlusəˌdeɪtɪv
 elude	ɪˈlud
 eluded	ɪˈludɪd
@@ -34920,7 +34920,7 @@ embedded	ɛmˈbɛdɪd
 embedding	ɛmˈbɛdɪŋ
 embellish	ɪmˈbɛlɪʃ
 embellished	ɛmˈbɛlɪʃt
-embellishes	ɛmˈbɛlɪʃəz
+embellishes	ɛmˈbɛlɪʃɪz
 embellishing	ɛmˈbɛlɪʃɪŋ
 embellishment	ɛmˈbɛlɪʃmənt
 ember	ˈɛmbɚ
@@ -35060,7 +35060,7 @@ emission	ɪˈmɪʃən
 emissions	ɪˈmɪʃənz
 emit	ɪˈmɪt
 emits	ɪˈmɪts
-emitted	ɪˈmɪtəd
+emitted	ɪˈmɪtɪd
 emitter	ɪˈmɪtɚ
 emitting	ɪˈmɪtɪŋ
 emler	ˈɛmlɚ
@@ -35125,7 +35125,7 @@ emphases	ˈɛmfəˌsiz
 emphasis	ˈɛmfəsəs
 emphasize	ˈɛmfəˌsaɪz
 emphasized	ˈɛmfəˌsaɪzd
-emphasizes	ˈɛmfəˌsaɪzəz
+emphasizes	ˈɛmfəˌsaɪzɪz
 emphasizing	ˈɛmfəˌsaɪzɪŋ
 emphatic	ɛmˈfætɪk
 emphatically	ɛmˈfætɪkli
@@ -35137,7 +35137,7 @@ empires	ˈɛmpaɪɚz
 empirical	ˌɛmˈpɪrɪkəl
 empirically	ɛmˈpɪrɪkəli
 empiricism	ɛmˈpɪrəˌsɪzəm
-empiricist	ɪmˈpɪrəsəst
+empiricist	ɪmˈpɪrəsɪst
 emplacement	ɪmˈpleɪsmənt
 emplacements	ɪmˈpleɪsmənts
 employ	ɛmˈplɔɪ
@@ -35211,7 +35211,7 @@ enabler	ɛˈneɪbəlɚ
 enables	ɛˈneɪbəlz
 enabling	ɛˈneɪbəlɪŋ
 enact	ɪˈnækt
-enacted	ɛˈnæktəd
+enacted	ɛˈnæktɪd
 enacting	ɛˈnæktɪŋ
 enactment	ɛˈnæktmənt
 enactments	ˌɛˈnæktmənts
@@ -35271,7 +35271,7 @@ encomium	ɛnˈkɔˌmɪəm
 encomiums	ɛnˈkɔˌmɪəmz
 encompass	ɛnˈkʌmpəs
 encompassed	ɛnˈkʌmpəst
-encompasses	ɛnˈkʌmpəsəz
+encompasses	ɛnˈkʌmpəsɪz
 encompassing	ɛnˈkʌmpəsɪŋ
 encor	ˈɛnˌkɔr
 encor's	ˈɛnˌkɔrz
@@ -35306,7 +35306,7 @@ encyclopaedia	ɪnˌsaɪkləˈpidiə
 encyclopedia	ɪnˌsaɪkləˈpidiə
 encyclopedias	ɪnˌsaɪkləˈpidiəz
 encyclopedic	ɪnˌsaɪkləˈpidɪk
-encyclopedist	ɪnˌsaɪkləˈpidəst
+encyclopedist	ɪnˌsaɪkləˈpidɪst
 end	ˈɛnd
 endaka	ɛnˈdɑkə
 endanger	ɛnˈdeɪndʒɚ
@@ -35327,7 +35327,7 @@ endeavoring	ɪnˈdɛvɚɪŋ
 endeavors	ɪnˈdɛvɚz
 endeavour	ɪnˈdɛvɚ
 endeavour's	ɪnˈdɛvɚz
-ended	ˈɛndəd
+ended	ˈɛndɪd
 endelman	ˈɛndəlmən
 endemic	ɛnˈdɛmɪk
 ender	ˈɛndɚ
@@ -35349,9 +35349,9 @@ endlessly	ˈɛndləsli
 endlich	ˈɛndlɪk
 endo	ˈɛndoʊ
 endocrine	ˈɛndoʊˌkraɪn
-endocrinologist	ˌɛndoʊkrəˈnɑlədʒəst
-endocrinologist's	ˌɛndoʊkrəˈnɑlədʒəsts
-endocrinologists	ˌɛndoʊkrəˈnɑlədʒəsts
+endocrinologist	ˌɛndoʊkrəˈnɑlədʒɪst
+endocrinologist's	ˌɛndoʊkrəˈnɑlədʒɪsts
+endocrinologists	ˌɛndoʊkrəˈnɑlədʒɪsts
 endocrinology	ˌɛndoʊkrəˈnɑlədʒi
 endodermal	ˌɛndoʊˈdɝməl
 endogenous	ˌɛnˈdɔdʒɛnəs
@@ -35595,7 +35595,7 @@ enlow	ɪnˈloʊ
 enman	ˈɛnmən
 enmesh	ɛnˈmɛʃ
 enmeshed	ɛnˈmɛʃt
-enmeshes	ɛnˈmɛʃəz
+enmeshes	ɛnˈmɛʃɪz
 enmeshing	ɛnˈmɛʃɪŋ
 enmities	ˈɛnmətiz
 enmity	ˈɛnməti
@@ -35630,7 +35630,7 @@ enquiry	ɪnˈkwaɪˌri
 enquist	ˈɛnˌkwɪst
 enrage	ɛnˈreɪdʒ
 enraged	ɛnˈreɪdʒd
-enrages	ɛnˈreɪdʒəz
+enrages	ɛnˈreɪdʒɪz
 enraging	ɛnˈreɪdʒɪŋ
 enrapture	ɛnˈræptʃɚ
 enraptured	ɛnˈræptʃɚd
@@ -35669,7 +35669,7 @@ ensey	ˈɛnzi
 enshrine	ɛnˈʃraɪn
 enshrined	ɛnˈʃraɪnd
 enshroud	ɪnˈʃraʊd
-enshrouded	ɪnˈʃraʊdəd
+enshrouded	ɪnˈʃraʊdɪd
 ensign	ˈɛnsən
 ensing	ˈɛnsɪŋ
 ensinger	ˈɛnsɪndʒɚ
@@ -35727,7 +35727,7 @@ enterline's	ˈɛntɚˌlaɪnz
 enterococcus	ˌɛntɚəˈkɔkəs
 enterology	ˌɛntɚˈɑlədʒi
 enterprise	ˈɛntɚˌpraɪz
-enterprise's	ˈɛntɚˌpraɪzəz
+enterprise's	ˈɛntɚˌpraɪzɪz
 enterprises	ˈɛntɚˌpraɪzɪz
 enterprises'	ˈɛntɚˌpraɪzɪz
 enterprising	ˈɛntɚˌpraɪzɪŋ
@@ -35779,16 +35779,16 @@ entoffen's	ˈɛntəfənz
 entomb	ɛnˈtum
 entombed	ɛnˈtumd
 entombment	ɪnˈtummənt
-entomologist	ˌɛntəˈmɑlədʒəst
-entomologists	ˌɛntəˈmɑlədʒəsts
+entomologist	ˌɛntəˈmɑlədʒɪst
+entomologists	ˌɛntəˈmɑlədʒɪsts
 entomology	ˌɛntəˈmɑlədʒi
 entourage	ˌɑntʊˈrɑʒ
-entourages	ˌɑntʊˈrɑʒəz
+entourages	ˌɑntʊˈrɑʒɪz
 entrail	ˈɛntrəl
 entrails	ˈɛntrəlz
 entrance	ˈɛntrəns
 entranced	ɪnˈtrænst
-entrances	ˈɛntrənsəz
+entrances	ˈɛntrənsɪz
 entrant	ˈɛntrənt
 entrants	ˈɛntrənts
 entrap	ɪnˈtræp
@@ -36105,7 +36105,7 @@ erdos	ˈɝdoʊz
 erdrich	ˈɝdrɪk
 ere	ˈɛr
 erect	ɪˈrɛkt
-erected	ɪˈrɛktəd
+erected	ɪˈrɛktɪd
 erecting	ɪˈrɛktɪŋ
 erection	ɪˈrɛkʃən
 erections	ɪˈrɛkʃənz
@@ -36200,7 +36200,7 @@ ernster	ˈɝnstɚ
 erny	ˈɝni
 ero	ˈɪroʊ
 erode	ɪˈroʊd
-eroded	ɪˈroʊdəd
+eroded	ɪˈroʊdɪd
 erodes	ɪˈroʊdz
 erodible	ɪˈroʊdəbəl
 eroding	ɪˈroʊdɪŋ
@@ -36498,7 +36498,7 @@ esthetics	ɛsˈθɛtɪks
 estill	ɛˈstil
 estimable	ˈɛstəməbəl
 estimate	ˈɛstəmət
-estimated	ˈɛstəˌmeɪtəd
+estimated	ˈɛstəˌmeɪtɪd
 estimates	ˈɛstəməts
 estimating	ˈɛstəˌmeɪtɪŋ
 estimation	ˌɛstəˈmeɪʃən
@@ -36633,7 +36633,7 @@ eubank	ˈjubæŋk
 eubanks	ˈjubæŋks
 eucalypti	ˌjukəˈlɪptaɪ
 eucalyptus	ˌjukəˈlɪptəs
-eucharist	ˈjukɚəst
+eucharist	ˈjukɚɪst
 euchre	ˈjukɚ
 euchred	ˈjukɚd
 euclea	ˈjukliə
@@ -36659,7 +36659,7 @@ eulogize	ˈjuləˌdʒaɪz
 eulogized	ˈjuləˌdʒaɪzd
 eulogy	ˈjulədʒi
 eulogy's	ˈjulədʒiz
-eunice	ˈjunəs
+eunice	ˈjunɪs
 eunuch	ˈjunək
 euphemia	juˈfimiə
 euphemism	ˈjufəˌmɪzəm
@@ -36693,7 +36693,7 @@ eurocrats	ˈjurəkræts
 eurodebenture	ˌjuroʊdəˈbɛntʃɚ
 eurodebentures	ˌjuroʊdəˈbɛntʃɚz
 eurodebt	ˈjuroʊˌdɛt
-eurodeposit	ˌjuroʊdəˈpɑzət
+eurodeposit	ˌjuroʊdəˈpɑzɪt
 eurodeposits	ˌjuroʊdɪˈpɑzɪts
 eurodisney	ˈjuroʊˌdɪzni
 eurodollar	ˈjuroʊˌdɑlɚ
@@ -36732,7 +36732,7 @@ eurotunnel's	ˈjʊroʊˌtʌnəlz
 euroyen	ˈjuroʊˌjɛn
 eury	ˈjuri
 eusebio	ˌjuˈsibioʊ
-eustace	ˈjustəs
+eustace	ˈjustɪs
 eustachian	juˈsteɪkiən
 eustacia	juˈstɑtʃə
 eustice	ˈjustɪs
@@ -36762,7 +36762,7 @@ evadne	ɪˈvɛdni
 evald	ˈɛvəld
 evaleen	ˈɛvəˌlin
 evaluate	ɪˈvæljuˌeɪt
-evaluated	ɪˈvæljuˌeɪtəd
+evaluated	ɪˈvæljuˌeɪtɪd
 evaluates	ɪˈvæljuˌeɪts
 evaluating	ɪˈvæljuˌeɪtɪŋ
 evaluation	ɪˌvæljuˈeɪʃən
@@ -36793,7 +36793,7 @@ evanson	ˈɛvənsən
 evanston	ˈɛvənstən
 evansville	ˈɛvənzˌvɪl
 evaporate	ɪˈvæpɚˌeɪt
-evaporated	ɪˈvæpɚˌeɪtəd
+evaporated	ɪˈvæpɚˌeɪtɪd
 evaporates	ɪˈvæpɚˌeɪts
 evaporating	ɪˈvæpɚˌeɪtɪŋ
 evaporation	ɪˌvæpɚˈeɪʃən
@@ -36897,7 +36897,7 @@ eviction	ɪˈvɪkʃən
 evictions	ɪˈvɪkʃənz
 evidence	ˈɛvədəns
 evidenced	ˈɛvɪdənst
-evidences	ˈɛvədənsəz
+evidences	ˈɛvədənsɪz
 evident	ˈɛvədənt
 evidentiary	ˌɛvɪˈdɛnʃiɛri
 evidently	ˈɛvədəntli
@@ -36971,7 +36971,7 @@ ex-wife	ˈɛkˈswaɪf
 ex-wives	ˈɛkˈswaɪvz
 exabyte	ˈɛksəˌbaɪt
 exacerbate	ɪɡˈzæsɚˌbeɪt
-exacerbated	ɪɡˈzæsɚˌbeɪtəd
+exacerbated	ɪɡˈzæsɚˌbeɪtɪd
 exacerbates	ɪɡˈzæsɚˌbeɪts
 exacerbating	ɪɡˈzæsɚˌbeɪtɪŋ
 exacerbation	ɪɡˌzæsɚˈbeɪʃən
@@ -36986,7 +36986,7 @@ exactly	ɪɡˈzæktli
 exactly's	ɪɡˈzæktliz
 exacts	ɪɡˈzækts
 exaggerate	ɪɡˈzædʒɚˌeɪt
-exaggerated	ɪɡˈzædʒɚˌeɪtəd
+exaggerated	ɪɡˈzædʒɚˌeɪtɪd
 exaggerates	ɪɡˈzædʒɚˌeɪts
 exaggerating	ɪɡˈzædʒɚˌeɪtɪŋ
 exaggeration	ɪɡˌzædʒɚˈeɪʃən
@@ -37028,7 +37028,7 @@ excavator	ˈɛkskəˌveɪtɚ
 excavators	ˈɛkskəˌveɪtɚz
 excedrin	ɛkˈsɛdrən
 exceed	ɪkˈsid
-exceeded	ɪkˈsidəd
+exceeded	ɪkˈsidɪd
 exceeding	ɪkˈsidɪŋ
 exceedingly	ɪkˈsidɪŋli
 exceeds	ɪkˈsidz
@@ -37064,7 +37064,7 @@ exchangeable	ɪksˈtʃeɪndʒəbəl
 exchanged	ɪksˈtʃeɪndʒd
 exchanger	ɪksˈtʃeɪndʒɚ
 exchangers	ɪksˈtʃeɪndʒɚz
-exchanges	ɪksˈtʃeɪndʒəz
+exchanges	ɪksˈtʃeɪndʒɪz
 exchanges'	ɛksˈtʃeɪndʒɪz
 exchanging	ɪksˈtʃeɪndʒɪŋ
 exchequer	ˈɛksˌtʃɛkɚ
@@ -37076,7 +37076,7 @@ excision	ɪkˈsɪʒən
 excitable	ɪkˈsaɪtəbəl
 excitation	ˌɛksaɪˈteɪʃən
 excite	ɪkˈsaɪt
-excited	ɪkˈsaɪtəd
+excited	ɪkˈsaɪtɪd
 excitedly	ɪkˈsaɪtədli
 excitement	ɪkˈsaɪtmənt
 excites	ɪkˈsaɪts
@@ -37090,7 +37090,7 @@ exclamation-point	ˌɛkskləˈmeɪʃənˈpɔɪnt
 exclamations	ˌɛkskləˈmeɪʃənz
 excludable	ɪksˈkludəbəl
 exclude	ɪksˈklud
-excluded	ɪksˈkludəd
+excluded	ɪksˈkludɪd
 excludes	ɪksˈkludz
 excluding	ɪksˈkludɪŋ
 exclusion	ɪksˈkluʒən
@@ -37103,7 +37103,7 @@ exclusivity	ˌɛksˌkluˈsɪvəti
 exco	ˈɛkskoʊ
 excoa	ˌɛkˈskoʊə
 excommunicate	ˌɛkskəmˈjunəˌkeɪt
-excommunicated	ˌɛkskəmˈjunəˌkeɪtəd
+excommunicated	ˌɛkskəmˈjunəˌkeɪtɪd
 excommunication	ˌɛkskəmˌjunəˈkeɪʃən
 excoriate	ɛkˈskɔriˌeɪt
 excoriated	ɛkˈskɔriˌeɪtɪd
@@ -37165,7 +37165,7 @@ exercise	ˈɛksɚˌsaɪz
 exercised	ˈɛksɚˌsaɪzd
 exerciser	ˈɛksɚˌsaɪzɚ
 exercisers	ˈɛksɚˌsaɪzɚz
-exercises	ˈɛksɚˌsaɪzəz
+exercises	ˈɛksɚˌsaɪzɪz
 exercising	ˈɛksɚˌsaɪzɪŋ
 exert	ɪɡˈzɝt
 exerted	ɪɡˈzɝtɪd
@@ -37188,8 +37188,8 @@ exhaustive	ɪɡˈzɔstɪv
 exhaustively	ɪɡˈzɑstɪvli
 exhausts	ɪɡˈzɔsts
 exhibit	ɪɡˈzɪbɪt
-exhibit's	ɪɡˈzɪbəts
-exhibited	ɪɡˈzɪbətəd
+exhibit's	ɪɡˈzɪbɪts
+exhibited	ɪɡˈzɪbɪtɪd
 exhibiting	ɪɡˈzɪbɪtɪŋ
 exhibition	ˌɛksəˈbɪʃən
 exhibitionist	ˌɛksəˈbɪʃənɪst
@@ -37197,7 +37197,7 @@ exhibitionists	ˌɛksəˈbɪʃənɪsts
 exhibitions	ˌɛksəˈbɪʃənz
 exhibitor	ɪɡˈzɪbətɚ
 exhibitors	ɪɡˈzɪbətɚz
-exhibits	ɪɡˈzɪbəts
+exhibits	ɪɡˈzɪbɪts
 exhilarate	ɪɡˈzɪlɚˌeɪt
 exhilarated	ɪɡˈzɪlɚˌeɪtɪd
 exhilarating	ɪɡˈzɪlɚˌeɪtɪŋ
@@ -37223,14 +37223,14 @@ exiles	ˈɛɡˌzaɪlz
 exim	ˈɛksɪm
 exim's	ˈɛksɪmz
 exist	ɪɡˈzɪst
-existed	ɪɡˈzɪstəd
+existed	ɪɡˈzɪstɪd
 existence	ɛɡˈzɪstəns
 existent	ɛɡˈzɪstənt
 existential	ˌɛɡˌzɪˈstɛnʃəl
 existing	ɪɡˈzɪstɪŋ
 exists	ɪɡˈzɪsts
 exit	ˈɛɡzɪt
-exited	ˈɛɡzətɪd
+exited	ˈɛɡzɪtɪd
 exiting	ˈɛɡzɪtɪŋ
 exits	ˈɛɡzɪts
 exler	ˈɛkslɚ
@@ -37249,7 +37249,7 @@ exoneration	ɪɡzɑnɚˈeɪʃən
 exorbitant	ɪɡˈzɔrbɪtənt
 exorcism	ˈɛksɚˌsɪzəm
 exorcisms	ˈɛksɚˌsɪzəmz
-exorcist	ˈɛksɚsəst
+exorcist	ˈɛksɚsɪst
 exorcists	ˈɛksɚsɪsts
 exoskeleton	ˌɛksoʊˈskɛlətən
 exothermic	ˌɛksoʊˈθɝmɪk
@@ -37258,7 +37258,7 @@ exotics	ɛɡˈzɑtɪks
 exovir	ˌɛksoʊˈvɪr
 expand	ɪkˈspænd
 expandable	ɪkˈspændəbəl
-expanded	ɪkˈspændəd
+expanded	ɪkˈspændɪd
 expanding	ɪkˈspændɪŋ
 expands	ɪkˈspændz
 expanse	ɪkˈspæns
@@ -37279,7 +37279,7 @@ expectancy	ɪkˈspɛktənsi
 expectant	ɪkˈspɛktənt
 expectation	ˌɛkspɛkˈteɪʃən
 expectations	ˌɛkspɛkˈteɪʃənz
-expected	ɪkˈspɛktəd
+expected	ɪkˈspɛktɪd
 expecting	ɪkˈspɛktɪŋ
 expectorant	ɪkˈspɛktɚənt
 expects	ɪkˈspɛkts
@@ -37305,7 +37305,7 @@ expending	ˌɛkˈspɛndɪŋ
 expenditure	ɪkˈspɛndətʃɚ
 expenditures	ɪkˈspɛndətʃɚz
 expense	ɪkˈspɛns
-expenses	ɪkˈspɛnsəz
+expenses	ɪkˈspɛnsɪz
 expensing	ɪkˈspɛnsɪŋ
 expensive	ɪkˈspɛnsɪv
 expensively	ˌɛkˈspɛnsɪvli
@@ -37320,7 +37320,7 @@ experimental	ɪkˌspɛrɪˈmɛntəl
 experimentalist	ɪkˌspɛrəˈmɛntəlɪst
 experimentally	ɪkˌspɛrəˈmɛntəli
 experimentation	ɪkˌspɛrəmənˈteɪʃən
-experimented	ɪkˈspɛrəməntəd
+experimented	ɪkˈspɛrəməntɪd
 experimenter	ɪkˈspɛrəˌmɛntɚ
 experimenters	ɪkˈspɛrəˌmɛntɚz
 experimenting	ɛkˈspɛrəˌmɛntɪŋ
@@ -37353,17 +37353,17 @@ expletives	ˈɛksplətɪvz
 explicable	ɛkˈsplɪkəbəl
 explicate	ˈɛkspləˌkeɪt
 explication	ˌɛkspləˈkeɪʃən
-explicit	ɪkˈsplɪsət
+explicit	ɪkˈsplɪsɪt
 explicite	ɪkˈsplɪsət
 explicitly	ɪkˈsplɪsətli
 explode	ɪkˈsploʊd
-exploded	ɪkˈsploʊdəd
+exploded	ɪkˈsploʊdɪd
 explodes	ɪkˈsploʊdz
 exploding	ɪkˈsploʊdɪŋ
 exploit	ˈɛkˌsplɔɪt
 exploitation	ˌɛkˌsplɔɪˈteɪʃən
 exploitative	ˌɛkˈsplɔɪtətɪv
-exploited	ˈɛkˌsplɔɪtəd
+exploited	ˈɛkˌsplɔɪtɪd
 exploiting	ˈɛkˌsplɔɪtɪŋ
 exploitive	ɪkˈsplɔɪtɪv
 exploits	ˈɛkˌsplɔɪts
@@ -37391,7 +37391,7 @@ exponentially	ˌɛkspoʊˈnɛnʃəli
 exponents	ɪkˈspoʊnənts
 export	ˈɛkspɔrt
 exportable	ɛkˈspɔrtəbəl
-exported	ɪkˈspɔrtəd
+exported	ɪkˈspɔrtɪd
 exporter	ɪkˈspɔrtɚ
 exporters	ɪkˈspɔrtɚz
 exporters'	ˌɛkˈspɔrtɚz
@@ -37408,18 +37408,18 @@ exposito	ɛkspəˈsaɪtoʊ
 exposure	ɪkˈspoʊʒɚ
 exposures	ɪkˈspoʊʒɚz
 expound	ɪkˈspaʊnd
-expounded	ɪkˈspaʊndəd
+expounded	ɪkˈspaʊndɪd
 expounding	ɪkˈspaʊndɪŋ
 expounds	ɪkˈspaʊndz
 express	ɪkˈsprɛs
 express'	ɪkˈsprɛs
 express's	ɪkˈsprɛsɪz
 expressed	ɪkˈsprɛst
-expresses	ɪkˈsprɛsəz
+expresses	ɪkˈsprɛsɪz
 expressing	ɪkˈsprɛsɪŋ
 expression	ɪkˈsprɛʃən
 expressionism	ɪkˈsprɛʃəˌnɪzəm
-expressionist	ɪkˈsprɛʃənəst
+expressionist	ɪkˈsprɛʃənɪst
 expressionistic	ɪkˌsprɛʃəˈnɪstɪk
 expressionless	ɪkˌsprɛʃənlɪs
 expressions	ɪkˈsprɛʃənz
@@ -37442,7 +37442,7 @@ extant	ˈɛkstənt
 extel	ˈɛkˌstɛl
 extend	ɪkˈstɛnd
 extendable	ˌɛkˈstɛndəbəl
-extended	ɪkˈstɛndəd
+extended	ɪkˈstɛndɪd
 extender	ˈɛkˌstɛndɚ
 extenders	ˈɛkˌstɛndɚz
 extendible	ˌɛkˈstɛndɪbəl
@@ -37476,7 +37476,7 @@ extinguishers	ɪkˈstɪŋɡwɪʃɚz
 extinguishing	ɪkˈstɪŋɡwɪʃɪŋ
 extinguishment	ɪkˈstɪŋɡwɪʃmənt
 extirpate	ˈɛkstɚˌpeɪt
-extirpated	ˈɛkstɚˌpeɪtəd
+extirpated	ˈɛkstɚˌpeɪtɪd
 extirpates	ˈɛkstɚˌpeɪts
 extirpating	ˈɛkstɚˌpeɪtɪŋ
 extol	ɪkˈstoʊl
@@ -37531,13 +37531,13 @@ extravagant	ɛkˈstrævəɡənt
 extravagantly	ˌɛkˈstrævəɡəntli
 extravaganza	ɛkˌstrævəˈɡænzə
 extravaganzas	ɛkˌstrævəˈɡænzəz
-extravesated	ˈɛkˌstrævəˈseɪtəd
+extravesated	ˈɛkˌstrævəˈseɪtɪd
 extreme	ɛkˈstrim
 extremely	ɛkˈstrimli
 extremes	ɛkˈstrimz
 extremism	ˌɛkˈstrɛmɪzəm
 extremist	ɛkˈstrimɪst
-extremists	ɛkˈstriməsts
+extremists	ɛkˈstrimɪsts
 extremities	ɛkˈstrɛmətiz
 extremity	ɛkˈstrɛməti
 extricable	ɛkˈstrɪkəbəl
@@ -37550,7 +37550,7 @@ extrinsic	ɛkˈstrɪnsɪk
 extrovert	ˈɛkstrəˌvɝt
 extroverted	ˈɛkstrəˌvɝtɪd
 extrude	ɪkˈstrud
-extruded	ɪkˈstrudəd
+extruded	ɪkˈstrudɪd
 extrudes	ɪkˈstrudz
 extruding	ɪkˈstrudɪŋ
 extrusion	ɪkˈstruʒən
@@ -37583,7 +37583,7 @@ eyedrop	ˈaɪˌdrɑp
 eyedropper	ˈaɪˌdrɑpɚ
 eyedrops	ˈaɪˌdrɑps
 eyeglass	ˈaɪˌɡlæs
-eyeglasses	ˈaɪˌɡlæsəz
+eyeglasses	ˈaɪˌɡlæsɪz
 eyeing	ˈaɪɪŋ
 eyelab	ˈaɪˌlæb
 eyelash	ˈaɪˌlæʃ
@@ -37662,7 +37662,7 @@ fabri	ˈfæbri
 fabric	ˈfæbrɪk
 fabricant	ˈfæbrɪkənt
 fabricate	ˈfæbrəˌkeɪt
-fabricated	ˈfæbrɪˌkeɪtəd
+fabricated	ˈfæbrɪˌkeɪtɪd
 fabricates	ˈfæbrɪˌkeɪts
 fabricating	ˈfæbrɪˌkeɪtɪŋ
 fabrication	ˌfæbrɪˈkeɪʃən
@@ -37693,7 +37693,7 @@ faceless	ˈfeɪsləs
 facelift	ˈfeɪˌslɪft
 facemire	fɑtʃɛˈmɪri
 facer	ˈfeɪsɚ
-faces	ˈfeɪsəz
+faces	ˈfeɪsɪz
 facet	ˈfæsət
 facet's	ˈfæsəts
 faceted	ˈfæsətɪd
@@ -37753,7 +37753,7 @@ fadden	ˈfædən
 faddis	ˈfædɪs
 faddish	ˈfædɪʃ
 fade	ˈfeɪd
-faded	ˈfeɪdəd
+faded	ˈfeɪdɪd
 fadel	ˈfædəl
 fadeley	ˈfædɪli
 fadely	ˈfeɪdli
@@ -38152,7 +38152,7 @@ farmers's	ˈfɑrmɚzɪz
 farmhand	ˈfɑrmˌhænd
 farmhands	ˈfɑrmˌhændz
 farmhouse	ˈfɑrmˌhaʊs
-farmhouses	ˈfɑrmˌhaʊsəz
+farmhouses	ˈfɑrmˌhaʊsɪz
 farming	ˈfɑrmɪŋ
 farming's	ˈfɑrmɪŋz
 farmingdale	ˈfɑrmɪŋˌdeɪl
@@ -38218,7 +38218,7 @@ farruggia	fɑˈruɡdʒə
 farrugia	fɑˈrudʒə
 farry	ˈfæri
 farsi	ˈfɑrsi
-farsighted	ˈfɑrˈsaɪtəd
+farsighted	ˈfɑrˈsaɪtɪd
 farsightedness	ˌfɑrˈsaɪtɪdnəs
 farson	ˈfɑrsən
 fart	ˈfɑrt
@@ -38237,7 +38237,7 @@ fascell	fəˈsɛl
 fasching	ˈfæʃɪŋ
 fasciano	fɑstʃiˈɑnoʊ
 fascinate	ˈfæsəˌneɪt
-fascinated	ˈfæsəˌneɪtəd
+fascinated	ˈfæsəˌneɪtɪd
 fascinates	ˈfæsəˌneɪts
 fascinating	ˈfæsəˌneɪtɪŋ
 fascination	ˌfæsəˈneɪʃən
@@ -38799,7 +38799,7 @@ fenagle	fəˈneɪɡəl
 fence	ˈfɛns
 fenced	ˈfɛnst
 fenceless	ˈfɛnsləs
-fences	ˈfɛnsəz
+fences	ˈfɛnsɪz
 fencing	ˈfɛnsɪŋ
 fencl	ˈfɛŋkəl
 fend	ˈfɛnd
@@ -38899,7 +38899,7 @@ ferment	fɚˈmɛnt
 fermenta	fɚˈmɛntə
 fermenta's	fɚˈmɛntəz
 fermentation	ˌfɝmənˈteɪʃən
-fermented	fɚˈmɛntəd
+fermented	fɚˈmɛntɪd
 fermenting	fɚˈmɛntɪŋ
 ferments	fɚˈmɛnts
 fermi	ˈfɝmi
@@ -38966,7 +38966,7 @@ ferrera	fɛˈrɛrə
 ferreri	fɚˈɛri
 ferrero	fɛˈrɛroʊ
 ferret	ˈfɛrət
-ferreted	ˈfɛrətəd
+ferreted	ˈfɛrətɪd
 ferreting	ˈfɛrətɪŋ
 ferrets	ˈfɛrəts
 ferretti	fɚˈɛti
@@ -39024,7 +39024,7 @@ fertlow	ˈfɝtloʊ
 ferullo	fɚˈuloʊ
 fervent	ˈfɝvənt
 fervently	ˈfɝvəntli
-fervid	ˈfɝvəd
+fervid	ˈfɝvɪd
 fervor	ˈfɝvɚ
 fery	ˈfɛri
 feschbach	ˈfɛʃˌbɑk
@@ -39066,11 +39066,11 @@ fete	ˈfeɪt
 feted	ˈfeɪtɪd
 fetherolf	ˈfɛθɚoʊlf
 fetherston	ˈfɛθɚstən
-fetid	ˈfɛtəd
+fetid	ˈfɛtɪd
 fetish	ˈfɛtɪʃ
 fetishism	ˈfɛtɪˌʃɪzəm
 fetishist	ˈfɛtɪʃɪst
-fetishists	ˈfɛtɪʃəsts
+fetishists	ˈfɛtɪʃɪsts
 fetner	ˈfɛtnɚ
 fetrow	ˈfɛtroʊ
 fetsch	ˈfɛtʃ
@@ -39690,7 +39690,7 @@ firemen	ˈfaɪrmən
 firenza	fɪˈrɛnzə
 firenzas	fɚˈɛnzəz
 fireplace	ˈfaɪɚˌpleɪs
-fireplaces	ˈfaɪɚˌpleɪsəz
+fireplaces	ˈfaɪɚˌpleɪsɪz
 firepower	ˈfaɪrˌpaʊɚ
 fireproof	ˈfaɪɚˌpruf
 fireproofing	ˈfaɪɚˌprufɪŋ
@@ -39788,7 +39788,7 @@ fisherman's	ˈfɪʃɚmənz
 fishermen	ˈfɪʃɚmɪn
 fishers	ˈfɪʃɚz
 fishery	ˈfɪʃɚi
-fishes	ˈfɪʃəz
+fishes	ˈfɪʃɪz
 fishing	ˈfɪʃɪŋ
 fishkill	ˈfɪʃˌkɪl
 fishkin	ˈfɪʃkɪn
@@ -39833,7 +39833,7 @@ fitness	ˈfɪtnəs
 fits	ˈfɪts
 fitswater	ˈfɪtˌswɔtɚ
 fitt	ˈfɪt
-fitted	ˈfɪtəd
+fitted	ˈfɪtɪd
 fitter	ˈfɪtɚ
 fitterer	ˈfɪtɚɚ
 fittest	ˈfɪtəst
@@ -39912,7 +39912,7 @@ flag	ˈflæɡ
 flagday	ˈflæɡˌdeɪ
 flagella	fləˈdʒɛlə
 flagellate	ˈflædʒəˌleɪt
-flagellated	ˈflædʒəˌleɪtəd
+flagellated	ˈflædʒəˌleɪtɪd
 flagellum	fləˈdʒɛləm
 flageolet	ˌflædʒəˈlɛt
 flagg	ˈflæɡ
@@ -39976,7 +39976,7 @@ flanary	ˈflænɚi
 flanders	ˈflændɚz
 flanery	ˈfleɪnɚi
 flange	ˈflændʒ
-flanges	ˈflændʒəz
+flanges	ˈflændʒɪz
 flanigan	ˈflænɪɡən
 flanigan's	ˈflænɪɡənz
 flank	ˈflæŋk
@@ -40268,7 +40268,7 @@ flit	ˈflɪt
 flitting	ˈflɪtɪŋ
 flo	ˈfloʊ
 float	ˈfloʊt
-floated	ˈfloʊtəd
+floated	ˈfloʊtɪd
 floater	ˈfloʊtɚ
 floaters	ˈfloʊtɚz
 floating	ˈfloʊtɪŋ
@@ -40289,7 +40289,7 @@ floirenda	ˌflɔɪˈrɛndə
 flom	ˈflɑm
 flonorial	ˌflɑˈnɔriəl
 flood	ˈflʌd
-flooded	ˈflʌdəd
+flooded	ˈflʌdɪd
 floodgate	ˈflʌdˌɡeɪt
 floodgates	ˈflʌdˌɡeɪts
 flooding	ˈflʌdɪŋ
@@ -40337,7 +40337,7 @@ florez	flɔˈrɛz
 flori	ˈflɔri
 floria	ˈflɔriə
 florian	ˈflɔriən
-florid	ˈflɔrəd
+florid	ˈflɔrɪd
 florida	ˈflɔrədə
 florida's	ˈflɔrɪdəz
 floridabanc	ˈflɔrədəˌbæŋk
@@ -40374,7 +40374,7 @@ flounders	ˈflaʊndɚz
 flour	ˈflaʊɚ
 flourish	ˈflɝɪʃ
 flourished	ˈflɝɪʃt
-flourishes	ˈflɝɪʃəz
+flourishes	ˈflɝɪʃɪz
 flourishing	ˈflɝɪʃɪŋ
 flournoy	flʊrˈnɔɪ
 flours	ˈflaʊɚz
@@ -40426,9 +40426,9 @@ fluffs	ˈflʌfs
 fluffy	ˈflʌfi
 fluharty	ˈflʌɚti
 fluhr	ˈflɝ
-fluid	ˈfluəd
+fluid	ˈfluɪd
 fluidity	fluˈɪdəti
-fluids	ˈfluədz
+fluids	ˈfluɪdz
 fluitt	ˈfluət
 fluke	ˈfluk
 fluker	ˈflukɚ
@@ -40582,7 +40582,7 @@ folan	ˈfoʊlən
 foland	ˈfoʊlənd
 folck	ˈfoʊlk
 fold	ˈfoʊld
-folded	ˈfoʊldəd
+folded	ˈfoʊldɪd
 folden	ˈfoʊldən
 folder	ˈfoʊldɚ
 folders	ˈfoʊldɚz
@@ -40772,10 +40772,10 @@ footwork	ˈfʊˌtwɝk
 fop	ˈfɔp
 foppiano	foʊpiˈɑnoʊ
 for	ˈfɔr
-for-profit	fɔˈprɑfət
+for-profit	fɔˈprɑfɪt
 fora	ˈfɔrə
 forage	ˈfɔrɪdʒ
-forages	ˈfɔrədʒəz
+forages	ˈfɔrɪdʒɪz
 foraging	ˈfɔrɪdʒɪŋ
 foraker	ˈfɔrəkɚ
 foramen	fɚˈeɪmən
@@ -40894,7 +40894,7 @@ forestall	fɔrˈstɔl
 forestalled	ˌfɔrˈstɑld
 forestalling	ˌfɔrˈstɑlɪŋ
 forestalls	fɔrˈstɔlz
-forested	ˈfɔrəstəd
+forested	ˈfɔrəstɪd
 forester	ˈfɔrəstɚ
 foresters	ˈfɔrəstɚz
 forestry	ˈfɔrəstri
@@ -40983,7 +40983,7 @@ forma	ˈfɔrmə
 formal	ˈfɔrməl
 formaldehyde	fɔrˈmældəˌhaɪd
 formalism	ˈfɔrməˌlɪzəm
-formalist	ˈfɔrmələst
+formalist	ˈfɔrməlɪst
 formalities	fɔrˈmælətiz
 formality	fɔrˈmæləti
 formalization	ˈfɔrmələˌzeɪʃən
@@ -41023,7 +41023,7 @@ formulaic	ˌfɔrmjəˈleɪɪk
 formulary	ˈfɔrmjəˌlɛri
 formulas	ˈfɔrmjələz
 formulate	ˈfɔrmjəˌleɪt
-formulated	ˈfɔrmjəˌleɪtəd
+formulated	ˈfɔrmjəˌleɪtɪd
 formulates	ˈfɔrmjəˌleɪts
 formulating	ˈfɔrmjəˌleɪtɪŋ
 formulation	ˌfɔrmjəˈleɪʃən
@@ -41314,7 +41314,7 @@ frago	ˈfreɪɡoʊ
 fragonard	ˈfræɡənɚd
 fragoso	frɑˈɡoʊsoʊ
 fragrance	ˈfreɪɡrəns
-fragrances	ˈfreɪɡrənsəz
+fragrances	ˈfreɪɡrənsɪz
 fragrant	ˈfreɪɡrənt
 fraher	ˈfrɑɚ
 frahm	ˈfræm
@@ -41840,7 +41840,7 @@ friday's	ˈfraɪdiz
 fridays	ˈfraɪdiz
 friddle	ˈfrɪdəl
 fridge	ˈfrɪdʒ
-fridges	ˈfrɪdʒəz
+fridges	ˈfrɪdʒɪz
 fridley	ˈfrɪdli
 fridman	ˈfrɪdmən
 fridolf	ˈfrɪdoʊlf
@@ -41918,7 +41918,7 @@ frighteningly	ˈfraɪtənɪŋli
 frightens	ˈfraɪtənz
 frightful	ˈfraɪtfəl
 frightfully	ˈfraɪtfəli
-frigid	ˈfrɪdʒəd
+frigid	ˈfrɪdʒɪd
 frigo	ˈfriɡoʊ
 frigon	ˈfrɪɡən
 frigs	ˈfrɪɡz
@@ -42056,7 +42056,7 @@ frost	ˈfrɔst
 frostban	ˈfrɔstˌbæn
 frostbite	ˈfrɔstˌbaɪt
 frostbitten	ˈfrɔstˌbɪtən
-frosted	ˈfrɔstəd
+frosted	ˈfrɔstɪd
 frosting	ˈfrɔstɪŋ
 frostings	ˈfrɔstɪŋz
 frosts	ˈfrɔsts
@@ -42107,7 +42107,7 @@ frunze	ˈfrʌnz
 frusen	ˈfruzən
 frush	ˈfrʌʃ
 frustrate	ˈfrʌˌstreɪt
-frustrated	ˈfrʌˌstreɪtəd
+frustrated	ˈfrʌˌstreɪtɪd
 frustrates	ˈfrʌˌstreɪts
 frustrating	ˈfrʌˌstreɪtɪŋ
 frustratingly	ˈfrʌˌstreɪtɪŋli
@@ -42331,7 +42331,7 @@ fundamentalist	ˌfʌndəˈmɛntəlɪst
 fundamentalists	ˌfʌndəˈmɛntəlɪsts
 fundamentally	ˌfʌndəˈmɛntəli
 fundamentals	ˌfʌndəˈmɛntəlz
-funded	ˈfʌndəd
+funded	ˈfʌndɪd
 funder	ˈfʌndɚ
 funderburg	ˈfʌndɚbɚɡ
 funderburk	ˈfʌndɚbɚk
@@ -42386,7 +42386,7 @@ furbee	ˈfɝˌbi
 furber	ˈfɝbɚ
 furbish	ˈfɝbɪʃ
 furbished	ˈfɝbɪʃt
-furbishes	ˈfɝbɪʃəz
+furbishes	ˈfɝbɪʃɪz
 furbishing	ˈfɝbɪʃɪŋ
 furbush	ˈfɝˌbʊʃ
 furby	ˈfɝbi
@@ -42414,7 +42414,7 @@ furloughs	ˈfɝloʊz
 furlow	ˈfɝˌloʊ
 furman	ˈfɝˌmæn
 furmark	ˈfɝˌmɑrk
-furnace	ˈfɝnəs
+furnace	ˈfɝnɪs
 furnace's	ˈfɝˌnʌsɪz
 furnaces	ˈfɝˌnʌsɪz
 furnari	fʊrˈnɑri
@@ -42470,7 +42470,7 @@ fused	fˈjuzd
 fuselage	fˈjusəˌlɑdʒ
 fuselages	fˈjusəlɑdʒɪz
 fuselier	fˈjusliɚ
-fuses	fˈjuzəz
+fuses	fˈjuzɪz
 fusible	fˈjuzəbəl
 fusillade	fˈjusɪˌleɪd
 fusilli	fjuˈsɪli
@@ -42856,7 +42856,7 @@ galoob	ɡəˈlub
 galoob's	ɡəˈlubz
 galore	ɡəˈlɔr
 galosh	ɡəˈlɑʃ
-galoshes	ɡəˈlɑʃəz
+galoshes	ɡəˈlɑʃɪz
 galotti	ɡəˈlɑti
 galpin	ˈɡælpɪn
 gals	ˈɡælz
@@ -42872,7 +42872,7 @@ galvan	ɡɑlˈvɑn
 galvanic	ɡælˈvænɪk
 galvanize	ˈɡælvəˌnaɪz
 galvanized	ˈɡælvəˌnaɪzd
-galvanizes	ˈɡælvəˌnaɪzəz
+galvanizes	ˈɡælvəˌnaɪzɪz
 galvanizing	ˈɡælvəˌnaɪzɪŋ
 galven	ˈɡɑlvən
 galveston	ˈɡælvəstən
@@ -42896,7 +42896,7 @@ gambia	ˈɡæmbiə
 gambill	ɡəmˈbɪl
 gambino	ɡæmˈbinoʊ
 gambit	ˈɡæmbɪt
-gambits	ˈɡæmbəts
+gambits	ˈɡæmbɪts
 gamble	ˈɡæmbəl
 gamble's	ˈɡæmbəlz
 gambled	ˈɡæmbəld
@@ -43192,7 +43192,7 @@ garnica	ɡɑrˈnikə
 garnier	ˈɡɑrniɚ
 garnish	ˈɡɑrnɪʃ
 garnished	ˈɡɑrnɪʃt
-garnishes	ˈɡɑrnɪʃəz
+garnishes	ˈɡɑrnɪʃɪz
 garnishment	ˈɡɑrnɪʃmənt
 garno	ˈɡɑrnoʊ
 garnock	ˈɡɑrnək
@@ -43306,10 +43306,10 @@ gascon	ˈɡæskən
 gascons	ˈɡæskənz
 gase	ˈɡeɪz
 gaseous	ˈɡæsiəs
-gases	ˈɡæsəz
+gases	ˈɡæsɪz
 gash	ˈɡæʃ
 gashed	ˈɡæʃt
-gashes	ˈɡæʃəz
+gashes	ˈɡæʃɪz
 gasich	ˈɡeɪzɪk
 gasification	ˌɡæsəfəˈkeɪʃən
 gasify	ˌɡæsəˌfaɪ
@@ -43458,7 +43458,7 @@ gaufman's	ˈɡɔfmənz
 gauge	ˈɡeɪdʒ
 gauged	ˈɡeɪdʒd
 gauger	ˈɡeɪdʒɚ
-gauges	ˈɡeɪdʒəz
+gauges	ˈɡeɪdʒɪz
 gaugh	ˈɡɔ
 gaughan	ˈɡɔən
 gaughman	ˈɡɔmən
@@ -43570,7 +43570,7 @@ gazed	ˈɡeɪzd
 gazella	ɡəˈzɛlə
 gazelle	ɡəˈzɛl
 gazelles	ɡəˈzɛlz
-gazes	ˈɡeɪzəz
+gazes	ˈɡeɪzɪz
 gazeta	ɡəˈzeɪtə
 gazette	ɡəˈzɛt
 gazing	ˈɡeɪzɪŋ
@@ -43813,7 +43813,7 @@ generally	ˈdʒɛnɚəli
 generals	ˈdʒɛnɚəlz
 generalship	ˈdʒɛnɚəlˌʃɪp
 generate	ˈdʒɛnɚˌeɪt
-generated	ˈdʒɛnɚˌeɪtəd
+generated	ˈdʒɛnɚˌeɪtɪd
 generates	ˈdʒɛnɚˌeɪts
 generating	ˈdʒɛnɚˌeɪtɪŋ
 generation	ˌdʒɛnɚˈeɪʃən
@@ -43840,7 +43840,7 @@ genesis	ˈdʒɛnəsəs
 genet	ˈdʒɛnɪt
 genetic	dʒəˈnɛtɪk
 genetically	dʒəˈnɛtɪkli
-geneticist	dʒəˈnɛtəsəst
+geneticist	dʒəˈnɛtəsɪst
 geneticists	dʒəˈnɛtəsɪsts
 genetics	dʒəˈnɛtɪks
 genetization	ˌdʒɛnətɪˈzeɪʃən
@@ -43969,7 +43969,7 @@ geography	dʒiˈɑɡrəfi
 geoid	ˈdʒiɔɪd
 geologic	ˌdʒiəˈlɑdʒɪk
 geological	ˌdʒiəˈlɑdʒɪkəl
-geologist	dʒiˈɑlədʒəst
+geologist	dʒiˈɑlədʒɪst
 geologists	dʒiˈɑlədʒɪsts
 geology	dʒiˈɑlədʒi
 geomagnetic	ˌdʒioʊmæɡˈnɛtɪk
@@ -43993,7 +43993,7 @@ georgann	ˌdʒɔrˈdʒæn
 george	ˈdʒɔrdʒ
 george's	ˈdʒɔrdʒəz
 georgene	ˈdʒɔrˌdʒin
-georges	ˈdʒɔrdʒəz
+georges	ˈdʒɔrdʒɪz
 georgeson	ˈdʒɔrdʒɪsən
 georgetown	ˈdʒɔrdʒˌtaʊn
 georgette	dʒɔrˈdʒɛt
@@ -44460,7 +44460,7 @@ giffords	ˈɡɪfɚdz
 giffy	ˈɡɪfi
 gift	ˈɡɪft
 gift-horse	ˈɡɪftˈhɔrs
-gifted	ˈɡɪftəd
+gifted	ˈɡɪftɪd
 gifting	ˈɡɪftɪŋ
 giftrust	ˈɡɪfˌtrʌst
 gifts	ˈɡɪfts
@@ -44845,7 +44845,7 @@ glab	ˈɡlæb
 glace	ˈɡleɪs
 glacial	ˈɡleɪʃəl
 glaciate	ˈɡleɪʃiˌeɪt
-glaciated	ˈɡleɪʃiˌeɪtəd
+glaciated	ˈɡleɪʃiˌeɪtɪd
 glaciation	ˌɡleɪʃiˈeɪʃən
 glacier	ˈɡleɪʃɚ
 glacier's	ˈɡleɪʃɚz
@@ -44937,7 +44937,7 @@ glassco	ˈɡlæskoʊ
 glasscock	ˈɡlæˌskɑk
 glassed	ˈɡlæst
 glasser	ˈɡlæsɚ
-glasses	ˈɡlæsəz
+glasses	ˈɡlæsɪz
 glassey	ˈɡlæsi
 glassford	ˈɡlæsfɔrd
 glasslike	ˈɡlæˌslaɪk
@@ -44972,7 +44972,7 @@ glazebrook	ˈɡleɪzˌbrʊk
 glazed	ˈɡleɪzd
 glazener	ˈɡlæzinɚ
 glazer	ˈɡleɪzɚ
-glazes	ˈɡleɪzəz
+glazes	ˈɡleɪzɪz
 glazier	ˈɡleɪziɚ
 glazing	ˈɡleɪzɪŋ
 glazner	ˈɡlæznɚ
@@ -45841,7 +45841,7 @@ gorey	ˈɡɔri
 gorgas	ˈɡɔrɡəz
 gorge	ˈɡɔrdʒ
 gorgeous	ˈɡɔrdʒəs
-gorges	ˈɡɔrdʒəz
+gorges	ˈɡɔrdʒɪz
 gorgets	ˈɡɔrɡəts
 gorgon	ˈɡɔrɡən
 gorgone	ˈɡɔrɡən
@@ -45875,8 +45875,8 @@ gorospe	ɡɔˈroʊspeɪ
 gorr	ˈɡɔr
 gorrell	ɡɔˈreɪl
 gorriak	ˈɡɔriæk
-gorrid	ˈɡɔrəd
-gorrids	ˈɡɔrədz
+gorrid	ˈɡɔrɪd
+gorrids	ˈɡɔrɪdz
 gorski	ˈɡɔrski
 gorsky	ˈɡɔrski
 gorsline	ˈɡɔrˌslaɪn
@@ -46129,7 +46129,7 @@ gradchev	ˈɡrædtʃɛf
 gradco	ˈɡrædkoʊ
 graddy	ˈɡrædi
 grade	ˈɡreɪd
-graded	ˈɡreɪdəd
+graded	ˈɡreɪdɪd
 gradel	ˈɡrædəl
 graden	ˈɡreɪdən
 grader	ˈɡreɪdɚ
@@ -46341,7 +46341,7 @@ granquist	ˈɡrænˌkwɪst
 granstrom	ˈɡrænstrəm
 grant	ˈɡrænt
 grant's	ˈɡrænts
-granted	ˈɡræntəd
+granted	ˈɡræntɪd
 grantham	ˈɡrænθəm
 granting	ˈɡræntɪŋ
 grantland	ˈɡræntlənd
@@ -46361,7 +46361,7 @@ granville	ˈɡrænvɪl
 granville's	ˈɡrænvɪlz
 granz	ˈɡrænts
 granzow	ˈɡrænzoʊ
-grapage	ˈɡreɪpədʒ
+grapage	ˈɡreɪpɪdʒ
 grape	ˈɡreɪp
 grapefruit	ˈɡreɪpˌfrut
 grapefruits	ˈɡreɪpˌfruts
@@ -46396,7 +46396,7 @@ grassed	ˈɡræst
 grassel	ˈɡræsəl
 grasser	ˈɡræsɚ
 grassers	ˈɡræsɚz
-grasses	ˈɡræsəz
+grasses	ˈɡræsɪz
 grassfield	ˈɡræsˌfild
 grassfield's	ˈɡræsˌfildz
 grassgreen	ˈɡræsˌɡrin
@@ -46653,7 +46653,7 @@ greenwood	ˈɡrinˌwʊd
 greer	ˈɡrɪr
 greeson	ˈɡrisən
 greet	ˈɡrit
-greeted	ˈɡritəd
+greeted	ˈɡritɪd
 greetham	ˈɡriθəm
 greeting	ˈɡritɪŋ
 greetings	ˈɡritɪŋz
@@ -46803,7 +46803,7 @@ griess	ˈɡris
 griesser	ˈɡrisɚ
 griest	ˈɡraɪɪst
 grievance	ˈɡrivəns
-grievances	ˈɡrivənsəz
+grievances	ˈɡrivənsɪz
 grieve	ˈɡriv
 grieved	ˈɡrivd
 griever	ˈɡrivɚ
@@ -47320,7 +47320,7 @@ guaranty-first	ˌɡɛrənˌtiˈfɝst
 guard	ˈɡɑrd
 guard's	ˈɡɑrdz
 guardado	ɡɑrˈdɑdoʊ
-guarded	ˈɡɑrdəd
+guarded	ˈɡɑrdɪd
 guardedly	ˈɡɑrdɪdli
 guardfish	ˈɡɑrdˌfɪʃ
 guardfish's	ˈɡɑrdˌfɪʃɪz
@@ -47419,7 +47419,7 @@ guess	ˈɡɛs
 guessed	ˈɡɛst
 guesser	ˈɡɛsɚ
 guessers	ˈɡɛsɚz
-guesses	ˈɡɛsəz
+guesses	ˈɡɛsɪz
 guessing	ˈɡɛsɪŋ
 guesstimate	ˈɡɛstɪmɪt
 guesstimates	ˈɡɛstɪmɪts
@@ -47463,7 +47463,7 @@ guide	ˈɡaɪd
 guide's	ˈɡaɪdz
 guidebook	ˈɡaɪdˌbʊk
 guidebooks	ˈɡaɪdˌbʊks
-guided	ˈɡaɪdəd
+guided	ˈɡaɪdɪd
 guideline	ˈɡaɪdˌlaɪn
 guidelines	ˈɡaɪdˌlaɪnz
 guidepost	ˈɡaɪdˌpoʊst
@@ -47545,7 +47545,7 @@ guinyard	ɡɪnˈjɑrd
 guion	ɡwiˈɔn
 guire	ˈɡaɪr
 guise	ˈɡaɪz
-guises	ˈɡaɪzəz
+guises	ˈɡaɪzɪz
 guisewite	ˈɡaɪˌswaɪt
 guisinger	ˈɡɪsɪndʒɚ
 guitar	ɡɪˈtɑr
@@ -47899,8 +47899,8 @@ gyms	ˈdʒɪmz
 gyn	ˈɡɪn
 gynecologic	ˌɡaɪnəkəˈlɑdʒɪk
 gynecological	ˌɡaɪnəkəˈlɑdʒɪkəl
-gynecologist	ˌɡaɪnəˈkɑlədʒəst
-gynecologists	ˌɡaɪnəˈkɑlədʒəsts
+gynecologist	ˌɡaɪnəˈkɑlədʒɪst
+gynecologists	ˌɡaɪnəˈkɑlədʒɪsts
 gynecology	ˌɡaɪnəˈkɑlədʒi
 gynex	ˈdʒɪnəks
 gyohten	ɡˈjoʊtən
@@ -47984,13 +47984,13 @@ habich	ˈhæbɪk
 habicht	ˈhæbɪkt
 habig	ˈhæbɪɡ
 habiger	ˈhæbɪɡɚ
-habit	ˈhæbət
+habit	ˈhæbɪt
 habitable	ˈhæbətəbəl
 habitat	ˈhæbəˌtæt
 habitat's	ˈhæbəˌtæts
 habitation	ˌhæbəˈteɪʃən
 habitats	ˈhæbəˌtæts
-habits	ˈhæbəts
+habits	ˈhæbɪts
 habitual	həˈbɪtʃuəl
 habitually	həˈbɪtʃuəli
 habitues	ˈhæbɪtʃuz
@@ -48446,7 +48446,7 @@ halsted	ˈhælstɪd
 halston	ˈhɔlstən
 halston's	ˈhɔlstənz
 halt	ˈhɔlt
-halted	ˈhɔltəd
+halted	ˈhɔltɪd
 halteman	ˈheɪltmən
 halter	ˈhɔltɚ
 halter's	ˈhɔltɚz
@@ -48655,7 +48655,7 @@ handcuff	ˈhændˌkʌf
 handcuffed	ˈhændˌkʌft
 handcuffing	ˈhændˌkʌfɪŋ
 handcuffs	ˈhændˌkʌfs
-handed	ˈhændəd
+handed	ˈhændɪd
 handedly	ˈhændɪdli
 handedness	ˈhændədnəs
 handel	ˈhændəl
@@ -49179,7 +49179,7 @@ harned	ˈhɑrnd
 harner	ˈhɑrnɚ
 harness	ˈhɑrnəs
 harnessed	ˈhɑrnəst
-harnesses	ˈhɑrnəsəz
+harnesses	ˈhɑrnəsɪz
 harnessing	ˈhɑrnəsɪŋ
 harnett	ˈhɑrnɪt
 harney	ˈhɑrni
@@ -49415,7 +49415,7 @@ hashemite	ˈhæʃəˌmaɪt
 hasher	ˈhæʃɚ
 hasher's	ˈhæʃɚz
 hashers	ˈhæʃɚz
-hashes	ˈhæʃəz
+hashes	ˈhæʃɪz
 hashi	ˈhæˌʃi
 hashim	ˈhæʃɪm
 hashimoto	hɑʃiˈmoʊtoʊ
@@ -49505,7 +49505,7 @@ hatchets	ˈhætʃəts
 hatchett	ˈhætʃɪt
 hatching	ˈhætʃɪŋ
 hate	ˈheɪt
-hated	ˈheɪtəd
+hated	ˈheɪtɪd
 hateful	ˈheɪtfəl
 hatem	ˈhætɪm
 hater	ˈheɪtɚ
@@ -49578,7 +49578,7 @@ haugland	ˈhɔɡlənd
 hauk	ˈhɔk
 hauke	ˈhɔk
 haul	ˈhɔl
-haulage	ˈhɔlədʒ
+haulage	ˈhɔlɪdʒ
 hauled	ˈhɔld
 hauler	ˈhɔlɚ
 haulers	ˈhɔlɚz
@@ -49818,8 +49818,8 @@ headcheese	ˈhɛdˌtʃiz
 headcount	ˈhɛdˌkaʊnt
 headcounts	ˈhɛdˌkaʊnts
 headdress	ˈhɛˌdrɛs
-headdresses	ˈhɛdˌdrɛsəz
-headed	ˈhɛdəd
+headdresses	ˈhɛdˌdrɛsɪz
+headed	ˈhɛdɪd
 headen	ˈhɛdən
 header	ˈhɛdɚ
 headers	ˈhɛdɚz
@@ -49847,7 +49847,7 @@ headman	ˈhɛdmən
 headmaster	ˈhɛdˈmæstɚ
 headmasters	ˈhɛdˈmæstɚz
 headmistress	ˈhɛdˌmɪstrəs
-headmistresses	ˈhɛdˌmɪstrəsəz
+headmistresses	ˈhɛdˌmɪstrəsɪz
 headphone	ˈhɛdˌfoʊn
 headphones	ˈhɛdˌfoʊnz
 headquarter	ˈhɛdˌkwɔrtɚ
@@ -49947,7 +49947,7 @@ heartbreaking	ˈhɑrtˌbreɪkɪŋ
 heartbreaks	ˈhɑrtˌbreɪks
 heartbroken	ˈhɑrtˌbroʊkən
 heartburn	ˈhɑrtˌbɝn
-hearted	ˈhɑrtəd
+hearted	ˈhɑrtɪd
 heartedly	ˈhɑrtɪdli
 hearten	ˈhɑrtən
 heartened	ˈhɑrtənd
@@ -49973,7 +49973,7 @@ heaslip	ˈhislɪp
 heaston	ˈhistən
 heat	ˈhit
 heat's	ˈhits
-heated	ˈhitəd
+heated	ˈhitɪd
 heatedly	ˈhitɪdli
 heater	ˈhitɚ
 heaters	ˈhitɚz
@@ -50117,7 +50117,7 @@ hee	ˈhi
 heeb	ˈhib
 heebner	ˈhibnɚ
 heed	ˈhid
-heeded	ˈhidəd
+heeded	ˈhidɪd
 heeding	ˈhidɪŋ
 heeds	ˈhidz
 heefner	ˈhifnɚ
@@ -50781,9 +50781,9 @@ herb's	ˈɝbz
 herbaceous	ɚˈbeɪʃəs
 herbal	ˈɝbəl
 herbalife	ˈhɝbəˌlaɪf
-herbalist	ˈɝbələst
-herbalist's	ˈɝbələsts
-herbalists	ˈɝbələsts
+herbalist	ˈɝbəlɪst
+herbalist's	ˈɝbəlɪsts
+herbalists	ˈɝbəlɪsts
 herbalists'	ˈɝbələsts
 herbarium	hɚˈbɛˌriəm
 herbariums	hɚˈbɛˌriəmz
@@ -50852,9 +50852,9 @@ hering	ˈhɝɪŋ
 heringer	ˈhɛrɪndʒɚ
 herington	ˈhɛrɪŋtən
 heritable	ˈhɛrətəbəl
-heritage	ˈhɛrətədʒ
+heritage	ˈhɛrətɪdʒ
 heritage's	ˈhɛrətɪdʒɪz
-heritages	ˈhɛrɪtɪdʒəz
+heritages	ˈhɛrɪtɪdʒɪz
 herk	ˈhɝk
 herkert	ˈhɝkɚt
 herl	ˈhɝl
@@ -50884,9 +50884,9 @@ hermine	ˈhɝmɪn
 herminia	hɛrˈminiə
 herminie	ˌhɝˈmɪni
 hermione	hɚmiˈoʊni
-hermit	ˈhɝmət
-hermitage	ˈhɝmətədʒ
-hermits	ˈhɝməts
+hermit	ˈhɝmɪt
+hermitage	ˈhɝmətɪdʒ
+hermits	ˈhɝmɪts
 hermon	ˈhɝmən
 hermosa	hɛrˈmoʊsə
 hermosillo	hɚməˈsɪloʊ
@@ -51577,7 +51577,7 @@ hinshaw	ˈhɪnˌʃɔ
 hinsley	ˈhɪnsli
 hinson	ˈhɪnsən
 hint	ˈhɪnt
-hinted	ˈhɪntəd
+hinted	ˈhɪntɪd
 hinterland	ˈhɪntɚˌlænd
 hinterlands	ˈhɪntɚˌlændz
 hinting	ˈhɪntɪŋ
@@ -52058,7 +52058,7 @@ hoiland	hɔɪˈlænd
 hoilman	ˈhɔɪlmən
 hoisington	ˈhɔɪzɪŋtən
 hoist	ˈhɔɪst
-hoisted	ˈhɔɪstəd
+hoisted	ˈhɔɪstɪd
 hoisting	ˈhɔɪstɪŋ
 hoists	ˈhɔɪsts
 hoit	ˈhɔɪt
@@ -52334,8 +52334,8 @@ holzworth	ˈhoʊlzwɚθ
 hom	ˈhɑm
 homa	ˈhoʊmə
 homac	ˈhoʊmæk
-homage	ˈɑmədʒ
-homages	ˈɑmədʒəz
+homage	ˈɑmɪdʒ
+homages	ˈɑmɪdʒɪz
 homan	ˈhoʊmən
 homann	ˈhoʊmən
 homans	ˈhoʊmənz
@@ -52672,8 +52672,8 @@ hopson	ˈhɑpsən
 hopton	ˈhɑptən
 hopwood	ˈhɑpˌwʊd
 hora	ˈhɔrə
-horace	ˈhɔrəs
-horace's	ˈhɔrəsəz
+horace	ˈhɔrɪs
+horace's	ˈhɔrəsɪz
 horacek	ˈhɔrətʃɛk
 horacia	hɔˈrɑsiə
 horacio	hɔˈreɪsioʊ
@@ -52771,7 +52771,7 @@ horrendous	ˌhɔˈrɛndəs
 horrendously	ˌhɔˈrɛndəsli
 horrible	ˈhɔrəbəl
 horribly	ˈhɔrəbli
-horrid	ˈhɔrəd
+horrid	ˈhɔrɪd
 horrific	hɔˈrɪfɪk
 horrified	ˈhɔrəˌfaɪd
 horrify	ˈhɔrəˌfaɪ
@@ -52796,7 +52796,7 @@ horsemen	ˈhɔrsmən
 horseplay	ˈhɔrˌspleɪ
 horsepower	ˈhɔrˌspaʊɚ
 horseradish	ˈhɔrsˌrædɪʃ
-horses	ˈhɔrsəz
+horses	ˈhɔrsɪz
 horses'	ˈhɔrsɪz
 horseshit	ˈhɔrsˌʃɪt
 horseshoe	ˈhɔrsˌʃu
@@ -52863,9 +52863,9 @@ hosoka	ˌhoʊˈsɑkə
 hosoka's	ˌhoʊˈsɑkəz
 hosokawa	ˌhoʊsəˈkɑwə
 hosokawa's	ˌhoʊsəˈkɑwəz
-hospice	ˈhɑspəs
+hospice	ˈhɑspɪs
 hospice's	ˈhɑspəsɪz
-hospices	ˈhɑspəsɪz
+hospices	ˈhɑspɪsɪz
 hospitable	ˈhɑˈspɪtəbəl
 hospital	ˈhɑˌspɪtəl
 hospital's	ˈhɑˌspɪtəlz
@@ -52885,7 +52885,7 @@ hossler	ˈhɑsəlɚ
 host	ˈhoʊst
 host's	ˈhoʊsts
 hostage	ˈhɑstɪdʒ
-hostages	ˈhɑstədʒəz
+hostages	ˈhɑstɪdʒɪz
 hostages'	ˈhɔstɪdʒɪz
 hosted	ˈhoʊstɪd
 hostel	ˈhɑstəl
@@ -52894,7 +52894,7 @@ hostench	ˈhɔstəntʃ
 hoster	ˈhoʊstɚ
 hosterman	ˈhoʊstɚmən
 hostess	ˈhoʊstəs
-hostesses	ˈhoʊstəsəz
+hostesses	ˈhoʊstəsɪz
 hostetler	ˈhɑstɪtəlɚ
 hostetter	ˈhɑstɪtɚ
 hostettler	ˈhɑstɪtəlɚ
@@ -53030,7 +53030,7 @@ houseman's	ˈhaʊsmənz
 housen	ˈhaʊsən
 houser	ˈhaʊzɚ
 houseraising	ˈhaʊsˌreɪzɪŋ
-houses	ˈhaʊsəz
+houses	ˈhaʊsɪz
 houses'	ˈhaʊsɪz
 houseware	ˈhaʊˌswɛr
 housewares	ˈhaʊˌswɛrz
@@ -53504,7 +53504,7 @@ humes	hˈjumz
 humfrey	ˈhʌmfri
 humfry	ˈhʌmfɚi
 humi	hˈjumi
-humid	hˈjuməd
+humid	hˈjumɪd
 humidifier	hjuˈmɪdəˌfaɪɚ
 humidifiers	hjuˈmɪdəˌfaɪɚz
 humidity	hjuˈmɪdəti
@@ -53533,7 +53533,7 @@ humor	hˈjumɚ
 humor's	hˈjumɚz
 humoral	hˈjumɚəl
 humored	hˈjumɚd
-humorist	hˈjumɚəst
+humorist	hˈjumɚɪst
 humorists	hˈjumɚɪsts
 humorless	hˈjumɚləs
 humorous	hˈjumɚəs
@@ -53616,7 +53616,7 @@ hunt	ˈhʌnt
 hunt's	ˈhʌnts
 huntco	ˈhʌntkoʊ
 hunte	ˈhʌnt
-hunted	ˈhʌntəd
+hunted	ˈhʌntɪd
 hunter	ˈhʌntɚ
 hunter's	ˈhʌntɚz
 hunters	ˈhʌntɚz
@@ -53823,10 +53823,10 @@ hyatt	ˈhaɪət
 hyatt's	ˈhaɪəts
 hybl	ˈhɪbəl
 hybl's	ˈhɪbəlz
-hybrid	ˈhaɪbrəd
+hybrid	ˈhaɪbrɪd
 hybridization	ˌhaɪbrədəˈzeɪʃən
 hybridize	ˈhaɪbrəˌdaɪz
-hybrids	ˈhaɪbrədz
+hybrids	ˈhaɪbrɪdz
 hybrienko	ˈhaɪbriˌɛnkoʊ
 hybritech	ˈhaɪbrɪˌtɛk
 hyche	ˈhaɪtʃ
@@ -53845,7 +53845,7 @@ hydrant	ˈhaɪdrənt
 hydrants	ˈhaɪdrənts
 hydras	ˈhaɪdrəz
 hydrate	ˈhaɪˌdreɪt
-hydrated	ˈhaɪˌdreɪtəd
+hydrated	ˈhaɪˌdreɪtɪd
 hydrates	ˈhaɪˌdreɪts
 hydration	haɪˈdreɪʃən
 hydraulic	haɪˈdrɔlɪk
@@ -53984,7 +53984,7 @@ hypnotist	ˈhɪpnətɪst
 hypnotists	ˈhɪpnətɪsts
 hypnotize	ˈhɪpnəˌtaɪz
 hypnotized	ˈhɪpnəˌtaɪzd
-hypnotizes	ˈhɪpnəˌtaɪzəz
+hypnotizes	ˈhɪpnəˌtaɪzɪz
 hypo	ˈhaɪpoʊ
 hypochondria	ˌhaɪpəˈkɑndriə
 hypochondriac	ˌhaɪpəˈkɑndriæk
@@ -54120,7 +54120,7 @@ iceman	ˈaɪsmæn
 icenhour	ˈɪsənaʊr
 icenhower	ˈɪsənˌhaʊɚ
 icenogle	ˈɪsəˌnoʊɡəl
-ices	ˈaɪsəz
+ices	ˈaɪsɪz
 iceskate	ˈaɪsˌskeɪt
 iceskating	ˈaɪsˌskeɪtɪŋ
 ich	ˈɪtʃ
@@ -54190,7 +54190,7 @@ identity	aɪˈdɛntɪˌti
 ideological	ˌaɪdiəˈlɑdʒɪkəl
 ideologically	ˌaɪdiəˈlɑdʒɪkli
 ideologies	ˌaɪdiˈɑlədʒiz
-ideologist	ˌaɪdiˈɑlədʒəst
+ideologist	ˌaɪdiˈɑlədʒɪst
 ideologists	ˌaɪdiˈɑlədʒɪsts
 ideologue	ˈaɪdiəloʊɡ
 ideologues	ˈaɪdiəlɔɡz
@@ -54262,7 +54262,7 @@ iglesia	ˌiˈɡleɪsiə
 iglesias	ˌɪˈɡleɪsiɪs
 igloo	ˈɪɡlu
 igman	ˈɪɡmən
-ignace	ˈɪɡnəs
+ignace	ˈɪɡnɪs
 ignacio	ˌɪɡˈnɑsioʊ
 ignacio's	ˌɪɡˈnɑsioʊz
 ignasiak	ˌɪɡˈnɑsiæk
@@ -54358,7 +54358,7 @@ illegitimacy	ˌɪlɪˈdʒɪtəməsi
 illegitimate	ˌɪlɪˈdʒɪtəmɪt
 illes	ˈaɪlz
 illg	ˈɪlɡ
-illicit	ˌɪˈlɪsət
+illicit	ˌɪˈlɪsɪt
 illicitly	ˈɪlɪsɪtli
 illig	ˈɪlɪɡ
 illina	ˌɪˈlinə
@@ -54377,7 +54377,7 @@ illogic	ˌɪˈlɑdʒɪk
 illogical	ˌɪˈlɑdʒɪkəl
 ills	ˈɪlz
 illuminate	ˌɪˈlumɪnɪt
-illuminated	ˌɪˈluməˌneɪtəd
+illuminated	ˌɪˈluməˌneɪtɪd
 illuminates	ˌɪˈluməˌneɪts
 illuminating	ˌɪˈluməˌneɪtɪŋ
 illumination	ˌɪˌluməˈneɪʃən
@@ -54386,14 +54386,14 @@ illumined	ˌɪˈlumənd
 illusion	ˌɪˈluʒən
 illusionary	ˌɪˈluʒəˌnɛri
 illusionism	ˌɪˈluʒəˌnɪzəm
-illusionist	ˌɪˈluʒənəst
-illusionist's	ˌɪˈluʒənəsts
-illusionists	ˌɪˈluʒənəsts
+illusionist	ˌɪˈluʒənɪst
+illusionist's	ˌɪˈluʒənɪsts
+illusionists	ˌɪˈluʒənɪsts
 illusions	ˌɪˈluʒənz
 illusive	ˌɪˈlusɪv
 illusory	ˌɪˈlusɚi
 illustrate	ˈɪləˌstreɪt
-illustrated	ˈɪləˌstreɪtəd
+illustrated	ˈɪləˌstreɪtɪd
 illustrates	ˈɪləˌstreɪts
 illustrating	ˈɪləˌstreɪtɪŋ
 illustration	ˌɪləˈstreɪʃən
@@ -54413,10 +54413,10 @@ ilva	ˈɪlvə
 ilya	ˈɪljə
 ilyaronoff	ˈɪljɑˈrɔnɔf
 im	ˈɪm
-image	ˈɪmədʒ
+image	ˈɪmɪdʒ
 imageries	ˈɪmɪdʒriz
 imagery	ˈɪmədʒri
-images	ˈɪmədʒəz
+images	ˈɪmɪdʒɪz
 imaginable	ˌɪˈmædʒənəbəl
 imaginary	ˌɪˈmædʒəˌnɛri
 imagination	ˌɪˌmædʒəˈneɪʃən
@@ -54514,7 +54514,7 @@ immobilize	ˌɪˈmoʊbəˌlaɪz
 immobilized	ˌɪˈmoʊbəˌlaɪzd
 immobilizing	ˌɪˈmoʊbəˌlaɪzɪŋ
 immolate	ˈɪməˌleɪt
-immolated	ˈɪməˌleɪtəd
+immolated	ˈɪməˌleɪtɪd
 immolates	ˈɪməˌleɪts
 immolating	ˈɪməˌleɪtɪŋ
 immolation	ˈɪməˌleɪʃən
@@ -54596,7 +54596,7 @@ impatiently	ˌɪmˈpeɪʃəntli
 impeach	ˌɪmˈpitʃ
 impeachable	ˌɪmˈpitʃəbəl
 impeached	ˌɪmˈpitʃt
-impeaches	ˌɪmˈpitʃəz
+impeaches	ˌɪmˈpitʃɪz
 impeaching	ˌɪmˈpitʃɪŋ
 impeachment	ˌɪmˈpitʃmənt
 impeachments	ˌɪmˈpitʃmənts
@@ -54668,7 +54668,7 @@ implausibly	ˌɪmˈplɔzəbli
 implement	ˈɪmpləmənt
 implementation	ˌɪmpləmɛnˈteɪʃən
 implementations	ˌɪmpləmɛnˈteɪʃənz
-implemented	ˈɪmpləˌmɛntəd
+implemented	ˈɪmpləˌmɛntɪd
 implementing	ˈɪmpləˌmɛntɪŋ
 implements	ˈɪmpləmənts
 implicate	ˈɪmplɪˌkeɪt
@@ -54677,7 +54677,7 @@ implicates	ˈɪmplɪˌkeɪts
 implicating	ˈɪmplɪˌkeɪtɪŋ
 implication	ˌɪmpləˈkeɪʃən
 implications	ˌɪmpləˈkeɪʃənz
-implicit	ˌɪmˈplɪsət
+implicit	ˌɪmˈplɪsɪt
 implicitly	ˌɪmˈplɪsətli
 implied	ˌɪmˈplaɪd
 implies	ˌɪmˈplaɪz
@@ -54710,7 +54710,7 @@ imports	ˌɪmˈpɔrts
 imports'	ˈɪmpɔrts
 impose	ˌɪmˈpoʊz
 imposed	ˌɪmˈpoʊzd
-imposes	ɪmˈpoʊzəz
+imposes	ɪmˈpoʊzɪz
 imposing	ˌɪmˈpoʊzɪŋ
 imposition	ˌɪmpəˈzɪʃən
 impossibility	ˌɪmˌpɔsɪˈbɪlɪti
@@ -54730,7 +54730,7 @@ impoundments	ˌɪmˈpaʊndmənts
 impounds	ˌɪmˈpaʊndz
 impoverish	ˌɪmˈpɑvrɪʃ
 impoverished	ˌɪmˈpɑvrɪʃt
-impoverishes	ˌɪmˈpɑvrɪʃəz
+impoverishes	ˌɪmˈpɑvrɪʃɪz
 impoverishing	ˌɪmˈpɑvrɪʃɪŋ
 impoverishment	ˌɪmˈpɑvrɪʃmənt
 impracticable	ˌɪmˈpræktɪkəbəl
@@ -54738,7 +54738,7 @@ impractical	ˌɪmˈpræktəkəl
 imprecise	ˈɪmprəˌsaɪs
 impregnable	ˌɪmˈprɛɡnəbəl
 impregnate	ˌɪmˈprɛɡˌneɪt
-impregnated	ˌɪmˈprɛɡˌneɪtəd
+impregnated	ˌɪmˈprɛɡˌneɪtɪd
 impregnates	ˌɪmˈprɛɡˌneɪts
 impregnating	ˌɪmˈprɛɡˌneɪtɪŋ
 impregnation	ˌɪmˈprɛɡˈneɪʃən
@@ -54750,7 +54750,7 @@ impressing	ˌɪmˈprɛsɪŋ
 impression	ˌɪmˈprɛʃən
 impressionable	ˌɪmˈprɛʃənəbəl
 impressionism	ˌɪmˈprɛʃəˌnɪzəm
-impressionist	ˌɪmˈprɛʃənəst
+impressionist	ˌɪmˈprɛʃənɪst
 impressionistic	ˌɪmˌprɛʃəˈnɪstɪk
 impressionists	ˌɪmˈprɛʃənɪsts
 impressions	ˌɪmˈprɛʃənz
@@ -54787,7 +54787,7 @@ improvisational	ˌɪmprɑvɪˈzeɪʃənəl
 improvisations	ˌɪmprɑvɪˈzeɪʃənz
 improvise	ˈɪmprəˌvaɪz
 improvised	ˈɪmprəˌvaɪzd
-improvises	ˈɪmprəˌvaɪzəz
+improvises	ˈɪmprəˌvaɪzɪz
 improvising	ˈɪmprəˌvaɪzɪŋ
 imprudence	ˌɪmˈprudəns
 imprudent	ˌɪmˈprudənt
@@ -54926,7 +54926,7 @@ inch	ˈɪntʃ
 inchcape	ˈɪntʃˌkeɪp
 inched	ˈɪntʃt
 incheon	ˈɪntʃɔn
-inches	ˈɪntʃəz
+inches	ˈɪntʃɪz
 inches'	ˈɪntʃəz
 inching	ˈɪntʃɪŋ
 inchoate	ˌɪnˈkoʊət
@@ -54968,7 +54968,7 @@ inclined	ˌɪnˈklaɪnd
 inclines	ˌɪnˈklaɪnz
 inclosure	ˌɪnˈkloʊʒɚ
 include	ˌɪnˈklud
-included	ˌɪnˈkludəd
+included	ˌɪnˈkludɪd
 includes	ˌɪnˈkludz
 including	ˌɪnˈkludɪŋ
 inclusion	ˌɪnˈkluʒən
@@ -55033,7 +55033,7 @@ incorrigible	ˌɪnˈkɑrədʒəbəl
 incorvaia	ˌɪnkɔrˈvɑjə
 increase	ˌɪnˈkris
 increased	ˌɪnˈkrist
-increases	ɪnˈkrisəz
+increases	ɪnˈkrisɪz
 increasing	ˌɪnˈkrisɪŋ
 increasingly	ɪnˈkrisɪŋli
 incredible	ˌɪnˈkrɛdəbəl
@@ -55059,7 +55059,7 @@ incubation	ˌɪŋkjuˈbeɪʃən
 incubator	ˈɪŋkjəˌbeɪtɚ
 incubators	ˈɪŋkjuˌbeɪtɚz
 inculcate	ˈɪŋkəlˌkeɪt
-inculcated	ˈɪŋkəlˌkeɪtəd
+inculcated	ˈɪŋkəlˌkeɪtɪd
 inculcates	ˈɪŋkəlˌkeɪts
 incumbency	ˌɪnˈkʌmbənsi
 incumbent	ˌɪnˈkʌmbənt
@@ -55140,7 +55140,7 @@ indians'	ˈɪndiənz
 indic	ˈɪndɪk
 indica	ˈɪdəkə
 indicate	ˈɪndəˌkeɪt
-indicated	ˈɪndəˌkeɪtəd
+indicated	ˈɪndəˌkeɪtɪd
 indicates	ˈɪndɪˌkeɪts
 indicating	ˈɪndəˌkeɪtɪŋ
 indication	ˌɪndəˈkeɪʃən
@@ -55238,7 +55238,7 @@ inductor	ˌɪnˈdʌktɚ
 indulge	ˌɪnˈdʌldʒ
 indulged	ˌɪnˈdʌldʒd
 indulgence	ˌɪnˈdʌldʒəns
-indulgences	ɪnˈdʌldʒənsəz
+indulgences	ɪnˈdʌldʒənsɪz
 indulgent	ˌɪnˈdʌldʒənt
 indulges	ˌɪnˈdʌldʒɪz
 indulging	ˌɪnˈdʌldʒɪŋ
@@ -55271,7 +55271,7 @@ industrywide	ˈɪndəstriˌwaɪd
 indy	ˈɪndi
 indyk	ˈɪndɪk
 inebriate	ˌɪˈnɛbriˌeɪt
-inebriated	ˌɪˈnɛbriˌeɪtəd
+inebriated	ˌɪˈnɛbriˌeɪtɪd
 inebriates	ˌɪˈnɛbriˌeɪts
 inebriating	ˌɪˈnɛbriˌeɪtɪŋ
 inedible	ˌɪˈnɛdəbəl
@@ -55415,7 +55415,7 @@ inflation	ˌɪnˈfleɪʃən
 inflation's	ˌɪnˈfleɪʃənz
 inflationary	ˌɪnˈfleɪʃəˌnɛri
 inflator	ˌɪnˈfleɪtɚ
-inflected	ˌɪnˈflɛktəd
+inflected	ˌɪnˈflɛktɪd
 inflection	ˌɪnˈflɛkʃən
 inflections	ˌɪnˈflɛkʃənz
 inflexibility	ˌɪnˌflɛksɪˈbɪlɪti
@@ -55515,7 +55515,7 @@ inger	ˈɪŋɚ
 ingersoll	ˈɪŋɡɚsɔl
 ingerson	ˈɪŋɡɚsən
 ingest	ˌɪnˈdʒɛst
-ingested	ˌɪnˈdʒɛstəd
+ingested	ˌɪnˈdʒɛstɪd
 ingesting	ˌɪnˈdʒɛstɪŋ
 ingestion	ˌɪnˈdʒɛstʃən
 ingham	ˈɪŋəm
@@ -55553,13 +55553,13 @@ ingrid	ˈɪŋɡrɪd
 ingrum	ˈɪŋɡrəm
 ingvar	ˈɪŋvɑr
 ingwersen	ˈɪŋɡwɚsən
-inhabit	ˌɪnˈhæbət
+inhabit	ˌɪnˈhæbɪt
 inhabitant	ɪnˈhæbətənt
 inhabitants	ɪnˈhæbətənts
 inhabitation	ɪnˌhæbəˈteɪʃən
-inhabited	ˌɪnˈhæbətəd
+inhabited	ˌɪnˈhæbɪtɪd
 inhabiting	ɪnˈhæbətɪŋ
-inhabits	ɪnˈhæbəts
+inhabits	ɪnˈhæbɪts
 inhalable	ˌɪnˈheɪləbəl
 inhalant	ˌɪnˈheɪlənt
 inhalants	ˌɪnˈheɪlənts
@@ -55571,22 +55571,22 @@ inhalers	ˌɪnˈheɪlɚz
 inhaling	ˌɪnˈheɪlɪŋ
 inherent	ɪnˈhɪrənt
 inherently	ɪnˈhɪrəntli
-inherit	ˌɪnˈhɛrət
+inherit	ˌɪnˈhɛrɪt
 inheritable	ˌɪnˈhɛrətəbəl
 inheritance	ˌɪnˈhɛrətəns
-inherited	ˌɪnˈhɛrətɪd
+inherited	ˌɪnˈhɛrɪtɪd
 inheriting	ˌɪnˈhɛrətɪŋ
 inheritor	ˌɪnˈhɛrətɚ
-inherits	ˌɪnˈhɛrəts
-inhibit	ˌɪnˈhɪbət
-inhibited	ˌɪnˈhɪbətɪd
+inherits	ˌɪnˈhɛrɪts
+inhibit	ˌɪnˈhɪbɪt
+inhibited	ˌɪnˈhɪbɪtɪd
 inhibiting	ˌɪnˈhɪbətɪŋ
 inhibition	ˌɪnhəˈbɪʃən
 inhibitions	ˌɪnhəˈbɪʃənz
 inhibitor	ˌɪnˈhɪbətɚ
 inhibitors	ˌɪnˈhɪbətɚz
 inhibitory	ˌɪnˈhɪbəˌtɔri
-inhibits	ˌɪnˈhɪbəts
+inhibits	ˌɪnˈhɪbɪts
 inhofe	ˈɪnˌhoʊf
 inhofe's	ˈɪnˌhoʊfs
 inhospitable	ɪnˈhɑspətəbəl
@@ -55612,7 +55612,7 @@ initialling	ˌɪˈnɪʃəlɪŋ
 initially	ˌɪˈnɪʃəli
 initials	ˌɪˈnɪʃəlz
 initiate	ˌɪˈnɪʃiˌeɪt
-initiated	ˌɪˈnɪʃiˌeɪtəd
+initiated	ˌɪˈnɪʃiˌeɪtɪd
 initiates	ˌɪˈnɪʃiəts
 initiating	ˌɪˈnɪʃiˌeɪtɪŋ
 initiation	ˌɪˌnɪʃiˈeɪʃən
@@ -55624,7 +55624,7 @@ initio	ˌɪˈnɪtioʊ
 iniziativa	ˌɪnɪˌziəˈtivə
 inject	ˌɪnˈdʒɛkt
 injectable	ˌɪnˈdʒɛktəbəl
-injected	ˌɪnˈdʒɛktəd
+injected	ˌɪnˈdʒɛktɪd
 injecting	ˌɪnˈdʒɛktɪŋ
 injection	ˌɪnˈdʒɛkʃən
 injections	ˌɪnˈdʒɛkʃənz
@@ -55643,7 +55643,7 @@ injuring	ˈɪndʒɚɪŋ
 injurious	ˌɪnˈdʒʊriəs
 injury	ˈɪndʒɚi
 injustice	ˌɪnˈdʒʌstɪs
-injustices	ˌɪnˈdʒʌstəsɪz
+injustices	ˌɪnˈdʒʌstɪsɪz
 ink	ˈɪŋk
 inkatha	ˌɪŋˈkæθə
 inkatha's	ˌɪŋˈkæθəz
@@ -55698,7 +55698,7 @@ innocenti	ˌɪnoʊˈtʃɛnti
 innocently	ˈɪnəsəntli
 innocents	ˈɪnəsənts
 innoculate	ˌɪˈnɔkjəˌleɪt
-innoculated	ˌɪˈnɔkjəˌleɪtəd
+innoculated	ˌɪˈnɔkjəˌleɪtɪd
 innoculates	ˌɪˈnɔkjəˌleɪts
 innoculating	ˌɪˈnɔkjəˌleɪtɪŋ
 innoculation	ˌɪˌnɔkjəˈleɪʃən
@@ -55788,7 +55788,7 @@ inseparable	ˌɪnˈsɛpɚəbəl
 inseparably	ˌɪnˈsɛpɚəbli
 inserra	ˌɪnˈsɛrə
 insert	ˌɪnˈsɝt
-inserted	ˌɪnˈsɝtəd
+inserted	ˌɪnˈsɝtɪd
 inserting	ˌɪnˈsɝtɪŋ
 insertion	ˌɪnˈsɝʃən
 inserts	ˌɪnˈsɝts
@@ -55815,9 +55815,9 @@ insinuates	ˌɪnˈsɪnjueɪts
 insinuating	ˌɪnˈsɪnjueɪtɪŋ
 insinuation	ˌɪnˌsɪnjuˈeɪʃən
 insinuations	ˌɪnˌsɪnjuˈeɪʃənz
-insipid	ˌɪnˈsɪpəd
+insipid	ˌɪnˈsɪpɪd
 insist	ˌɪnˈsɪst
-insisted	ˌɪnˈsɪstəd
+insisted	ˌɪnˈsɪstɪd
 insistence	ˌɪnˈsɪstəns
 insistent	ˌɪnˈsɪstənt
 insistently	ˌɪnˈsɪstəntli
@@ -55873,12 +55873,12 @@ installment	ˌɪnˈstɔlmənt
 installments	ˌɪnˈstɔlmənts
 installs	ˌɪnˈstɔlz
 instance	ˈɪnstəns
-instances	ˈɪnstənsəz
+instances	ˈɪnstənsɪz
 instant	ˈɪnstənt
 instantaneous	ˌɪnstənˈtæniəs
 instantaneously	ˌɪnstənˈtæniəsli
 instantiate	ˌɪnˈstænʃiˌeɪt
-instantiated	ˌɪnˈstænʃiˌeɪtəd
+instantiated	ˌɪnˈstænʃiˌeɪtɪd
 instantiates	ˌɪnˈstænʃiˌeɪts
 instantiating	ˌɪnˈstænʃiˌeɪtɪŋ
 instantiation	ˌɪnˌstænʃiˈeɪʃən
@@ -55924,7 +55924,7 @@ institutions'	ˌɪnstɪˈtuʃənz
 instituto	ˌɪnstɪˈtuˌtoʊ
 instone	ˈɪnˌstoʊn
 instruct	ˌɪnˈstrʌkt
-instructed	ˌɪnˈstrʌktəd
+instructed	ˌɪnˈstrʌktɪd
 instructing	ˌɪnˈstrʌktɪŋ
 instruction	ˌɪnˈstrʌkʃən
 instructional	ˌɪnˈstrʌkʃənəl
@@ -55947,7 +55947,7 @@ insubordinate	ˌɪnsəˈbɔrdəˌneɪt
 insubordination	ˌɪnsəˌbɔrdəˈneɪʃən
 insubstantial	ˌɪnsəbˈstænʃəl
 insubstantiate	ˌɪnsəbˈstænˌtʃieɪt
-insubstantiated	ˌɪnsəbˈstænˌtʃieɪtəd
+insubstantiated	ˌɪnsəbˈstænˌtʃieɪtɪd
 insufferable	ˌɪnˈsʌfɚəbəl
 insufficiency	ˌɪnsəˈfɪʃənˌsi
 insufficient	ˌɪnsəˈfɪʃənt
@@ -55955,7 +55955,7 @@ insufficiently	ˌɪnsəˈfɪʃəntli
 insular	ˈɪnsəlɚ
 insularity	ˌɪnsəˈlɛrɪti
 insulate	ˈɪnsəˌleɪt
-insulated	ˈɪnsəˌleɪtəd
+insulated	ˈɪnsəˌleɪtɪd
 insulating	ˈɪnsəˌleɪtɪŋ
 insulation	ˌɪnsəˈleɪʃən
 insulator	ˈɪnsəˌleɪtɚ
@@ -55999,7 +55999,7 @@ integra	ˌɪnˈtɛɡrə
 integral	ˈɪntəɡrəl
 integrals	ˈɪntəɡrəlz
 integrate	ˈɪntəˌɡreɪt
-integrated	ˈɪntəˌɡreɪtəd
+integrated	ˈɪntəˌɡreɪtɪd
 integrated's	ˈɪntəˌɡreɪtɪdz
 integrates	ˈɪntəˌɡreɪts
 integrating	ˈɪntəˌɡreɪtɪŋ
@@ -56057,7 +56057,7 @@ intents	ˌɪnˈtɛnts
 inter	ˌɪnˈtɝ
 interacciones	ˌɪntɚˌæksiˈoʊnz
 interact	ˌɪntɚˈækt
-interacted	ˌɪntɚˈæktəd
+interacted	ˌɪntɚˈæktɪd
 interacting	ˌɪntɚˈæktɪŋ
 interaction	ˌɪntɚˈækʃən
 interactions	ˌɪntɚˈækʃənz
@@ -56079,7 +56079,7 @@ interceded	ˌɪntɚˈsidɪd
 interceding	ˌɪntɚˈsidɪŋ
 intercellular	ˌɪntɚˈsɛljəlɚ
 intercept	ˌɪntɚˈsɛpt
-intercepted	ˌɪntɚˈsɛptəd
+intercepted	ˌɪntɚˈsɛptɪd
 intercepting	ˌɪntɚˈsɛptɪŋ
 interception	ˌɪntɚˈsɛpʃən
 interceptions	ˌɪntɚˈsɛpʃənz
@@ -56237,7 +56237,7 @@ internorth	ˈɪntɚnɔrθ
 interns	ˈɪntɚnz
 internship	ˈɪntɚnˌʃɪp
 internships	ˈɪntɚnˌʃɪps
-interoffice	ˌɪntɚˈɔfəs
+interoffice	ˌɪntɚˈɔfɪs
 interoperate	ˌɪntɚˈɔpɚət
 interoperates	ˌɪntɚˈɔpɚəts
 interpart	ˈɪntɚˌpɑrt
@@ -56253,7 +56253,7 @@ interpose	ˌɪntɚˈpoʊz
 interpret	ˌɪnˈtɝprət
 interpretation	ˌɪnˌtɝprɪˈteɪʃən
 interpretations	ˌɪnˌtɝprɪˈteɪʃənz
-interpreted	ˌɪnˈtɝprətəd
+interpreted	ˌɪnˈtɝprətɪd
 interpreter	ˌɪnˈtɝprətɚ
 interpreters	ˌɪnˈtɝprətɚz
 interpreting	ˈɪntɚˌprɛtɪŋ
@@ -56299,7 +56299,7 @@ intersegment	ˌɪntɚˈsɛɡmənt
 interspec	ˈɪntɚspɛk
 intersperse	ˌɪntɚˈspɝs
 interspersed	ˌɪntɚˈspɝst
-intersperses	ˌɪntɚˈspɝsəz
+intersperses	ˌɪntɚˈspɝsɪz
 interstate	ˌɪntɚˈsteɪt
 interstate's	ˌɪntɚˈsteɪts
 interstates	ˈɪntɚˌsteɪts
@@ -56395,7 +56395,7 @@ intrauterine	ˌɪntrəˈjutɚɪn
 intravenous	ˌɪntrəˈvinəs
 intravenously	ɪnˈtrævənəsli
 intrawest	ˈɪntrəwəst
-intrepid	ɪnˈtrɛpəd
+intrepid	ɪnˈtrɛpɪd
 intrepidity	ˌɪnˈtrɛpɪdəˌti
 intrepidly	ɪnˈtrɛpədli
 intrex	ˈɪntrəks
@@ -56428,7 +56428,7 @@ introspective	ˌɪntrəˈspɛktɪv
 introvert	ˈɪntroʊˌvɝt
 introverted	ˈɪntroʊˌvɝtɪd
 intrude	ˌɪnˈtrud
-intruded	ˌɪnˈtrudəd
+intruded	ˌɪnˈtrudɪd
 intruder	ˌɪnˈtrudɚ
 intruders	ˌɪnˈtrudɚz
 intrudes	ˌɪnˈtrudz
@@ -56437,8 +56437,8 @@ intrusion	ˌɪnˈtruʒən
 intrusions	ˌɪnˈtruʒənz
 intrusive	ˌɪnˈtrusɪv
 intrusiveness	ˌɪnˈtrusɪvnɛs
-intuit	ˌɪnˈtuət
-intuit's	ˌɪnˈtuəts
+intuit	ˌɪnˈtuɪt
+intuit's	ˌɪnˈtuɪts
 intuition	ˌɪntuˈɪʃən
 intuitive	ˌɪnˈtuətɪv
 intuitively	ˌɪnˈtuɪtɪvli
@@ -56452,17 +56452,17 @@ inure	ˌɪnˈjʊr
 inured	ˌɪnˈjʊrd
 invacare	ˈɪnvəˌkɛr
 invade	ˌɪnˈveɪd
-invaded	ˌɪnˈveɪdəd
+invaded	ˌɪnˈveɪdɪd
 invader	ˌɪnˈveɪdɚ
 invaders	ˌɪnˈveɪdɚz
 invades	ˌɪnˈveɪdz
 invading	ˌɪnˈveɪdɪŋ
-invalid	ˈɪnvələd
+invalid	ˈɪnvəlɪd
 invalidate	ˌɪnˈvælɪˌdeɪt
-invalidated	ˌɪnˈvæləˌdeɪtəd
+invalidated	ˌɪnˈvæləˌdeɪtɪd
 invalidating	ˌɪnˈvæləˌdeɪtɪŋ
 invalidation	ˌɪnˌvæləˈdeɪʃən
-invalids	ˈɪnvələdz
+invalids	ˈɪnvəlɪdz
 invaluable	ˌɪnˈvæljəbəl
 invariable	ˌɪnˈvɛriəbəl
 invariably	ˌɪnˈvɛriəbli
@@ -56473,7 +56473,7 @@ invasions	ˌɪnˈveɪʒənz
 invasive	ˌɪnˈveɪsɪv
 invective	ˌɪnˈvɛktɪv
 invent	ˌɪnˈvɛnt
-invented	ˌɪnˈvɛntəd
+invented	ˌɪnˈvɛntɪd
 inventing	ˌɪnˈvɛntɪŋ
 invention	ˌɪnˈvɛnʃən
 inventions	ˌɪnˈvɛnʃənz
@@ -56500,9 +56500,9 @@ invesco's	ˌɪnˈvɛsoʊz
 invest	ˌɪnˈvɛst
 investable	ˌɪnˈvɛstəbəl
 investcorp	ˌɪnˈvɛstkɔrp
-invested	ˌɪnˈvɛstəd
+invested	ˌɪnˈvɛstɪd
 investigate	ˌɪnˈvɛstəˌɡeɪt
-investigated	ˌɪnˈvɛstəˌɡeɪtəd
+investigated	ˌɪnˈvɛstəˌɡeɪtɪd
 investigates	ˌɪnˈvɛstəˌɡeɪts
 investigating	ˌɪnˈvɛstəˌɡeɪtɪŋ
 investigation	ˌɪnˌvɛstəˈɡeɪʃən
@@ -56545,7 +56545,7 @@ invitation	ˌɪnvɪˈteɪʃən
 invitational	ˌɪnvəˈteɪʃənəl
 invitations	ˌɪnvɪˈteɪʃənz
 invite	ˌɪnˈvaɪt
-invited	ˌɪnˈvaɪtəd
+invited	ˌɪnˈvaɪtɪd
 invitee	ˌɪnvaɪˈti
 invitees	ˌɪnvaɪˈtiz
 invites	ˌɪnˈvaɪts
@@ -56684,7 +56684,7 @@ iridium	ˌɪˈrɪdiəm
 irimajiri	aɪˌriməˈdʒɪri
 irina	ˌɪˈrinə
 iris	ˈaɪrəs
-irises	ˈaɪrəsɪz
+irises	ˈaɪrɪsɪz
 irish	ˈaɪrɪʃ
 irishman	ˈaɪrɪʃmən
 irishness	ˈaɪrɪʃnɪs
@@ -56766,7 +56766,7 @@ irritable	ˈɪrətəbəl
 irritant	ˈɪrətənt
 irritants	ˈɪrətənts
 irritate	ˈɪrɪˌteɪt
-irritated	ˈɪrəˌteɪtəd
+irritated	ˈɪrəˌteɪtɪd
 irritates	ˈɪrɪˌteɪts
 irritating	ˈɪrəˌteɪtɪŋ
 irritation	ˌɪrɪˈteɪʃən
@@ -56890,12 +56890,12 @@ isoetec	ˈaɪsoʊˌtɛk
 isogenic	ˌaɪsoʊˈdʒɛnək
 isola	aɪˈsɑlə
 isolate	ˈaɪsəˌleɪt
-isolated	ˈaɪsəˌleɪtəd
+isolated	ˈaɪsəˌleɪtɪd
 isolates	ˈaɪsəˌleɪts
 isolating	ˈaɪsəˌleɪtɪŋ
 isolation	ˌaɪsəˈleɪʃən
 isolationism	ˌaɪsəˈleɪʃəˌnɪzəm
-isolationist	ˌaɪsəˈleɪʃənəst
+isolationist	ˌaɪsəˈleɪʃənɪst
 isolationists	ˌaɪsəˈleɪʃənɪsts
 isolde	ɪˈsoʊldə
 isom	ˈaɪsəm
@@ -56983,7 +56983,7 @@ itami	ˌɪˈtɑˌmi
 itar	ˈiˌtɑr
 itasca	aɪˈtæskɑ
 itch	ˈɪtʃ
-itches	ˈɪtʃəz
+itches	ˈɪtʃɪz
 itching	ˈɪtʃɪŋ
 itchy	ˈɪtʃi
 itek	ˈaɪˌtɛk
@@ -57149,9 +57149,9 @@ jackovich	ˈdʒækəvɪtʃ
 jackowski	jəˈskɔfski
 jackpot	ˈdʒækˌpɑt
 jackpots	ˈdʒækˌpɑts
-jackrabbit	ˈdʒæˌkræbət
+jackrabbit	ˈdʒæˌkræbɪt
 jacks	ˈdʒæks
-jacksdeit	ˈdʒæksdiət
+jacksdeit	ˈdʒæksdiɪt
 jackson	ˈdʒæksən
 jackson's	ˈdʒæksənz
 jacksonian	dʒækˈsoʊniən
@@ -57203,7 +57203,7 @@ jacquin	ˈdʒækwɪn
 jacquot	ʒəˈkwoʊ
 jacuzzi	dʒəˈkuzi
 jade	ˈdʒeɪd
-jaded	ˈdʒeɪdəd
+jaded	ˈdʒeɪdɪd
 jadeite	ˈdʒeɪˌdaɪt
 jades	ˈdʒeɪdz
 jadwin	ˈdʒædwɪn
@@ -57367,7 +57367,7 @@ jangle	ˈdʒæŋɡəl
 jangled	ˈdʒæŋɡəld
 jani	ˈjɑni
 janiak	ˈjæniæk
-janice	ˈdʒænəs
+janice	ˈdʒænɪs
 janicek	ˈjænɪtʃɛk
 janick	ˈdʒænɪk
 janicke	ˈdʒænɪk
@@ -57534,7 +57534,7 @@ jasso	ˈdʒæsoʊ
 jaster	ˈdʒæstɚ
 jauch	ˈdʒɔtʃ
 jaudon	jaʊˈdɔn
-jaundice	ˈdʒɔndəs
+jaundice	ˈdʒɔndɪs
 jaundiced	ˈdʒɔndɪst
 jaunt	ˈdʒɔnt
 jauntily	ˈdʒɔntəli
@@ -58129,7 +58129,7 @@ joines	ˈdʒɔɪnz
 joining	ˈdʒɔɪnɪŋ
 joins	ˈdʒɔɪnz
 joint	ˈdʒɔɪnt
-jointed	ˈdʒɔɪntəd
+jointed	ˈdʒɔɪntɪd
 jointly	ˈdʒɔɪntli
 jointness	ˈdʒɔɪntnəs
 joints	ˈdʒɔɪnts
@@ -58294,11 +58294,11 @@ journal's	ˈdʒɝnəlz
 journalese	ˌdʒɝnəˈliz
 journalism	ˈdʒɝnəˌlɪzəm
 journalism's	ˈdʒɝnəˌlɪzəmz
-journalist	ˈdʒɝnələst
+journalist	ˈdʒɝnəlɪst
 journalist's	ˈdʒɝnəlɪsts
 journalistic	ˌdʒɝnəˈlɪstɪk
 journalistically	ˌdʒɝnəˈlɪstɪkəli
-journalists	ˈdʒɝnələsts
+journalists	ˈdʒɝnəlɪsts
 journalists'	ˈdʒɝnəlɪsts
 journals	ˈdʒɝnəlz
 journey	ˈdʒɝni
@@ -58431,7 +58431,7 @@ juhl	ˈdʒʌl
 juhlin	ˈdʒulɪn
 juhnke	ˈdʒʌŋk
 juice	ˈdʒus
-juices	ˈdʒusəz
+juices	ˈdʒusɪz
 juicier	dʒuˈɪsjɚ
 juiciest	ˈdʒusiəst
 juicy	ˈdʒusi
@@ -58588,7 +58588,7 @@ jurisdictional	ˌdʒʊrəsˈdɪkʃənəl
 jurisdictions	ˌdʒʊrɪsˈdɪkʃənz
 jurisprudence	ˌdʒʊrəˈsprudəns
 jurisprudential	ˌdʒʊrəˌspruˈdɛnʃəl
-jurist	ˈdʒʊrəst
+jurist	ˈdʒʊrɪst
 jurists	ˈdʒʊrɪsts
 jurkiewicz	ˈjɝkəvɪtʃ
 jurkovich	ˈjɝkəvɪtʃ
@@ -58609,9 +58609,9 @@ justa	ˈdʒʌstə
 justen	ˈdʒʌstən
 juster	ˈdʒʌstɚ
 justesen	ˈdʒʌstizən
-justice	ˈdʒʌstəs
+justice	ˈdʒʌstɪs
 justice's	ˈdʒʌstɪsɪz
-justices	ˈdʒʌstəsəz
+justices	ˈdʒʌstɪsɪz
 justices'	ˈdʒʌstɪsɪz
 justifiable	ˈdʒʌstəˌfaɪəbəl
 justifiably	ˈdʒʌstəˌfaɪəbli
@@ -60662,7 +60662,7 @@ kissee	ˈkɪˈsi
 kissel	ˈkɪsəl
 kissell	ˈkɪsəl
 kisser	ˈkɪsɚ
-kisses	ˈkɪsəz
+kisses	ˈkɪsɪz
 kissick	ˈkɪsɪk
 kissimmee	kɪˈsɪmi
 kissing	ˈkɪsɪŋ
@@ -61124,7 +61124,7 @@ knispel	ˈnɪspəl
 kniss	ˈnɪs
 knit	ˈnɪt
 knits	ˈnɪts
-knitted	ˈnɪtəd
+knitted	ˈnɪtɪd
 knittel	ˈnɪtəl
 knitter	ˈnɪtɚ
 knitting	ˈnɪtɪŋ
@@ -62780,7 +62780,7 @@ lacerate	ˈlæsɚˌeɪt
 laceration	ˌlæsɚˈeɪʃən
 lacerations	ˌlæsɚˈeɪʃənz
 lacerte	lɑˈtʃɛrti
-laces	ˈleɪsəz
+laces	ˈleɪsɪz
 lacewell	ˈleɪˌswɛl
 lacey	ˈleɪsi
 lach	ˈlætʃ
@@ -63153,7 +63153,7 @@ lamina	ˈlæmənə
 laminack	ˈlæmɪnək
 laminar	ˈlæmɪnɚ
 laminate	ˈlæmənət
-laminated	ˈlæməˌneɪtəd
+laminated	ˈlæməˌneɪtɪd
 laminates	ˈlæmənəts
 laminating	ˈlæməˌneɪtɪŋ
 lamine	ləˈmin
@@ -63269,7 +63269,7 @@ landbank	ˈlændˌbæŋk
 landberg	ˈlændbɚɡ
 lande	ˈlænd
 landeck	ˈlændɪk
-landed	ˈlændəd
+landed	ˈlændɪd
 landefeld	ˈlændɪfɛld
 landell	lænˈdɛl
 landen	ˈlændən
@@ -63437,9 +63437,9 @@ langsford	ˈlæŋzfɚd
 langstaff	ˈlæŋstæf
 langston	ˈlæŋstən
 langton	ˈlæŋtən
-language	ˈlæŋɡwədʒ
-languages	ˈlæŋɡwədʒəz
-languid	ˈlæŋɡwəd
+language	ˈlæŋɡwɪdʒ
+languages	ˈlæŋɡwɪdʒɪz
+languid	ˈlæŋɡwɪd
 languish	ˈlæŋɡwɪʃ
 languished	ˈlæŋɡwɪʃt
 languishes	ˈlæŋɡwɪʃɪz
@@ -63771,7 +63771,7 @@ lasswell	ˈlæˌswɛl
 last	ˈlæst
 last's	ˈlæsts
 last-minute	ˌlæˈsmɪnət
-lasted	ˈlæstəd
+lasted	ˈlæstɪd
 laster	ˈlæstɚ
 lastest	ˈlæstəst
 lasting	ˈlæstɪŋ
@@ -63795,7 +63795,7 @@ latasha	ləˈtɑʃə
 latch	ˈlætʃ
 latchaw	ˈlætʃɔ
 latched	ˈlætʃt
-latches	ˈlætʃəz
+latches	ˈlætʃɪz
 latchford	ˈlætʃfɚd
 latching	ˈlætʃɪŋ
 latchkey	ˈlætʃˌki
@@ -63873,7 +63873,7 @@ lattanzio	lɑˈtɑnzioʊ
 latte	ˈlɑˌteɪ
 latter	ˈlætɚ
 latter's	ˈlætɚz
-lattice	ˈlætəs
+lattice	ˈlætɪs
 latticework	ˈlætəˌswɝk
 lattimer	ˈlætəmɚ
 lattimore	lɑˈtimɔr
@@ -63951,7 +63951,7 @@ launch	ˈlɔntʃ
 launched	ˈlɔntʃt
 launcher	ˈlɔntʃɚ
 launchers	ˈlɔntʃɚz
-launches	ˈlɔntʃəz
+launches	ˈlɔntʃɪz
 launching	ˈlɔntʃɪŋ
 launchings	ˈlɔntʃɪŋz
 launder	ˈlɔndɚ
@@ -64069,7 +64069,7 @@ laviolette	ˌlævioʊˈlɛt
 lavis	ˈlævɪs
 lavish	ˈlævɪʃ
 lavished	ˈlævɪʃt
-lavishes	ˈlævɪʃəz
+lavishes	ˈlævɪʃɪz
 lavishing	ˈlævɪʃɪŋ
 lavishly	ˈlævɪʃli
 lavoie	ləvˈwɑ
@@ -64271,7 +64271,7 @@ leah	ˈliə
 leahey	ˈleɪhi
 leahy	ˈleɪhi
 leak	ˈlik
-leakage	ˈlikədʒ
+leakage	ˈlikɪdʒ
 leake	ˈlik
 leaked	ˈlikt
 leaker	ˈlikɚ
@@ -64638,7 +64638,7 @@ legionnaire's	ˈlidʒəˌnɛrz
 legionnaires	ˈlidʒəˌnɛrz
 legions	ˈlidʒənz
 legislate	ˈlɛdʒɪˌsleɪt
-legislated	ˈlɛdʒəˌsleɪtəd
+legislated	ˈlɛdʒəˌsleɪtɪd
 legislates	ˈlɛdʒɪˌsleɪts
 legislating	ˈlɛdʒɪˌsleɪtɪŋ
 legislation	ˌlɛdʒəˈsleɪʃən
@@ -64955,7 +64955,7 @@ lenox	ˈlɛnəks
 lens	ˈlɛnz
 lenscrafter	ˈlɛnzˌkræftɚ
 lenscrafters	ˈlɛnzˌkræftɚz
-lenses	ˈlɛnzəz
+lenses	ˈlɛnzɪz
 lensing	ˈlɛnsɪŋ
 lent	ˈlɛnt
 lentil	ˈlɛntəl
@@ -65457,7 +65457,7 @@ libraries	ˈlaɪbrɛˌriz
 library	ˈlaɪbrɛˌri
 library's	ˈlaɪbrɛˌriz
 libration	ˌlaɪˈbreɪʃən
-librettist	ləˈbrɛtəst
+librettist	ləˈbrɛtɪst
 libretto	ləˈbrɛtoʊ
 librivox	ˈlibrəˌvɑks
 librizzi	liˈbritˌsi
@@ -65629,7 +65629,7 @@ lifshitz	ˈlɪfʃɪts
 lifson	ˈlɪfˌsɑn
 lifson's	ˈlɪfˌsɑnz
 lift	ˈlɪft
-lifted	ˈlɪftəd
+lifted	ˈlɪftɪd
 lifter	ˈlɪftɚ
 lifters	ˈlɪftɚz
 liftin	ˈlɪftɪn
@@ -65658,7 +65658,7 @@ light-years	ˈlaɪtˌjɪrz
 lightbulb	ˈlaɪtˌbʌlb
 lightbulbs	ˈlaɪtˌbʌlbz
 lightcap	ˈlaɪtˌkæp
-lighted	ˈlaɪtəd
+lighted	ˈlaɪtɪd
 lighten	ˈlaɪtən
 lightened	ˈlaɪtənd
 lightening	ˈlaɪtənɪŋ
@@ -65670,7 +65670,7 @@ lightfast	ˈlaɪtˌfæst
 lightfastness	ˈlaɪtˌfæstnəs
 lightfoot	ˈlaɪtˌfʊt
 lighthall	ˈlaɪtˌhɔl
-lightheaded	ˌlaɪtˈhɛdəd
+lightheaded	ˌlaɪtˈhɛdɪd
 lightheadedness	ˈlaɪtˌhɛdədnəs
 lighthearted	ˈlaɪtˌhɑrtɪd
 lighthizer	ˈlaɪtˌhaɪzɚ
@@ -65801,14 +65801,14 @@ limestone	ˈlaɪmˌstoʊn
 limestones	ˈlaɪmˌstoʊnz
 limine	lɪˈmaɪn
 liming	ˈlaɪmɪŋ
-limit	ˈlɪmət
+limit	ˈlɪmɪt
 limitation	ˌlɪmɪˈteɪʃən
 limitations	ˌlɪmɪˈteɪʃənz
-limited	ˈlɪmətəd
+limited	ˈlɪmɪtɪd
 limited's	ˈlɪmətədz
 limiting	ˈlɪmətɪŋ
 limitless	ˈlɪmətləs
-limits	ˈlɪməts
+limits	ˈlɪmɪts
 limmer	ˈlɪmɚ
 limn	ˈlɪm
 limned	ˈlɪmd
@@ -65906,7 +65906,7 @@ lindy	ˈlɪndi
 line	ˈlaɪn
 line's	ˈlaɪnz
 line-up	ˈlaɪˌnʌp
-lineage	ˈlɪniədʒ
+lineage	ˈlɪniɪdʒ
 lineages	ˈlɪniɪdʒɪz
 lineal	ˈlɪniəl
 linear	ˈlɪniɚ
@@ -65975,7 +65975,7 @@ lininger	ˈlaɪnɪŋɚ
 linings	ˈlaɪnɪŋz
 link	ˈlɪŋk
 link's	ˈlɪŋks
-linkage	ˈlɪŋkədʒ
+linkage	ˈlɪŋkɪdʒ
 linkages	ˈlɪŋkɪdʒɪz
 linke	ˈlɪŋk
 linked	ˈlɪŋkt
@@ -66056,7 +66056,7 @@ lipari	liˈpɑri
 lipe	ˈlaɪp
 lipford	ˈlɪpfɚd
 lipham	ˈlɪfəm
-lipid	ˈlaɪpəd
+lipid	ˈlaɪpɪd
 lipide	lɪˈpid
 lipids	ˈlɪpɪdz
 lipinski	lɪˈpɪnski
@@ -66117,7 +66117,7 @@ liquefied	ˈlɪkwəˌfaɪd
 liquefy	ˈlɪkwəˌfaɪ
 liqueur	lɪˈkɝ
 liqueurs	lɪˈkɝz
-liquid	ˈlɪkwəd
+liquid	ˈlɪkwɪd
 liquidate	ˈlɪkwɪˌdeɪt
 liquidated	ˈlɪkwɪˌdeɪtɪd
 liquidates	ˈlɪkwɪˌdeɪts
@@ -66129,7 +66129,7 @@ liquidators	ˈlɪkwɪˌdeɪtɚz
 liquide	lɪˈkwaɪd
 liquidities	lɪˈkwɪdətiz
 liquidity	lɪˈkwɪdəti
-liquids	ˈlɪkwədz
+liquids	ˈlɪkwɪdz
 liqun	lɪˈkun
 liquor	ˈlɪkɚ
 liquori	liˈkɔri
@@ -66179,7 +66179,7 @@ lissouba	lɪˈsubə
 lissy	ˈlɪsi
 list	ˈlɪst
 list's	ˈlɪsts
-listed	ˈlɪstəd
+listed	ˈlɪstɪd
 listen	ˈlɪsən
 listened	ˈlɪsənd
 listener	ˈlɪsənɚ
@@ -66441,7 +66441,7 @@ lobbing	ˈlɑbɪŋ
 lobby	ˈlɑbi
 lobby's	ˈlɑbiz
 lobbying	ˈlɑbiɪŋ
-lobbyist	ˈlɑbiəst
+lobbyist	ˈlɑbiɪst
 lobbyists	ˈlɑbiɪsts
 lobbyists'	ˈlɑbiɪsts
 lobdell	ˈlɑbdəl
@@ -66484,7 +66484,7 @@ locals	ˈloʊkəlz
 locascio	ləˈkæsioʊ
 locastro	ləˈkæstroʊ
 locate	ˈloʊˌkeɪt
-located	ˈloʊˌkeɪtəd
+located	ˈloʊˌkeɪtɪd
 locatelli	loʊkɑˈtɛli
 locates	ˈloʊˌkeɪts
 locating	ˈloʊˌkeɪtɪŋ
@@ -66575,7 +66575,7 @@ lodge	ˈlɑdʒ
 lodge's	ˈlɑdʒɪz
 lodged	ˈlɑdʒd
 lodgepole	ˈlɑdʒˌpoʊl
-lodges	ˈlɑdʒəz
+lodges	ˈlɑdʒɪz
 lodging	ˈlɑdʒɪŋ
 lodgings	ˈlɑdʒɪŋz
 lodi	ˈloʊdaɪ
@@ -66660,7 +66660,7 @@ logistic	ləˈdʒɪstɪk
 logistical	ləˈdʒɪstɪkəl
 logistically	ləˈdʒɪstɪkli
 logistics	ləˈdʒɪstɪks
-logiudice	loʊˈdʒudəs
+logiudice	loʊˈdʒudɪs
 logjam	ˈlɑɡˌdʒæm
 logjams	ˈlɑɡˌdʒæmz
 logo	ˈloʊɡoʊ
@@ -66700,7 +66700,7 @@ loin	ˈlɔɪn
 loincloth	ˈlɔɪnˌklɔθ
 loire	ˈlɔɪr
 lois	ˈloʊəs
-loise	ˈluəs
+loise	ˈluɪs
 loiseau	ˈluəˌsoʊ
 loisel	lɔɪˈzɛl
 loiselle	lɔɪˈzɛl
@@ -66911,7 +66911,7 @@ loosestrife	ˈlusˌstraɪf
 loosestrifes	ˈlusˌstraɪfs
 loosing	ˈlusɪŋ
 loot	ˈlut
-looted	ˈlutəd
+looted	ˈlutɪd
 lootens	ˈlutənz
 looter	ˈlutɚ
 looters	ˈlutɚz
@@ -67048,7 +67048,7 @@ loseke	ˈlɑsɪk
 loser	ˈluzɚ
 losers	ˈluzɚz
 losers'	ˈloʊzɚz
-loses	ˈluzəz
+loses	ˈluzɪz
 losey	ˈlɑsi
 losh	ˈlɑʃ
 losing	ˈluzɪŋ
@@ -67057,7 +67057,7 @@ losito	loʊˈsitoʊ
 loso	ˈloʊsoʊ
 losoya	ˈlɑsɔɪæ
 loss	ˈlɔs
-losses	ˈlɔsəz
+losses	ˈlɔsɪz
 lossing	ˈlɔsɪŋ
 lost	ˈlɔst
 losurdo	loʊˈsʊrdoʊ
@@ -67175,7 +67175,7 @@ louw	ˈlu
 loux	ˈlu
 lovaas	ˈlɑvɑz
 lovable	ˈlʌvəbəl
-lovage	ˈlʌvədʒ
+lovage	ˈlʌvɪdʒ
 lovallo	loʊˈvɑloʊ
 lovan	ˈloʊvən
 lovas	ˈloʊvəz
@@ -67229,7 +67229,7 @@ low	ˈloʊ
 low-cost	ˌloʊˈkɔst
 low-income	ˌloʊˈɪnkəm
 low-level	ˌloʊˈlɛvəl
-low-spirited	ˌloʊˈspɪrətɪd
+low-spirited	ˌloʊˈspɪrɪtɪd
 low-spiritedness	ˌloʊˈspɪrɪtɪdnəs
 low-tech	ˌloʊˈtɛk
 lowborn	ˈloʊˈbɔrn
@@ -67295,7 +67295,7 @@ lozano	loʊˈzɑnoʊ
 lozano's	loʊˈzɑnoʊz
 lozeau	ləˈzoʊ
 lozenge	ˈlɔzəndʒ
-lozenges	ˈlɔzəndʒəz
+lozenges	ˈlɔzəndʒɪz
 lozier	ˈloʊziɚ
 lozinski	ləˈzɪnski
 lozito	loʊˈzitoʊ
@@ -67390,7 +67390,7 @@ lucianna	ˈlutʃənə
 lucianne	ˌlusiˈæn
 luciano	lutʃiˈɑnoʊ
 lucich	ˈlʌtʃɪh
-lucid	ˈlusəd
+lucid	ˈlusɪd
 lucida	luˈtʃidə
 lucidity	luˈsɪdɪti
 lucido	luˈtʃidoʊ
@@ -67520,7 +67520,7 @@ lugarda	luˈɡɑrdə
 luge	ˈludʒ
 luger	ˈluɡɚ
 lugers	ˈluɡɚz
-luggage	ˈlʌɡədʒ
+luggage	ˈlʌɡɪdʒ
 lugging	ˈlʌɡɪŋ
 lugi	ˈluɡi
 luginbill	ˈlʌɡɪnbəl
@@ -67734,7 +67734,7 @@ lures	ˈlʊrz
 lurette	lɚˈɛt
 lurgi	ˈlɝdʒi
 luria	ˈlʊriə
-lurid	ˈlʊrəd
+lurid	ˈlʊrɪd
 lurie	ˈlʊri
 luring	ˈlʊrɪŋ
 lurk	ˈlɝk
@@ -68097,7 +68097,7 @@ machines	məˈʃinz
 machines'	məˈtʃinz
 machinima	məˈʃinɪmə
 machining	məˈʃinɪŋ
-machinist	məˈʃinəst
+machinist	məˈʃinɪst
 machinists	məˈʃinɪsts
 machinists'	məˈʃinɪsts
 machismo	məˈtʃɪzmoʊ
@@ -68663,7 +68663,7 @@ maiti	ˈmeɪti
 maitland	ˈmeɪtlənd
 maitre	ˈmeɪtrə
 maize	ˈmeɪz
-maize's	ˈmeɪzəz
+maize's	ˈmeɪzɪz
 maiziere	ˈmeɪˌzɪr
 maj	ˈmædʒ
 majcher	ˈmædʒkɚ
@@ -68836,7 +68836,7 @@ malhotra	ˌmælˈhɑtrə
 mali	ˈmɑli
 malia	ˈmɑliə
 malibu	ˈmæləbu
-malice	ˈmæləs
+malice	ˈmælɪs
 malicious	məˈlɪʃəs
 maliciously	məˈlɪʃɪsli
 malick	ˈmælɪk
@@ -68930,7 +68930,7 @@ maloy	ˈmælɔɪ
 malpass	ˈmælpəs
 malpensa	ˌmælˈpɛnsɑ
 malphrus	ˈmælfrəs
-malpractice	mælˈpræktəs
+malpractice	mælˈpræktɪs
 malrite	ˈmælˌraɪt
 malrite's	ˈmælˌraɪts
 malsom	ˈmælsəm
@@ -68942,7 +68942,7 @@ maltais	məlˈteɪ
 maltase	ˈmɔlˌteɪs
 maltbie	ˈmæltbi
 maltby	ˈmæltbi
-malted	ˈmɔltəd
+malted	ˈmɔltɪd
 malter	ˈmɔltɚ
 maltese	mɔlˈtiz
 malting	ˈmɔltɪŋ
@@ -69000,7 +69000,7 @@ man-made	ˈmænˌmeɪd
 mana	ˈmɑnə
 manac	ˈmænæk
 manafort	ˈmænəfɔrt
-manage	ˈmænədʒ
+manage	ˈmænɪdʒ
 manageable	ˈmænɪdʒəbəl
 managed	ˈmænədʒd
 management	ˈmænədʒmənt
@@ -69187,7 +69187,7 @@ manier	ˈmɛniɚ
 manifest	ˈmænəˌfɛst
 manifestation	ˌmænəfɛˈsteɪʃən
 manifestations	ˌmænəfɛˈsteɪʃənz
-manifested	ˈmænəˌfɛstəd
+manifested	ˈmænəˌfɛstɪd
 manifesting	ˈmænəˌfɛstɪŋ
 manifestly	ˈmænəfɛstli
 manifesto	ˌmænəˈfɛˌstoʊ
@@ -69255,7 +69255,7 @@ mannered	ˈmænɚd
 mannering	ˈmænɚɪŋ
 mannerism	ˈmænɚˌɪzəm
 mannerisms	ˈmænɚˌɪzəmz
-mannerist	ˈmænɚəst
+mannerist	ˈmænɚɪst
 manners	ˈmænɚz
 mannes	ˈmænz
 mannesmann	ˈmænəsmən
@@ -69770,7 +69770,7 @@ market's	ˈmɑrkəts
 marketability	ˌmɑrkɪtəˈbɪlɪti
 marketable	ˈmɑrkətəbəl
 marketamerica	ˌmɑrkətəˈmɛrɪkə
-marketed	ˈmɑrkətəd
+marketed	ˈmɑrkətɪd
 marketeer	ˌmɑrkəˈtɪr
 marketeers	ˌmɑrkəˈtɪrz
 marketer	ˈmɑrkətɚ
@@ -69990,7 +69990,7 @@ marshalls	ˈmɑrˌʃɔlz
 marshalltown	ˈmɑrʃəlˌtaʊn
 marshals	ˈmɑrʃəlz
 marshburn	ˈmɑrʃˌbɝn
-marshes	ˈmɑrʃəz
+marshes	ˈmɑrʃɪz
 marshfield	ˈmɑrʃˌfild
 marshland	ˈmɑrʃˌlænd
 marshlands	ˈmɑrʃˌlændz
@@ -70135,12 +70135,12 @@ marwood	ˈmɑrˌwʊd
 marx	ˈmɑrks
 marxen	ˈmɑrksən
 marxism	ˈmɑrksɪzəm
-marxist	ˈmɑrksəst
+marxist	ˈmɑrksɪst
 marxists	ˈmɑrksɪsts
 mary	ˈmɛri
 mary's	ˈmɛriz
 marya	ˈmɑrjə
-maryalice	mɛriˈæləs
+maryalice	mɛriˈælɪs
 maryann	mɛriˈæn
 maryanne	mɛriˈæn
 marybeth	ˈmɛriˈbɛθ
@@ -70290,7 +70290,7 @@ massengale	ˈmæsənˌɡeɪl
 massengill	ˈmæsənˌɡɪl
 masser	ˈmæsɚ
 massery	ˈmæsɚi
-masses	ˈmæsəz
+masses	ˈmæsɪz
 massett	ˈmæsɪt
 massey	ˈmæsi
 massi	ˈmæsi
@@ -70319,14 +70319,14 @@ mast	ˈmæst
 mastandrea	mɑˈstɑndriə
 mastectomies	mæˈstɛktəmiz
 mastectomy	mæˈstɛktəmi
-masted	ˈmæstəd
+masted	ˈmæstɪd
 mastel	ˈmeɪstəl
 masteller	ˈmeɪstəlɚ
 masten	ˈmæstən
 master	ˈmæstɚ
 master's	ˈmæstɚz
 masterbate	ˈmæstɚˌbeɪt
-masterbated	ˈmæstɚˌbeɪtəd
+masterbated	ˈmæstɚˌbeɪtɪd
 masterbates	ˈmæstɚˌbeɪts
 masterbating	ˈmæstɚˌbeɪtɪŋ
 masterbation	ˌmæstɚˈbeɪʃən
@@ -70345,7 +70345,7 @@ masterminded	ˈmæstɚˌmaɪndɪd
 masterminding	ˈmæstɚˌmaɪndɪŋ
 masterminds	ˈmæstɚˌmaɪndz
 masterpiece	ˈmæstɚˌpis
-masterpieces	ˈmæstɚˌpisəz
+masterpieces	ˈmæstɚˌpisɪz
 masters	ˈmæstɚz
 masters'	ˈmæstɚz
 masterson	ˈmæstɚsən
@@ -70406,7 +70406,7 @@ matchbooks	ˈmætʃˌbʊks
 matchbox	ˈmætʃˌbɑks
 matchboxes	ˈmætʃˌbɑksɪz
 matched	ˈmætʃt
-matches	ˈmætʃəz
+matches	ˈmætʃɪz
 matchett	ˈmætʃɪt
 matching	ˈmætʃɪŋ
 matchlock	ˈmætʃˌlɑk
@@ -70529,7 +70529,7 @@ matriarchy	ˈmeɪtriˌɑrki
 matrice	ˈmeɪtrɪs
 matrices	ˈmeɪtrɪsɪz
 matriculate	məˈtrɪkjəleɪt
-matriculated	məˈtrɪkjəleɪtəd
+matriculated	məˈtrɪkjəleɪtɪd
 matriculates	məˈtrɪkjəleɪts
 matriculating	məˈtrɪkjəleɪtɪŋ
 matrilineal	ˌmætrɪˈlɪniəl
@@ -70620,7 +70620,7 @@ mattos	ˈmætoʊz
 mattox	ˈmætəks
 mattress	ˈmætrəs
 mattress's	ˈmætrəsɪz
-mattresses	ˈmætrəsəz
+mattresses	ˈmætrəsɪz
 matts	ˈmæts
 mattson	ˈmætsən
 mattucci	mɑˈtutʃi
@@ -70698,7 +70698,7 @@ maureen	mɔˈrin
 maurer	ˈmɔrɚ
 mauri	ˈmɔri
 maurice	mɔˈris
-maurice's	ˈmɔrəsəz
+maurice's	ˈmɔrəsɪz
 mauricio	maʊˈrisioʊ
 maurie	ˈmɔri
 mauriello	ˌmɔriˈɛloʊ
@@ -71281,17 +71281,17 @@ mcdaniel	məkˈdænjəl
 mcdaniels	məkˈdænjəlz
 mcdannel	məkˈdænəl
 mcdaris	məkˈdærəs
-mcdavid	məkˈdeɪvəd
+mcdavid	məkˈdeɪvɪd
 mcdavitt	məkˈdævət
 mcdeal	məkˈdil
 mcdearmon	məkˈdɝmən
-mcdermid	məkˈdɝməd
+mcdermid	məkˈdɝmɪd
 mcdermitt	məkˈdɝmət
 mcdermot	məkˈdɝmət
 mcdermott	məkˈdɝmət
 mcdermott's	məkˈdɝməts
 mcdevitt	məkˈdɛvət
-mcdiarmid	məkˈdɛrməd
+mcdiarmid	məkˈdɛrmɪd
 mcdill	məkˈdɪl
 mcdivett	məˈdɪvət
 mcdivitt	məkˈdɪvət
@@ -72226,7 +72226,7 @@ megabyte	ˈmɛɡəˌbaɪt
 megabytes	ˈmɛɡəˌbaɪts
 megacarrier	ˈmɛɡəˌkærjɚ
 megacarriers	ˌmɛɡəˈkærjɚz
-megace	ˈmiɡəs
+megace	ˈmiɡɪs
 megadeal	ˈmɛɡəˌdil
 megadeals	ˈmɛɡəˌdilz
 megadeath	ˈmɛɡəˌdɛθ
@@ -72393,7 +72393,7 @@ melchiorre	mɛlkiˈɔreɪ
 melchizedek	ˌmɛˈkizɛˌdɛk
 melchor	ˈmɛltʃɚ
 meld	ˈmɛld
-melded	ˈmɛldəd
+melded	ˈmɛldɪd
 melder	ˈmɛldɚ
 melding	ˈmɛldɪŋ
 meldon	ˈmɛldən
@@ -72505,7 +72505,7 @@ melroy	ˈmɛlˌrɔɪ
 melson	ˈmɛlsən
 melt	ˈmɛlt
 meltdown	ˈmɛltˌdaʊn
-melted	ˈmɛltəd
+melted	ˈmɛltɪd
 melting	ˈmɛltɪŋ
 melton	ˈmɛltən
 melts	ˈmɛlts
@@ -72572,9 +72572,9 @@ memtec's	ˈmɛmˌtɛks
 men	ˈmɛn
 men's	ˈmɛnz
 mena	ˈminə
-menace	ˈmɛnəs
+menace	ˈmɛnɪs
 menaced	ˈmɛnəst
-menaces	ˈmɛnəsɪz
+menaces	ˈmɛnɪsɪz
 menachem	məˈnɑhəm
 menacing	ˈmɛnəsɪŋ
 menacingly	ˈmɛnəsɪŋli
@@ -72823,7 +72823,7 @@ merino	mɚˈinoʊ
 merion	ˈmɛriən
 meris	ˈmɛrəs
 merisel	ˈmɛrɪˌsɛl
-merit	ˈmɛrət
+merit	ˈmɛrɪt
 merited	ˈmɛrɪtɪd
 merithew	mɚˈɪθju
 meriting	ˈmɛrətɪŋ
@@ -72831,7 +72831,7 @@ meritless	ˈmɛrɪtləs
 meritocracy	mɛrɪˈtɔkrəsi
 meritor	ˈmɛrətɚ
 meritorious	ˌmɛrəˈtɔriəs
-merits	ˈmɛrəts
+merits	ˈmɛrɪts
 meritt	ˈmɛrɪt
 meriweather	ˈmɛrɪˌwɛðɚ
 meriwether	ˈmɛrɪˌwɛðɚ
@@ -72981,9 +72981,9 @@ mesozoic	ˌmɛsəˈzoʊɪk
 mesquite	ˈmɛˌskit
 mess	ˈmɛs
 messa	ˈmɛsə
-message	ˈmɛsədʒ
+message	ˈmɛsɪdʒ
 messagepad	ˈmɛsədʒˌpæd
-messages	ˈmɛsədʒəz
+messages	ˈmɛsɪdʒɪz
 messaging	ˈmɛsɪdʒɪŋ
 messamore	mɛˈsɑmɔr
 messana	mɛˈsænə
@@ -73120,7 +73120,7 @@ methodical	məˈθɑdəkəl
 methodically	məˈθɑdɪkəli
 methodism	ˈmɛθəˌdɪzəm
 methodisms	ˈmɛθəˌdɪzəmz
-methodist	ˈmɛθədəst
+methodist	ˈmɛθədɪst
 methodological	ˌmɛθədəˈlɑdʒɪkəl
 methodologies	ˌmɛθoʊˈdɑlədʒiz
 methodology	ˌmɛθəˈdɑlədʒi
@@ -73384,8 +73384,8 @@ microbrewery	ˈmaɪˌkroʊˌbruɚi
 microcentrifuge	ˌmaɪkroʊˈsɛntrəfˌjudʒ
 microchip	ˈmaɪˌkroʊˈtʃɪp
 microchips	ˈmaɪˌkroʊˈtʃɪps
-microcircuit	ˈmaɪkroʊˌsɝkət
-microcircuits	ˈmaɪkroʊˌsɝkəts
+microcircuit	ˈmaɪkroʊˌsɝkɪt
+microcircuits	ˈmaɪkroʊˌsɝkɪts
 microclimate	ˈmaɪkroʊˌklaɪmət
 microclimates	ˈmaɪkroʊˌklaɪməts
 microcode	ˈmaɪkroʊˌkoʊd
@@ -73416,7 +73416,7 @@ microliters	ˈmaɪkroʊlitɚz
 micromanage	ˌmaɪkroʊˈmænɪdʒ
 micromanaged	ˌmaɪkroʊˈmænɪdʒd
 micromanagement	ˌmaɪkroʊˈmænɪdʒmənt
-micromanages	ˌmaɪkroʊˈmænɪdʒəz
+micromanages	ˌmaɪkroʊˈmænɪdʒɪz
 micromanaging	ˌmaɪkroʊˈmænɪdʒɪŋ
 micrometer	maɪˈkrɑmətɚ
 micrometers	maɪˈkrɑmətɚz
@@ -73500,7 +73500,7 @@ mideastern	ˌmɪˈdistɚn
 midflight	ˈmɪdˌflaɪt
 midge	ˈmɪdʒ
 midge's	ˈmɪdʒɪz
-midges	ˈmɪdʒəz
+midges	ˈmɪdʒɪz
 midget	ˈmɪdʒət
 midgetman	ˈmɪdʒətˌmæn
 midgets	ˈmɪdʒəts
@@ -73717,7 +73717,7 @@ mildly	ˈmaɪldli
 mildred	ˈmɪldrɪd
 mildrid	ˈmɪldɚɪd
 mile	ˈmaɪl
-mileage	ˈmaɪlədʒ
+mileage	ˈmaɪlɪdʒ
 mileham	ˈmɪlɪhæm
 milem	ˈmɪləm
 miler	ˈmaɪlɚ
@@ -73962,7 +73962,7 @@ mind's	ˈmaɪndz
 minda	ˈmɪndə
 mindanao	ˌmɪndəˈnaʊ
 mindboggling	ˈmaɪndˌbɔɡlɪŋ
-minded	ˈmaɪndəd
+minded	ˈmaɪndɪd
 mindedly	ˈmaɪndɪdli
 mindedness	ˈmaɪndɪdnəs
 mindel	ˈmɪndəl
@@ -74071,7 +74071,7 @@ minimill	ˈmɪniˌmɑl
 minimills	ˈmɪniˈmɪlz
 minimize	ˈmɪnəˌmaɪz
 minimized	ˈmɪnəˌmaɪzd
-minimizes	ˈmɪnəˌmaɪzəz
+minimizes	ˈmɪnəˌmaɪzɪz
 minimizing	ˈmɪnəˌmaɪzɪŋ
 minimum	ˈmɪnəməm
 minimums	ˈmɪnɪməmz
@@ -74183,7 +74183,7 @@ minstrels	ˈmɪnstrəlz
 mint	ˈmɪnt
 mint's	ˈmɪnts
 minta	ˈmɪntə
-mintage	ˈmɪntədʒ
+mintage	ˈmɪntɪdʒ
 minted	ˈmɪntɪd
 minteer	ˈmɪnˈtɪr
 minter	ˈmɪntɚ
@@ -74227,8 +74227,8 @@ mirabelle	ˈmɪrəˌbɛl
 mirabelli	mɪrɑˈbɛli
 mirabile	mɪˈrɑbəl
 mirabito	mɪrɑˈbitoʊ
-miracid	ˌmɪˈræsəd
-miracid's	ˌmɪˈræsədz
+miracid	ˌmɪˈræsɪd
+miracid's	ˌmɪˈræsɪdz
 miracle	ˈmɪrəkəl
 miracles	ˈmɪrəkəlz
 miraculous	mɚˈækjələs
@@ -74236,7 +74236,7 @@ miraculously	mɚˈækjələsli
 mirad	məˈræd
 mirada	mɪˈrɑdə
 mirage	mɚˈɑʒ
-mirages	mɚˈɑʒəz
+mirages	mɚˈɑʒɪz
 miraglia	mɪˈræɡliə
 mirak	ˈmɪræk
 miramar	ˈmɪrəˌmɑr
@@ -74318,7 +74318,7 @@ miscalculated	mɪˈskælkjəˌleɪtɪd
 miscalculates	mɪˈskælkjəˌleɪts
 miscalculation	mɪˈskælkjəˈleɪʃən
 miscalculations	mɪˈskælkjəˈleɪʃənz
-miscarriage	mɪˈskɛrədʒ
+miscarriage	mɪˈskɛrɪdʒ
 miscarriages	mɪˈskɛrɪdʒɪz
 miscast	mɪˈskæst
 miscavige	mɪˈskæˈvɪdʒ
@@ -74464,7 +74464,7 @@ misled	mɪˈslɛd
 mismanage	mɪˈsmænɪdʒ
 mismanaged	mɪˈsmænɪdʒd
 mismanagement	mɪˈsmænɪdʒmənt
-mismanages	mɪˈsmænɪdʒəz
+mismanages	mɪˈsmænɪdʒɪz
 mismanaging	mɪˈsmænɪdʒɪŋ
 mismatch	mɪˈsmætʃ
 mismatched	mɪˈsmætʃt
@@ -74489,7 +74489,7 @@ mispriced	mɪˈspraɪst
 misprices	mɪˈspraɪsɪz
 mispricing	mɪˈspraɪsɪŋ
 misprint	ˈmɪˈsprɪnt
-misprinted	ˈmɪˈsprɪntəd
+misprinted	ˈmɪˈsprɪntɪd
 misprints	ˈmɪˈsprɪnts
 misprision	mɪˈsprɪʒən
 mispronounce	mɪsprəˈnaʊns
@@ -74522,7 +74522,7 @@ miss	ˈmɪs
 missal	ˈmɪsəl
 missed	ˈmɪst
 missel	ˈmɪsəl
-misses	ˈmɪsəz
+misses	ˈmɪsɪz
 missett	ˈmɪsət
 missey	ˈmɪsi
 misshapen	mɪsˈʃeɪpən
@@ -74594,7 +74594,7 @@ mistreating	mɪˈstritɪŋ
 mistreatment	mɪˈstritmənt
 mistreats	mɪˈstrits
 mistress	ˈmɪstrəs
-mistresses	ˈmɪstrəsəz
+mistresses	ˈmɪstrəsɪz
 mistretta	mɪˈstrɛtə
 mistrial	mɪˈstraɪəl
 mistrials	mɪˈstraɪəlz
@@ -75028,13 +75028,13 @@ moland	ˈmɑlənd
 molander	ˈmɑləndɚ
 molano	moʊˈlɑnoʊ
 molar	ˈmoʊlər
-molasses	məˈlæsəz
+molasses	məˈlæsɪz
 molchan	ˈmoʊltʃən
 mold	ˈmoʊld
 moldable	ˈmoʊldəbəl
 moldavia	ˌmoʊlˈdeɪviə
 moldavian	ˌmoʊlˈdeɪviən
-molded	ˈmoʊldəd
+molded	ˈmoʊldɪd
 molden	ˈmoʊldən
 moldenhauer	ˈmoʊldɪnhaʊɚ
 molder	ˈmoʊldɚ
@@ -75261,7 +75261,7 @@ mongolian	mɑŋˈɡoʊliən
 mongoloid	ˈmɑŋɡəˌlɔɪd
 mongols	ˈmɑŋɡəlz
 mongoose	ˈmɑŋɡus
-mongooses	ˈmɑŋɡusəz
+mongooses	ˈmɑŋɡusɪz
 mongosutu	ˌmɑŋɡoʊˈsutu
 mongosutu's	ˌmɑŋɡoʊˈsutuz
 mongstad	ˈmɔŋˌstæd
@@ -75282,7 +75282,7 @@ moninger	ˈmoʊnɪŋɚ
 monique	ˌmoʊˈnik
 monism	ˈmɑnɪzəm
 monisms	ˈmɑnɪzəmz
-monit	ˈmɑnət
+monit	ˈmɑnɪt
 monitor	ˈmɑnətɚ
 monitored	ˈmɑnətɚd
 monitoring	ˈmɑnətɚɪŋ
@@ -75338,7 +75338,7 @@ monoplanes	ˈmɑnəˌpleɪnz
 monopole	ˈmɑnəˌpoʊl
 monopoles	ˈmɑnəˌpoʊlz
 monopolies	məˈnɑpəliz
-monopolist	məˈnɑpələst
+monopolist	məˈnɑpəlɪst
 monopolistic	məˌnɑpəˈlɪstɪk
 monopolization	məˌnɑpəlɪˈzeɪʃən
 monopolize	məˈnɑpəˌlaɪz
@@ -75648,7 +75648,7 @@ moravian	mɚˈeɪviən
 morawski	mɚˈɑfski
 moray	mɚˈeɪ
 morays	mɚˈeɪz
-morbid	ˈmɔrbəd
+morbid	ˈmɔrbɪd
 morbidity	mɔrˈbɪdəti
 morbidly	ˈmɔrbədli
 morby	ˈmɔrbi
@@ -75852,11 +75852,11 @@ morten	ˈmɔrtən
 mortensen	ˈmɔrtɪnsən
 mortenson	ˈmɔrtɪnsən
 morter	ˈmɔrtɚ
-mortgage	ˈmɔrɡədʒ
+mortgage	ˈmɔrɡɪdʒ
 mortgage's	ˈmɔrɡɪdʒɪz
 mortgaged	ˈmɔrɡɪdʒd
 mortgagepower	ˈmɔrɡɪdʒˌpaʊr
-mortgages	ˈmɔrɡədʒəz
+mortgages	ˈmɔrɡɪdʒɪz
 mortgaging	ˈmɔrɡɪdʒɪŋ
 mortician	mɔrˈtɪʃən
 mortie	ˈmɔrti
@@ -75907,7 +75907,7 @@ moselle	moʊˈzɛl
 mosely	ˈmoʊzli
 moseman	ˈmoʊsmən
 moser	ˈmoʊzɚ
-moses	ˈmoʊzəs
+moses	ˈmoʊzɪs
 mosey	ˈmoʊzi
 mosh	ˈmɔʃ
 moshe	moʊˈʃɛ
@@ -75949,7 +75949,7 @@ mossbarger	ˈmɑsbɑrɡɚ
 mossberg	ˈmɔsbɚɡ
 mossburg	ˈmɔsbɚɡ
 mosser	ˈmɔsɚ
-mosses	ˈmɔsəz
+mosses	ˈmɔsɪz
 mossey	ˈmɑsi
 mossholder	ˈmɔsˌhoʊldɚ
 mosslike	ˈmɔˌslaɪk
@@ -76018,7 +76018,7 @@ motioning	ˈmoʊʃənɪŋ
 motionless	ˈmoʊʃənləs
 motions	ˈmoʊʃənz
 motivate	ˈmoʊtəˌveɪt
-motivated	ˈmoʊtəˌveɪtəd
+motivated	ˈmoʊtəˌveɪtɪd
 motivates	ˈmoʊtəˌveɪts
 motivating	ˈmoʊtəˌveɪtɪŋ
 motivation	ˌmoʊtəˈveɪʃən
@@ -76050,7 +76050,7 @@ motorcyclists	ˈmoʊtɚˌsaɪkəlɪsts
 motoren	ˈmoʊtɚən
 motoring	ˈmoʊtɚɪŋ
 motorist	ˈmoʊtɚɪst
-motorists	ˈmoʊtɚəsts
+motorists	ˈmoʊtɚɪsts
 motorize	ˈmoʊtɚˌaɪz
 motorized	ˈmoʊtɚˌaɪzd
 motorola	ˌmoʊtɚˈoʊlə
@@ -76120,7 +76120,7 @@ mountainsides	ˈmaʊntənˌsaɪdz
 mountaintop	ˈmaʊntənˌtɑp
 mountaintops	ˈmaʊntənˌtɑps
 mountcastle	ˈmaʊntˌkæsəl
-mounted	ˈmaʊntəd
+mounted	ˈmaʊntɪd
 mountford	muntˈfɔrd
 mounties	ˈmaʊntiz
 mounting	ˈmaʊntɪŋ
@@ -76303,7 +76303,7 @@ muddied	ˈmʌdid
 muddier	ˈmʌdiɚ
 muddle	ˈmʌdəl
 muddled	ˈmʌdəld
-muddleheaded	ˈmʌdəlˌhɛdəd
+muddleheaded	ˈmʌdəlˌhɛdɪd
 muddles	ˈmʌdəlz
 muddling	ˈmʌdəlɪŋ
 muddy	ˈmʌdi
@@ -76784,7 +76784,7 @@ musculature	ˈmʌskjələtʃɚ
 muse	mˈjuz
 mused	mˈjuzd
 musee	mˈjuˈzi
-muses	mˈjuzəz
+muses	mˈjuzɪz
 museum	mjuˈziəm
 museum's	mjuˈziəmz
 museums	mjuˈziəmz
@@ -76819,7 +76819,7 @@ musicians'	mjuˈzɪʃənz
 musicianship	mjuˈzɪʃənʃɪp
 musick	mˈjusɪk
 musicland	mˈjuzɪˌklænd
-musicologist	mˌjuzɪˈkɑlədʒəst
+musicologist	mˌjuzɪˈkɑlədʒɪst
 musics	mˈjuzɪks
 musidora	musiˈdɔrə
 musil	ˈmuzəl
@@ -76903,7 +76903,7 @@ mutes	mˈjuts
 muth	ˈmuθ
 muti	ˈmuˌti
 mutilate	mˈjutəˌleɪt
-mutilated	mˈjutəˌleɪtəd
+mutilated	mˈjutəˌleɪtɪd
 mutilating	mˈjutəˌleɪtɪŋ
 mutilation	mˌjutəˈleɪʃən
 mutilations	mˌjutəˈleɪʃənz
@@ -77461,7 +77461,7 @@ national's	ˈnæʃənəlz
 nationale	ˈnæʃəˌnæleɪ
 nationales	ˌnæʃəˈnɑlɛs
 nationalism	ˈnæʃənəˌlɪzəm
-nationalist	ˈnæʃənələst
+nationalist	ˈnæʃənəlɪst
 nationalistic	ˌnæʃənəˈlɪstɪk
 nationalists	ˈnæʃənəlɪsts
 nationalities	ˌnæʃəˈnælɪtiz
@@ -77505,7 +77505,7 @@ natuna	nəˈtunə
 natural	ˈnætʃɚəl
 natural's	ˈnætʃɚəlz
 naturalism	ˈnætʃɚəˌlɪzəm
-naturalist	ˈnætʃɚələst
+naturalist	ˈnætʃɚəlɪst
 naturalistic	ˌnætʃɚəˈlɪstɪk
 naturalists	ˈnætʃɚəlɪsts
 naturalization	ˈnætʃɚələˈzeɪʃən
@@ -77538,7 +77538,7 @@ naus	ˈnɔz
 nausea	ˈnɔziə
 nauseam	ˈnaʊˌzim
 nauseate	ˈnɔziˌeɪt
-nauseated	ˈnɔziˌeɪtəd
+nauseated	ˈnɔziˌeɪtɪd
 nauseating	ˈnɔʒiˌeɪtɪŋ
 nauseous	ˈnɔʃəs
 nauss	ˈnɔs
@@ -77672,7 +77672,7 @@ necci	ˈnɛtʃi
 necessarily	ˌnɛsəˈsɛrəli
 necessary	ˈnɛsəˌsɛri
 necessitate	nəˈsɛsəˌteɪt
-necessitated	nəˈsɛsəˌteɪtəd
+necessitated	nəˈsɛsəˌteɪtɪd
 necessitates	nəˈsɛsəˌteɪts
 necessitating	nəˈsɛsɪˌteɪtɪŋ
 necessities	nəˈsɛsɪtiz
@@ -77682,8 +77682,8 @@ nechyba	ˌnɛˈtʃibə
 neck	ˈnɛk
 necked	ˈnɛkt
 necker	ˈnɛkɚ
-necklace	ˈnɛkləs
-necklaces	ˈnɛkləsɪz
+necklace	ˈnɛklɪs
+necklaces	ˈnɛklɪsɪz
 necklacing	ˈnɛkləsɪŋ
 necks	ˈnɛks
 necktie	ˈnɛkˌtaɪ
@@ -77723,7 +77723,7 @@ neeb	ˈnib
 neece	ˈnis
 neeco	ˈnikoʊ
 need	ˈnid
-needed	ˈnidəd
+needed	ˈnidɪd
 needelman	ˈnidəlmən
 needful	ˈnidfəl
 needham	ˈnidəm
@@ -77781,7 +77781,7 @@ negatrons	ˈnɛɡətrɑnz
 negent	ˈnɛɡənt
 negev	ˈnɛˌɡɛv
 neglect	nəˈɡlɛkt
-neglected	nəˈɡlɛktəd
+neglected	nəˈɡlɛktɪd
 neglectful	nɪˈɡlɛktfəl
 neglecting	nɪˈɡlɛktɪŋ
 neglects	nɪˈɡlɛkts
@@ -77793,7 +77793,7 @@ negligently	ˈnɛɡlɪdʒəntli
 negligible	ˈnɛɡlədʒəbəl
 negotiable	nəˈɡoʊʃəbəl
 negotiate	nəˈɡoʊʃiˌeɪt
-negotiated	nəˈɡoʊʃiˌeɪtəd
+negotiated	nəˈɡoʊʃiˌeɪtɪd
 negotiates	nɪˈɡoʊʃiˌeɪts
 negotiating	nɪˈɡoʊʃiˌeɪtɪŋ
 negotiation	nɪˌɡoʊʃiˈeɪʃən
@@ -77954,7 +77954,7 @@ neophyte	ˈniəˌfaɪt
 neophytes	ˈniəˌfaɪts
 neoplasm	ˈniəˌplæzəm
 neoplatonic	ˌnioʊpləˈtɑnɪk
-neoplatonist	ˌnioʊˈpleɪtənəst
+neoplatonist	ˌnioʊˈpleɪtənɪst
 neopolis	niˈɔpəlɪs
 neopositivism	nioʊˈpɔzətəˌvɪzəm
 neopositivist	nioʊˈpɔzətəˌvɪst
@@ -78033,7 +78033,7 @@ nest-egg	ˈnɛˈsteɪɡ
 nesta	ˈnɛstə
 neste	ˈnɛst
 nestea	ˈnɛstiə
-nested	ˈnɛstəd
+nested	ˈnɛstɪd
 nester	ˈnɛstɚ
 nesters	ˈnɛstɚz
 nesting	ˈnɛstɪŋ
@@ -78148,8 +78148,8 @@ neurofibromatosis	ˌnʊroʊfaɪˌbroʊməˈtoʊsɪs
 neurohr	ˈnʊrɔr
 neurologic	ˌnʊrəˈlɑdʒɪk
 neurological	ˌnʊrəˈlɑdʒɪkəl
-neurologist	nʊˈrɑlədʒəst
-neurologists	nʊˈrɑlədʒəsts
+neurologist	nʊˈrɑlədʒɪst
+neurologists	nʊˈrɑlədʒɪsts
 neurology	nʊˈrɑlədʒi
 neuromorphic	ˈnʊroʊˌmɔrfɪk
 neuron	ˈnʊrɑn
@@ -78173,7 +78173,7 @@ neutered	ˈnutɚd
 neutering	ˈnutɚɪŋ
 neutral	ˈnutrəl
 neutralism	ˈnutrəˌlɪzəm
-neutralist	ˈnutrələst
+neutralist	ˈnutrəlɪst
 neutrality	nuˈtræləti
 neutralization	ˌnutrələˈzeɪʃən
 neutralize	ˈnutrəˌlaɪz
@@ -78343,7 +78343,7 @@ newscorp's	ˈnuzˌkɔrps
 newsday	ˈnuzˌdeɪ
 newsday's	ˈnuzˌdeɪz
 newsflash	ˈnusflæʃ
-newsflashes	ˈnusflæʃəz
+newsflashes	ˈnusflæʃɪz
 newsgroup	ˈnuzˌɡrup
 newsgroups	ˈnuzˌɡrups
 newsham	ˈnuʃəm
@@ -78697,7 +78697,7 @@ nihart	ˈnɪhɑrt
 nihay	ˈnaɪheɪ
 nihei	nɪˈheɪ
 nihilism	ˈnaɪəˌlɪzəm
-nihilists	ˈnaɪələsts
+nihilists	ˈnaɪəlɪsts
 nihiser	ˈnɪhaɪzɚ
 nihon	ˈnɪhɑn
 niihau	ˈnihaʊ
@@ -78959,7 +78959,7 @@ nockard	ˈnɑkɚd
 nocturnal	nɑkˈtɝnəl
 nod	ˈnɑd
 noda	ˈnoʊdə
-nodded	ˈnɑdəd
+nodded	ˈnɑdɪd
 nodding	ˈnɑdɪŋ
 node	ˈnoʊd
 nodes	ˈnoʊdz
@@ -79051,7 +79051,7 @@ nomi	ˈnoʊmi
 nominal	ˈnɑmənəl
 nominally	ˈnɑmənəli
 nominate	ˈnɑmənət
-nominated	ˈnɑməˌneɪtəd
+nominated	ˈnɑməˌneɪtɪd
 nominates	ˈnɑməˌneɪts
 nominating	ˈnɑməˌneɪtɪŋ
 nomination	ˌnɑməˈneɪʃən
@@ -79091,7 +79091,7 @@ non-compete	nɑnkəmˈpit
 non-competitive	ˌnɑnkəmˈpɛtətɪv
 non-compliance	ˌnɑnkəmˈplaɪəns
 non-conformist	ˌnɑnkənˈfɔrmɪst
-non-conformists	ˌnɑnkənˈfɔrməsts
+non-conformists	ˌnɑnkənˈfɔrmɪsts
 non-conformity	ˌnɑnkənˈfɔrməti
 non-contract	nɑnˈkɑnˌtrækt
 non-controversial	nɑnˌkɑntrəˈvɝʃəl
@@ -79261,7 +79261,7 @@ noncompete	nɑnkəmˈpit
 noncompetitive	ˌnɑnkəmˈpɛtətɪv
 noncompliance	ˌnɑnkəmˈplaɪəns
 nonconformist	ˌnɑnkənˈfɔrmɪst
-nonconformists	ˌnɑnkənˈfɔrməsts
+nonconformists	ˌnɑnkənˈfɔrmɪsts
 nonconformity	ˌnɑnkənˈfɔrməti
 noncontract	nɑnˈkɑnˌtrækt
 noncontroversial	nɑnˌkɑntrəˈvɝʃəl
@@ -79339,7 +79339,7 @@ nonprescription	ˌnɑnprəˈskrɪpʃən
 nonproductive	ˌnɑnprəˈdʌktɪv
 nonprofessional	ˌnɑnprəˈfɛʃənəl
 nonprofessionals	nɑnprəˈfɛʃənəlz
-nonprofit	nɑnˈprɑfət
+nonprofit	nɑnˈprɑfɪt
 nonprofits	ˈnɑnˈprɑfɪts
 nonproliferation	nɑnprəˌlɪfɚˈeɪʃən
 nonpublic	nɑnˈpʌblɪk
@@ -79650,14 +79650,14 @@ notation	noʊˈteɪʃən
 notations	noʊˈteɪʃənz
 notch	ˈnɑtʃ
 notched	ˈnɑtʃt
-notches	ˈnɑtʃəz
+notches	ˈnɑtʃɪz
 note	ˈnoʊt
 note's	ˈnoʊts
 notebaert	ˈnoʊtəˌbɛrt
 notebook	ˈnoʊtˌbʊk
 notebooks	ˈnoʊtˌbʊks
 noteboom	ˈnɑtɪbum
-noted	ˈnoʊtəd
+noted	ˈnoʊtɪd
 noteholder	ˈnoʊtˌhoʊldɚ
 noteholders	ˈnoʊtˌhoʊldɚz
 notepad	ˈnoʊtˌpæd
@@ -79680,11 +79680,11 @@ nothingness	ˈnʌθɪŋnəs
 nothings	ˈnʌθɪŋz
 nothnagel	ˈnɑθnəɡəl
 nothstein	ˈnɑθˌstin
-notice	ˈnoʊtəs
+notice	ˈnoʊtɪs
 noticeable	ˈnoʊtəsəbəl
 noticeably	ˈnoʊtɪsəbli
 noticed	ˈnoʊtəst
-notices	ˈnoʊtəsəz
+notices	ˈnoʊtɪsɪz
 noticing	ˈnoʊtɪsɪŋ
 notification	ˌnoʊtəfəˈkeɪʃən
 notifications	ˌnoʊtəfəˈkeɪʃənz
@@ -79715,7 +79715,7 @@ noun	ˈnaʊn
 nouns	ˈnaʊnz
 nourish	ˈnɝɪʃ
 nourished	ˈnɝɪʃt
-nourishes	ˈnɝɪʃəz
+nourishes	ˈnɝɪʃɪz
 nourishing	ˈnɝɪʃɪŋ
 nourishment	ˈnɝɪʃmənt
 nourse	ˈnɔrs
@@ -79739,9 +79739,9 @@ novas	ˈnoʊvəz
 novato	noʊˈvɑtoʊ
 novel	ˈnɑvəl
 novel's	ˈnɑvəlz
-novelist	ˈnɑvələst
+novelist	ˈnɑvəlɪst
 novelistic	ˌnɑvəˈlɪstɪk
-novelists	ˈnɑvələsts
+novelists	ˈnɑvəlɪsts
 novell	noʊˈvɛl
 novell's	noʊˈvɛlz
 novella	noʊˈvɛlə
@@ -79759,8 +79759,8 @@ novey	ˈnoʊvi
 novgorod	ˈnɑvɡɚˌɑd
 novi	ˈnoʊvi
 novia	ˈnoʊviə
-novice	ˈnɑvəs
-novices	ˈnɑvəsɪz
+novice	ˈnɑvɪs
+novices	ˈnɑvɪsɪz
 novick	ˈnoʊvɪk
 novicki	nəˈvɪtski
 novinger	ˈnoʊvɪŋɚ
@@ -79961,7 +79961,7 @@ nurseries	ˈnɝsɚiz
 nursery	ˈnɝsɚi
 nurseryman	ˈnɝsɚiˌmæn
 nurserymen	ˈnɝsɚimən
-nurses	ˈnɝsəz
+nurses	ˈnɝsɪz
 nurses'	ˈnɝsəz
 nursing	ˈnɝsɪŋ
 nurture	ˈnɝtʃɚ
@@ -80303,7 +80303,7 @@ obits	ˈoʊbɪts
 obituaries	oʊˈbɪtʃuˌɛriz
 obituary	oʊˈbɪtʃuˌɛri
 object	ˈɑbdʒɛkt
-objected	əbˈdʒɛktəd
+objected	əbˈdʒɛktɪd
 objecting	əbˈdʒɛktɪŋ
 objection	əbˈdʒɛkʃən
 objection's	əbˈdʒɛkʃənz
@@ -80346,7 +80346,7 @@ oblong	ˈɑblɔŋ
 obloquy	ˈɔbləˌkwi
 obnoxious	ɑbˈnɑkʃəs
 oboe	ˈoʊboʊ
-oboist	ˈoʊboʊəst
+oboist	ˈoʊboʊɪst
 obon	ˈoʊbən
 oboyle	oʊˈbɔɪl
 obradovich	oʊˈbrædəvɪtʃ
@@ -80422,8 +80422,8 @@ obstructed	əbˈstrʌktɪd
 obstructing	əbˈstrʌktɪŋ
 obstruction	əbˈstrʌkʃən
 obstructionism	əbˈstrʌkʃəˌnɪzəm
-obstructionist	əbˈstrʌkʃənəst
-obstructionists	əbˈstrʌkʃənəsts
+obstructionist	əbˈstrʌkʃənɪst
+obstructionists	əbˈstrʌkʃənɪsts
 obstructions	əbˈstrʌkʃənz
 obstructive	əbˈstrʌktɪv
 obstructs	əbˈstrʌkts
@@ -80439,7 +80439,7 @@ obtuse	ɑbˈtus
 obuchowski	oʊbjuˈkaʊski
 obverse	əbˈvɝs
 obviate	ˈɑbviˌeɪt
-obviated	ˈɑbviˌeɪtəd
+obviated	ˈɑbviˌeɪtɪd
 obviates	ˈɑbviˌeɪts
 obviating	ˈɑbviˌeɪtɪŋ
 obvious	ˈɑbviəs
@@ -80682,7 +80682,7 @@ off-side	ˈɔfˌsaɪd
 offbeat	ˈɔfˈbit
 offen	ˈɔfən
 offend	əˈfɛnd
-offended	əˈfɛndəd
+offended	əˈfɛndɪd
 offender	əˈfɛndɚ
 offenders	əˈfɛndɚz
 offending	əˈfɛndɪŋ
@@ -80714,7 +80714,7 @@ officer	ˈɔfəsɚ
 officer's	ˈɔfɪsɚz
 officers	ˈɔfəsɚz
 officers'	ˈɔfɪsɚz
-offices	ˈɔfəsəz
+offices	ˈɔfɪsɪz
 official	əˈfɪʃəl
 official's	əˈfɪʃəlz
 officialdom	əˈfɪʃəldəm
@@ -80722,7 +80722,7 @@ officially	əˈfɪʃəli
 officials	əˈfɪʃəlz
 officials'	əˈfɪʃəlz
 officiate	əˈfɪʃiˌeɪt
-officiated	əˈfɪʃiˌeɪtəd
+officiated	əˈfɪʃiˌeɪtɪd
 officiates	əˈfɪʃiˌeɪts
 officiating	əˈfɪʃiˌeɪtɪŋ
 officio	əˈfɪsioʊ
@@ -81154,7 +81154,7 @@ omission	oʊˈmɪʃən
 omissions	oʊˈmɪʃənz
 omit	oʊˈmɪt
 omits	oʊˈmɪts
-omitted	oʊˈmɪtəd
+omitted	oʊˈmɪtɪd
 omitting	oʊˈmɪtɪŋ
 omlor	ˈɑmlɚ
 ommen	ˈɑmən
@@ -81162,7 +81162,7 @@ omni	ˈɑmni
 omnibank	ˈɑmnɪˌbæŋk
 omnibook	ˈɑmnɪˌbʊk
 omnibus	ˈɑmnəbəs
-omnibuses	ˈɑmnəbəsəz
+omnibuses	ˈɑmnəbəsɪz
 omnicare	ˈɑmnɪˌkɛr
 omnicom	ˈɑmnɪkɑm
 omnicom's	ˈɑmnɪkɑmz
@@ -81211,7 +81211,7 @@ one-man	ˈwʌnˈmæn
 one-night	ˈwʌnˌnaɪt
 one-off	ˌwʌˈnɔf
 one-on-one	ˈwʌnəˈnɑn
-one-sided	ˌwʌnˈsaɪdəd
+one-sided	ˌwʌnˈsaɪdɪd
 one-third	ˌwʌnˈθɝd
 one-time	ˈwʌnˈtaɪm
 one-up-manship	ˌwʌˈnʌpmænˌʃɪp
@@ -81320,7 +81320,7 @@ opec's	ˈoʊˌpɛks
 opel	ˈoʊpəl
 opel's	ˈoʊpəlz
 open	ˈoʊpən
-open-ended	ˈoʊpəˌnɛndəd
+open-ended	ˈoʊpəˌnɛndɪd
 open-source	ˈoʊpənˌsɔrs
 opened	ˈoʊpənd
 opener	ˈoʊpənɚ
@@ -81340,7 +81340,7 @@ operandi	ˌɑpɚˈændi
 operant	ˈɑpɚənt
 operas	ˈɑprəz
 operate	ˈɑpɚˌeɪt
-operated	ˈɑpɚˌeɪtəd
+operated	ˈɑpɚˌeɪtɪd
 operates	ˈɑpɚˌeɪts
 operatic	ˌɑpɚˈætɪk
 operating	ˈɑpɚˌeɪtɪŋ
@@ -81507,7 +81507,7 @@ orand	ˈɔrənd
 orange	ˈɔrəndʒ
 orange-green	ˈɔrəndʒˌɡrin
 orangeburg	ˈɔrəndʒbɚɡ
-oranges	ˈɔrəndʒəz
+oranges	ˈɔrəndʒɪz
 orangina	ɔrænˈdʒinɚ
 orangutan	ɔˈræŋətæn
 orangutan's	ɔˈræŋətænz
@@ -81529,14 +81529,14 @@ orbanco	ɔrˈbæŋkoʊ
 orben	ˈɔrbən
 orbin	ˈɔrbɪn
 orbis	ˈɔrbɪs
-orbit	ˈɔrbət
+orbit	ˈɔrbɪt
 orbital	ˈɔrbətəl
 orbitals	ˈɔrbətəls
-orbited	ˈɔrbətəd
+orbited	ˈɔrbɪtɪd
 orbiter	ˈɔrbətɚ
 orbiters	ˈɔrbətɚz
 orbiting	ˈɔrbətɪŋ
-orbits	ˈɔrbəts
+orbits	ˈɔrbɪts
 orca	ˈɔrkə
 orcas	ˈɔrkəs
 orchard	ˈɔrtʃɚd
@@ -81552,8 +81552,8 @@ orchestrates	ˈɔrkəˌstreɪts
 orchestrating	ˈɔrkɪˌstreɪtɪŋ
 orchestration	ˌɔrkəˈstreɪʃən
 orchestrations	ˌɔrkəˈstreɪʃənz
-orchid	ˈɔrkəd
-orchids	ˈɔrkədz
+orchid	ˈɔrkɪd
+orchids	ˈɔrkɪdz
 orct	ˈɔrkt
 orcutt	ˈɔrkət
 ord	ˈɔrd
@@ -81627,7 +81627,7 @@ organism	ˈɔrɡəˌnɪzəm
 organism's	ˈɔrɡəˌnɪzəmz
 organismic	ˌɔrɡəˈnɪzmɪk
 organisms	ˈɔrɡəˌnɪzəmz
-organist	ˈɔrɡənəst
+organist	ˈɔrɡənɪst
 organization	ˌɔrɡənəˈzeɪʃən
 organization's	ˌɔrɡənɪˈzeɪʃənz
 organizational	ˌɔrɡənəˈzeɪʃənəl
@@ -81660,9 +81660,9 @@ orientals	ˌɔriˈɛntəlz
 orientated	ˈɔriənˌteɪtɪd
 orientation	ˌɔriɛnˈteɪʃən
 orientations	ˌɔriɛnˈteɪʃənz
-oriented	ˈɔriˌɛntəd
-orifice	ˈɔrəfəs
-orifices	ˈɔrəfəsəz
+oriented	ˈɔriˌɛntɪd
+orifice	ˈɔrəfɪs
+orifices	ˈɔrəfɪsɪz
 origami	ˌɔriˈɡɑˌmi
 origin	ˈɔrədʒən
 original	ɚˈɪdʒənəl
@@ -81670,7 +81670,7 @@ originality	ɚˌɪdʒəˈnælɪti
 originally	ɚˈɪdʒənəli
 originals	ɚˈɪdʒənəlz
 originate	ɚˈɪdʒəˌneɪt
-originated	ɚˈɪdʒəˌneɪtəd
+originated	ɚˈɪdʒəˌneɪtɪd
 originates	ɚˈɪdʒəˌneɪts
 originating	ɚˈɪdʒəˌneɪtɪŋ
 origination	ɚˌɪdʒəˈneɪʃən
@@ -81780,7 +81780,7 @@ orourke	ɚˈʊrk
 orozco	ɔˈroʊzkoʊ
 orpah	ˈɔrpɑ
 orphan	ˈɔrfən
-orphanage	ˈɔrfənədʒ
+orphanage	ˈɔrfənɪdʒ
 orphanages	ˈɔrfənɪdʒɪz
 orphaned	ˈɔrfənd
 orphaning	ˈɔrfənɪŋ
@@ -81828,16 +81828,16 @@ orthoclase	ˈɔrθəˌkleɪs
 orthodontia	ˌɔrθəˈdɑntʃiə
 orthodontic	ˌɔrθəˈdɑntɪk
 orthodontics	ˌɔrθəˈdɑntɪks
-orthodontist	ˌɔrθəˈdɑntəst
-orthodontist's	ˌɔrθəˈdɑntəsts
-orthodontists	ˌɔrθəˈdɑntəsts
+orthodontist	ˌɔrθəˈdɑntɪst
+orthodontist's	ˌɔrθəˈdɑntɪsts
+orthodontists	ˌɔrθəˈdɑntɪsts
 orthodox	ˈɔrθəˌdɑks
 orthodoxy	ˈɔrθəˌdɑksi
 orthogonal	ɔrˈθɔɡənəl
 orthography	ɔrˈθɑɡrəfi
 orthopedic	ˌɔrθəˈpidɪk
-orthopedist	ˌɔrθəˈpidəst
-orthopedists	ˌɔrθəˈpidəsts
+orthopedist	ˌɔrθəˈpidɪst
+orthopedists	ˌɔrθəˈpidɪsts
 ortis	ˈɔrtɪs
 ortiz	ˌɔrˈtiz
 ortlieb	ˈɔrtˌlib
@@ -81868,7 +81868,7 @@ orzechowski	ɔrzɪˈhɔfski
 orzel	ˈɔrzəl
 os	ˈɑs
 osage	oʊˈseɪdʒ
-osages	oʊˈseɪdʒəz
+osages	oʊˈseɪdʒɪz
 osaka	oʊˈsɑkə
 osake	oʊˈsɑki
 osaki	oʊˈsɑki
@@ -81895,7 +81895,7 @@ oscars	ˈɔskɚz
 oscarson	ˈɑskɑrsən
 osceola	ˌɔskiˈoʊlə
 oscillate	ˈɑsəˌleɪt
-oscillated	ˈɑsəˌleɪtəd
+oscillated	ˈɑsəˌleɪtɪd
 oscillates	ˈɑsəˌleɪts
 oscillating	ˈɑsəˌleɪtɪŋ
 oscillation	ˌɑsəˈleɪʃən
@@ -82123,7 +82123,7 @@ oui	ˈwi
 ouimet	wiˈmɛt
 ouimette	wiˈmɛt
 ounce	ˈaʊns
-ounces	ˈaʊnsəz
+ounces	ˈaʊnsɪz
 ounsted	ˈaʊnˌstɛd
 our	ˈaʊɚ
 ourada	oʊʊˈrɑdə
@@ -82141,11 +82141,11 @@ out	ˈaʊt
 out's	ˈaʊts
 out-mode	ˈaʊtˈmoʊd
 out-moded	ˈaʊtˈmoʊdɪd
-outage	ˈaʊtədʒ
+outage	ˈaʊtɪdʒ
 outages	ˈaʊtɪdʒɪz
 outback	ˈaʊtˌbæk
 outbid	ˈaʊtˌbɪd
-outbidded	ˈaʊtˌbɪdəd
+outbidded	ˈaʊtˌbɪdɪd
 outbidding	ˈaʊtˌbɪdɪŋ
 outbids	ˈaʊtˌbɪdz
 outboard	ˈaʊtˌbɔrd
@@ -82181,7 +82181,7 @@ outdone	ˈaʊtˈdʌn
 outdoor	ˈaʊtˌdɔr
 outdoors	ˈaʊtˈdɔrz
 outdoorsman	ˈaʊtˈdɔrzmən
-outed	ˈaʊtəd
+outed	ˈaʊtɪd
 outen	ˈaʊtən
 outer	ˈaʊtɚ
 outermost	ˈaʊtɚˌmoʊst
@@ -82960,12 +82960,12 @@ pacing	ˈpeɪsɪŋ
 pacini	pɑˈtʃini
 pacino	pəˈsinoʊ
 pack	ˈpæk
-package	ˈpækədʒ
+package	ˈpækɪdʒ
 package's	ˈpækɪdʒɪz
 packaged	ˈpækɪdʒd
 packager	ˈpækɪdʒɚ
 packagers	ˈpækɪdʒɚz
-packages	ˈpækədʒəz
+packages	ˈpækɪdʒɪz
 packaging	ˈpækɪdʒɪŋ
 packard	ˈpækɚd
 packard's	ˈpækɚdz
@@ -83059,7 +83059,7 @@ pagemaker	ˈpeɪdʒˌmeɪkɚ
 pagenkopf	ˈpæɡənkɔpf
 pager	ˈpeɪdʒɚ
 pagers	ˈpeɪdʒɚz
-pages	ˈpeɪdʒəz
+pages	ˈpeɪdʒɪz
 paget	ˈpædʒət
 pagett	ˈpædʒət
 pagette	ˌpæˈdʒɛt
@@ -83148,9 +83148,9 @@ pakula	pəˈkulə
 pakulski	pəˈkʌlski
 pal	ˈpæl
 pal's	ˈpælz
-palace	ˈpæləs
-palace's	ˈpæləsəz
-palaces	ˈpæləsəz
+palace	ˈpælɪs
+palace's	ˈpæləsɪz
+palaces	ˈpælɪsɪz
 palacio	pəˈleɪsioʊ
 palacios	pɑlɑˈsioʊz
 paladin	ˈpælədɪn
@@ -83226,7 +83226,7 @@ pallets	ˈpæləts
 pallett	ˈpælət
 palliative	ˈpæliətɪv
 palliatives	ˈpæliətɪvz
-pallid	ˈpæləd
+pallid	ˈpælɪd
 pallidotomy	ˌpælɪˈdɔtəmi
 pallo	ˈpæloʊ
 pallone	pɑˈloʊni
@@ -83356,7 +83356,7 @@ pandered	ˈpændɚd
 pandering	ˈpændɚɪŋ
 pandey	ˈpɑnˌdeɪ
 pandick	ˈpænˌdɪk
-pandit	ˈpʌndət
+pandit	ˈpʌndɪt
 pando	ˈpɑndoʊ
 pandolfi	pɑnˈdoʊlfi
 pandolfo	pɑnˈdoʊlfoʊ
@@ -83371,7 +83371,7 @@ panel	ˈpænəl
 panel's	ˈpænəlz
 paneled	ˈpænəld
 paneling	ˈpænəlɪŋ
-panelist	ˈpænələst
+panelist	ˈpænəlɪst
 panelists	ˈpænəlɪsts
 panelization	ˈpænələˈzeɪʃən
 panelize	ˈpænəˌlaɪz
@@ -83703,7 +83703,7 @@ parekh	ˈpɑrɪk
 parella	pɑˈrɛlə
 parent	ˈpɛrənt
 parent's	ˈpɛrənts
-parentage	ˈpɛrəntədʒ
+parentage	ˈpɛrəntɪdʒ
 parental	pɚˈɛntəl
 parente	pɑˈrɛnti
 parenteau	pɑˈrɛntoʊ
@@ -83889,7 +83889,7 @@ parsley	ˈpɑrsli
 parslow	ˈpɑrˌsloʊ
 parson	ˈpɑrsən
 parsonage	ˈpɑrsənɪdʒ
-parsonages	ˈpɑrsənɪdʒəz
+parsonages	ˈpɑrsənɪdʒɪz
 parsons	ˈpɑrsənz
 parsow	ˈpɑrsoʊ
 part	ˈpɑrt
@@ -84028,8 +84028,8 @@ pass	ˈpæs
 passable	ˈpæsəbəl
 passably	ˈpæsəbli
 passafiume	pɑsɑˈfium
-passage	ˈpæsədʒ
-passages	ˈpæsədʒəz
+passage	ˈpæsɪdʒ
+passages	ˈpæsɪdʒɪz
 passageway	ˈpæsədʒˌweɪ
 passaic	pəˈseɪɪk
 passalacqua	ˌpæsəˈlækwə
@@ -84056,7 +84056,7 @@ passero	pɑˈsɛroʊ
 passers	ˈpæsɚz
 passers-by	ˈpæsɚzˌbaɪ
 passersby	ˈpæsɚzbi
-passes	ˈpæsəz
+passes	ˈpæsɪz
 passey	ˈpæsi
 passim	pæˈsim
 passing	ˈpæsɪŋ
@@ -84096,7 +84096,7 @@ pasteurized	ˈpæstʃɚˌaɪzd
 pasteurizes	ˈpæstʃɚˌaɪzɪz
 pasteurizing	ˈpæstʃɚˌaɪzɪŋ
 pastiche	ˌpæˈstiʃ
-pastiches	ˌpæˈstiʃəz
+pastiches	ˌpæˈstiʃɪz
 pastime	ˈpæˌstaɪm
 pastimes	ˈpæˌstaɪmz
 pasting	ˈpeɪstɪŋ
@@ -84136,7 +84136,7 @@ patch	ˈpætʃ
 patched	ˈpætʃt
 patchell	ˈpætʃəl
 patchen	ˈpætʃən
-patches	ˈpætʃəz
+patches	ˈpætʃɪz
 patchett	ˈpætʃɪt
 patchin	ˈpætʃɪn
 patching	ˈpætʃɪŋ
@@ -84187,8 +84187,8 @@ pathologic	ˌpæθəˈlɑdʒɪk
 pathological	ˌpæθəˈlɑdʒɪkəl
 pathologically	ˌpæθəˈlɑdʒɪkli
 pathologies	pəˈθɑlədʒiz
-pathologist	pəˈθɑlədʒəst
-pathologists	pəˈθɑlədʒəsts
+pathologist	pəˈθɑlədʒɪst
+pathologists	pəˈθɑlədʒɪsts
 pathology	pəˈθɑlədʒi
 pathos	ˈpeɪθɑs
 paths	ˈpæðz
@@ -84259,7 +84259,7 @@ patrone	pɑˈtroʊni
 patroness	ˈpeɪtrənəs
 patronize	ˈpeɪtrəˌnaɪz
 patronized	ˈpeɪtrəˌnaɪzd
-patronizes	ˈpeɪtrəˌnaɪzəz
+patronizes	ˈpeɪtrəˌnaɪzɪz
 patronizing	ˈpeɪtrəˌnaɪzɪŋ
 patrons	ˈpeɪtrənz
 patronym	ˌpætrəˈnɪm
@@ -84341,7 +84341,7 @@ pauper	ˈpɔpɚ
 paupers	ˈpɔpɚz
 pause	ˈpɔz
 paused	ˈpɔzd
-pauses	ˈpɔzəz
+pauses	ˈpɔzɪz
 pausing	ˈpɔzɪŋ
 paustian	ˈpɔztʃɪn
 pautler	ˈpaʊtəlɚ
@@ -84497,7 +84497,7 @@ peacenik	ˈpiˌsnɪk
 peacetime	ˈpiˌstaɪm
 peach	ˈpitʃ
 peacher	ˈpitʃɚ
-peaches	ˈpitʃəz
+peaches	ˈpitʃɪz
 peachey	ˈpitʃi
 peachtree	ˈpitʃˌtri
 peachy	ˈpitʃi
@@ -84686,7 +84686,7 @@ peeples	ˈpipəlz
 peeps	ˈpips
 peer	ˈpɪr
 peer-to-peer	ˈpɪrtuˈpɪr
-peerage	ˈpɪrədʒ
+peerage	ˈpɪrɪdʒ
 peered	ˈpɪrd
 peering	ˈpirɪŋ
 peerless	ˈpɪrlɪs
@@ -85091,7 +85091,7 @@ perceives	pɚˈsivz
 perceiving	pɚˈsivɪŋ
 percell	pɚˈsɛl
 percent	pɚˈsɛnt
-percentage	pɚˈsɛntədʒ
+percentage	pɚˈsɛntɪdʒ
 percentages	pɚˈsɛntɪdʒɪz
 percentile	pɚˈsɛnˌtaɪl
 percentiles	pɚˈsɛnˌtaɪlz
@@ -85158,8 +85158,8 @@ perfected	pɚˈfɛktɪd
 perfecting	pɚˈfɛktɪŋ
 perfection	pɚˈfɛkʃən
 perfectionism	pɚˈfɛkʃəˌnɪzəm
-perfectionist	pɚˈfɛkʃənəst
-perfectionists	pɚˈfɛkʃənəsts
+perfectionist	pɚˈfɛkʃənɪst
+perfectionists	pɚˈfɛkʃənɪsts
 perfectly	ˈpɝfəktli
 perfetti	pɚˈfɛti
 perfetto	pɚˈfɛtoʊ
@@ -85174,7 +85174,7 @@ perforce	pɚˈfɔrs
 perform	pɚˈfɔrm
 performa	pɚˈfɔrmə
 performance	pɚˈfɔrməns
-performances	pɚˈfɔrmənsəz
+performances	pɚˈfɔrmənsɪz
 performative	pɚˈfɔrmətɪv
 performatives	pɚˈfɔrmətɪvz
 performed	pɚˈfɔrmd
@@ -85552,7 +85552,7 @@ peso's	ˈpeɪsoʊz
 pesola	pɛˈsoʊlə
 pesos	ˈpeɪsoʊz
 pessimism	ˈpɛsəˌmɪzəm
-pessimist	ˈpɛsəməst
+pessimist	ˈpɛsəmɪst
 pessimistic	ˌpɛsəˈmɪstɪk
 pessimists	ˈpɛsəmɪsts
 pessin	ˈpɛsɪn
@@ -85892,7 +85892,7 @@ pharynx	ˈfɛrɪŋks
 phase	ˈfeɪz
 phased	ˈfeɪzd
 phaseout	ˈfeɪˌzaʊt
-phases	ˈfeɪzəz
+phases	ˈfeɪzɪz
 phasing	ˈfeɪzɪŋ
 phd	ˈpiˌeɪtʃˈdi
 pheasant	ˈfɛzənt
@@ -85945,7 +85945,7 @@ philandering	ˌfaɪˈlændɚɪŋ
 philantha	fɪˈlænθə
 philanthropic	ˌfɪlənˈθrɑpɪk
 philanthropies	fəˈlænθrəpiz
-philanthropist	fəˈlænθrəpəst
+philanthropist	fəˈlænθrəpɪst
 philanthropists	fɪˈlænθrəpɪsts
 philanthropy	fɪˈlænθrəpi
 philatelic	fɪləˈtɛlək
@@ -86108,7 +86108,7 @@ photographic	ˌfoʊtəˈɡræfɪk
 photographing	ˈfoʊtəˌɡræfɪŋ
 photographs	ˈfoʊtəˌɡræfs
 photography	fəˈtɑɡrəfi
-photojournalist	ˌfoʊtoʊˈdʒɝnələst
+photojournalist	ˌfoʊtoʊˈdʒɝnəlɪst
 photometer	fəˈtɑmɪtɚ
 photon	ˈfoʊˌtɑn
 photons	ˈfoʊˌtɑnz
@@ -86131,7 +86131,7 @@ php	ˈpiˈeɪtʃˈpi
 phrase	ˈfreɪz
 phrased	ˈfreɪzd
 phraseology	ˌfreɪziˈɔlɔdʒi
-phrases	ˈfreɪzəz
+phrases	ˈfreɪzɪz
 phrasing	ˈfreɪzɪŋ
 phrygian	ˈfrɪdʒiən
 phu	ˈfu
@@ -86175,9 +86175,9 @@ piacentini	piɑtʃɛnˈtini
 piaget	ˌpiəˈʒeɪ
 piaget's	ˌpiəˈʒeɪz
 piana	piˈænə
-pianist	piˈænəst
-pianist's	piˈænəsts
-pianists	piˈænəsts
+pianist	piˈænɪst
+pianist's	piˈænɪsts
+pianists	piˈænɪsts
 pianka	piˈɑŋkə
 piano	piˈænoʊ
 piano's	piˈænoʊz
@@ -86317,7 +86317,7 @@ piebald	ˈpaɪˌbɔld
 piece	ˈpis
 pieced	ˈpist
 piecemeal	ˈpiˌsmil
-pieces	ˈpisəz
+pieces	ˈpisɪz
 piecework	ˈpiˌswɝk
 piech	ˈpitʃ
 piech's	ˈpitʃɪz
@@ -86473,7 +86473,7 @@ pilgram	ˈpɪlɡrəm
 pilgreen	pɪlˈɡrin
 pilgrim	ˈpɪlɡrəm
 pilgrim's	ˈpɪlɡrəmz
-pilgrimage	ˈpɪlɡrəmədʒ
+pilgrimage	ˈpɪlɡrəmɪdʒ
 pilgrimages	ˈpɪlɡrəmɪdʒɪz
 pilgrims	ˈpɪlɡrəmz
 piling	ˈpaɪlɪŋ
@@ -86903,11 +86903,11 @@ placencia	plɑˈtʃɛntʃə
 placenta	pləˈsɛntə
 placentia	pləˈsɛnʃə
 placer	ˈplæsɚ
-places	ˈpleɪsəz
+places	ˈpleɪsɪz
 placeta	pləˈseɪtə
 placetas	pləˈseɪtəz
 placeway	ˈpleɪˌsweɪ
-placid	ˈplæsəd
+placid	ˈplæsɪd
 placid's	ˈplæsɪdz
 placida	plɑˈtʃidə
 placidly	ˈplæsɪdli
@@ -87065,8 +87065,8 @@ plato	ˈpleɪtoʊ
 plato's	ˈpleɪtoʊz
 platona	plɑˈtoʊnə
 platonic	pləˈtɑnɪk
-platonist	ˈpleɪtənəst
-platonists	ˈpleɪtənəsts
+platonist	ˈpleɪtənɪst
+platonists	ˈpleɪtənɪsts
 platoon	pləˈtun
 platoons	pləˈtunz
 platt	ˈplæt
@@ -87309,8 +87309,8 @@ plugins	ˈplʌɡɪnz
 plugs	ˈplʌɡz
 plum	ˈplʌm
 plum's	ˈplʌmz
-plumage	ˈplumədʒ
-plumages	ˈplumədʒəz
+plumage	ˈplumɪdʒ
+plumages	ˈplumɪdʒɪz
 plumb	ˈplʌm
 plumbed	ˈplʌmd
 plumber	ˈplʌmɚ
@@ -87589,7 +87589,7 @@ polecats	ˈpoʊlˌkæts
 polek	ˈpoʊlɛk
 polemic	pəˈlɛmɪk
 polemical	pəˈlɛməkəl
-polemicist	pəˈlɛməsəst
+polemicist	pəˈlɛməsɪst
 polemics	poʊˈlɛmɪks
 polen	ˈpoʊlən
 poles	ˈpoʊlz
@@ -87785,7 +87785,7 @@ polymerase	ˈpɑˌlɪmɚˌeɪs
 polymerization	ˌpɑlɪmɚəˈzeɪʃən
 polymerize	ˈpɑlɪmɚˌaɪz
 polymerized	ˈpɑlɪmɚˌaɪzd
-polymerizes	ˈpɑlɪmɚˌaɪzəz
+polymerizes	ˈpɑlɪmɚˌaɪzɪz
 polymers	ˈpɑlɪmɚz
 polymorph	ˈpɑˌliˌmɔrf
 polymorphic	ˌpɑˌliˈmɔrfɪk
@@ -88031,7 +88031,7 @@ populating	ˈpɑpjəˌleɪtɪŋ
 population	ˌpɑpjəˈleɪʃən
 populations	ˌpɑpjəˈleɪʃənz
 populism	ˈpɑpjəˌlɪzəm
-populist	ˈpɑpjələst
+populist	ˈpɑpjəlɪst
 populists	ˈpɑpjəlɪsts
 populous	ˈpɑpjələs
 popup	ˈpɑˌpʌp
@@ -88048,7 +88048,7 @@ porcelli	pɔrˈtʃɛli
 porcello	pɔrˈtʃɛloʊ
 porch	ˈpɔrtʃ
 porcher	ˈpɔrtʃɚ
-porches	ˈpɔrtʃəz
+porches	ˈpɔrtʃɪz
 porchia	ˈpɔrkiə
 porco	ˈpɔrkoʊ
 porcupine	ˈpɔrkjəˌpaɪn
@@ -88075,8 +88075,8 @@ pornography	pɔrˈnɑɡrəfi
 porous	ˈpɔrəs
 porphyritic	ˌpɔrfɚˈɪtɪk
 porphyry	ˈpɔrfɚi
-porpoise	ˈpɔrpəs
-porpoises	ˈpɔrpəsəz
+porpoise	ˈpɔrpɪs
+porpoises	ˈpɔrpɪsɪz
 porr	ˈpɔr
 porras	ˈpɔrɑz
 porrazzo	pɔˈrɑzoʊ
@@ -88101,7 +88101,7 @@ portability	ˌpɔrtəˈbɪlɪti
 portable	ˈpɔrtəbəl
 portables	ˈpɔrtəbəlz
 portadown	ˈpɔrtədaʊn
-portage	ˈpɔrtədʒ
+portage	ˈpɔrtɪdʒ
 portal	ˈpɔrtəl
 portales	pɔrˈtɑlɛs
 portals	ˈpɔrtəlz
@@ -88153,8 +88153,8 @@ portner	ˈpɔrtnɚ
 portney	ˈpɔrtni
 portnoy	ˈpɔrtnɔɪ
 porto	ˈpɔrtoʊ
-portrait	ˈpɔrtrət
-portraits	ˈpɔrtrəts
+portrait	ˈpɔrtrɪt
+portraits	ˈpɔrtrɪts
 portray	pɔrˈtreɪ
 portrayal	pɔrˈtreɪəl
 portrayals	pɔrˈtreɪəlz
@@ -88182,15 +88182,15 @@ poseidon	pəˈsaɪdən
 poseidon's	pəˈsaɪdənz
 posen	ˈpoʊzən
 poser	ˈpoʊzɚ
-poses	ˈpoʊzəz
+poses	ˈpoʊzɪz
 poseur	ˈpoʊzɚ
 poseurs	ˈpoʊzɚz
 posey	ˈpoʊzi
 posh	ˈpɑʃ
 poshard	ˈpɑʃɚd
 posing	ˈpoʊzɪŋ
-posit	ˈpɑzət
-posited	ˈpɑzətɪd
+posit	ˈpɑzɪt
+posited	ˈpɑzɪtɪd
 position	pəˈzɪʃən
 positioned	pəˈzɪʃənd
 positioning	pəˈzɪʃənɪŋ
@@ -88201,7 +88201,7 @@ positives	ˈpɑzətɪvz
 positivism	ˈpɑzətɪˌvɪzəm
 positron	ˈpɑzəˌtrɑn
 positrons	ˈpɑzəˌtrɑnz
-posits	ˈpɑzəts
+posits	ˈpɑzɪts
 posluns	ˈpɔzlənz
 posluszny	pəˈslʌʃni
 posner	ˈpoʊznɚ
@@ -88215,7 +88215,7 @@ possehl	ˈpɑsəl
 posses	ˈpɑsiz
 possess	pəˈzɛs
 possessed	pəˈzɛst
-possesses	pəˈzɛsəz
+possesses	pəˈzɛsɪz
 possessing	pəˈzɛsɪŋ
 possession	pəˈzɛʃən
 possessions	pəˈzɛʃənz
@@ -88233,7 +88233,7 @@ post's	ˈpoʊsts
 post-attack	ˈpoʊstəˈtæk
 post-mortem	poʊstˈmɔrtɛm
 post-traumatic	ˌpoʊstrɔˈmætɪk
-postage	ˈpoʊstədʒ
+postage	ˈpoʊstɪdʒ
 postal	ˈpoʊstəl
 postal's	ˈpoʊstəlz
 postcard	ˈpoʊstˌkɑrd
@@ -88359,7 +88359,7 @@ potsdam	ˈpɑtsˌdæm
 potshot	ˈpɑˌʃɑt
 potshots	ˈpɑˌtʃɑts
 pott	ˈpɑt
-pottage	ˈpɑtədʒ
+pottage	ˈpɑtɪdʒ
 pottebaum	ˈpɑtbaʊm
 potted	ˈpɑtɪd
 potteiger	ˈpɑtaɪɡɚ
@@ -88381,7 +88381,7 @@ potvin	ˈpɑtvɪn
 pou	ˈpu
 pouch	ˈpaʊtʃ
 poucher	ˈpaʊtʃɚ
-pouches	ˈpaʊtʃəz
+pouches	ˈpaʊtʃɪz
 poudrier	ˈpaʊdɚiɚ
 pough	ˈpaʊ
 poughkeepsie	pəˈkɪpsi
@@ -88395,8 +88395,8 @@ poulos	ˈpuləs
 poulsen	ˈpaʊlsən
 poulson	ˈpaʊlsən
 poulter	ˈpoʊltɚ
-poultice	ˈpoʊltəs
-poultices	ˈpoʊltəsɪz
+poultice	ˈpoʊltɪs
+poultices	ˈpoʊltɪsɪz
 poulton	ˈpaʊltən
 poultry	ˈpoʊltri
 pounce	ˈpaʊns
@@ -88504,9 +88504,9 @@ practicable	ˈpræktəkəbəl
 practical	ˈpræktəkəl
 practicality	ˌpræktɪˈkæləti
 practically	ˈpræktɪkli
-practice	ˈpræktəs
+practice	ˈpræktɪs
 practiced	ˈpræktəst
-practices	ˈpræktəsəz
+practices	ˈpræktɪsɪz
 practicing	ˈpræktəsɪŋ
 practise	ˈpræktɪs
 practised	ˈpræktɪst
@@ -88535,7 +88535,7 @@ prairie's	ˈprɛriz
 prairies	ˈpreɪriz
 praise	ˈpreɪz
 praised	ˈpreɪzd
-praises	ˈpreɪzəz
+praises	ˈpreɪzɪz
 praiseworthy	ˈpreɪzˌwɝði
 praising	ˈpreɪzɪŋ
 prakash	prɑˈkɑʃ
@@ -88606,7 +88606,7 @@ preakness	ˈpriknəs
 preamble	priˈæmbəl
 prearrange	ˌpriɚˈeɪndʒ
 prearranged	ˌpriɚˈeɪndʒd
-prearranges	ˌpriɚˈeɪndʒəz
+prearranges	ˌpriɚˈeɪndʒɪz
 prearranging	ˌpriɚˈeɪndʒɪŋ
 preas	ˈpriz
 prebble	ˈprɛbəl
@@ -88643,7 +88643,7 @@ precinct	ˈpriˌsɪŋkt
 precincts	ˈpriˌsɪŋkts
 precious	ˈprɛʃəs
 precip	ˈprɛsɪp
-precipice	ˈprɛsəpəs
+precipice	ˈprɛsəpɪs
 precipitate	prɪˈsɪpɪˌteɪt
 precipitated	prɪˈsɪpɪˌteɪtɪd
 precipitating	prɪˈsɪpəˌteɪtɪŋ
@@ -88751,7 +88751,7 @@ prefabricate	priˈfæbrɪˌkeɪt
 prefabricated	priˈfæbrɪˌkeɪtɪd
 prefabrication	ˌpriˌfæbrəˈkeɪʃən
 prefabs	ˈpriˈfæbz
-preface	ˈprɛfəs
+preface	ˈprɛfɪs
 prefaced	ˈprɛfəst
 prefect	ˈpriˌfɛkt
 prefectural	priˈfɛktʃɚəl
@@ -88828,7 +88828,7 @@ premiers	prɛˈmɪrz
 premiership	prɛˈmɪrˌʃɪp
 premise	ˈprɛmɪs
 premised	ˈprɛməst
-premises	ˈprɛməsəz
+premises	ˈprɛmɪsɪz
 premium	ˈprimiəm
 premiums	ˈprimiəmz
 premo	ˈprɛmoʊ
@@ -88856,7 +88856,7 @@ preordained	ˌpriɔrˈdeɪnd
 preordered	ˌpriɔrdɚd
 preorders	ˌpriˈɔrdɚz
 prep	ˈprɛp
-prepackage	priˈpækədʒ
+prepackage	priˈpækɪdʒ
 prepackaged	priˈpækədʒd
 prepaid	priˈpeɪd
 preparation	ˌprɛpɚˈeɪʃən
@@ -88977,7 +88977,7 @@ pressed	ˈprɛst
 pressel	ˈprɛsəl
 presser	ˈprɛsɚ
 presser's	ˈprɛsɚz
-presses	ˈprɛsəz
+presses	ˈprɛsɪz
 pressey	ˈprɛsi
 pressing	ˈprɛsɪŋ
 pressler	ˈprɛslɚ
@@ -89127,7 +89127,7 @@ price's	ˈpraɪsɪz
 priced	ˈpraɪst
 priceless	ˈpraɪsləs
 pricer	ˈpraɪsɚ
-prices	ˈpraɪsəz
+prices	ˈpraɪsɪz
 pricey	ˈpraɪsi
 prichard	ˈprɪtʃɚd
 prichett	ˈprɪtʃɪt
@@ -89219,12 +89219,12 @@ primo's	ˈpriˌmoʊz
 primordial	prɪˈmɔrdiəl
 primp	ˈprɪmp
 primrose	ˈprɪmˌroʊz
-primroses	ˈprɪmˌroʊzəz
+primroses	ˈprɪmˌroʊzɪz
 primus	ˈpraɪməs
 prince	ˈprɪns
 prince's	ˈprɪnsɪz
 princely	ˈprɪnsli
-princes	ˈprɪnsəz
+princes	ˈprɪnsɪz
 princess	ˈprɪnsɛs
 princess'	ˈprɪnsɛs
 princess's	ˈprɪnsɛsɪz
@@ -89340,7 +89340,7 @@ privett	ˈprɪvɪt
 privette	prɪˈvɛt
 privilege	ˈprɪvlədʒ
 privileged	ˈprɪvlədʒd
-privileges	ˈprɪvlədʒəz
+privileges	ˈprɪvlədʒɪz
 privitera	priviˈtɛrə
 privott	ˈprɪvət
 privy	ˈprɪvi
@@ -89349,7 +89349,7 @@ priyam	ˈpriəm
 prizant	ˈprizɑnt
 prize	ˈpraɪz
 prized	ˈpraɪzd
-prizes	ˈpraɪzəz
+prizes	ˈpraɪzɪz
 prizm	ˈprɪzəm
 pro	ˈproʊ
 pro's	ˈproʊz
@@ -89404,7 +89404,7 @@ procell	proʊˈsɛl
 proceso	ˌproʊˈsɛsoʊ
 process	ˈprɑˌsɛs
 processed	ˈprɑsɛst
-processes	ˈprɑsɛsəz
+processes	ˈprɑsɛsɪz
 processing	ˈprɑsɛsɪŋ
 procession	prəˈsɛʃən
 processional	prəˈsɛʃənəl
@@ -89476,7 +89476,7 @@ producer	prəˈdusɚ
 producer's	prəˈdusɚz
 producers	prəˈdusɚz
 producers'	prəˈdusɚz
-produces	prəˈdusəz
+produces	prəˈdusɪz
 producing	prəˈdusɪŋ
 product	ˈprɑdəkt
 product's	ˈprɑdəkts
@@ -89528,11 +89528,11 @@ profile	ˈproʊˌfaɪl
 profiled	ˈproʊˌfaɪld
 profiles	ˈproʊˌfaɪlz
 profiling	ˈproʊˌfaɪlɪŋ
-profit	ˈprɑfət
+profit	ˈprɑfɪt
 profitability	ˌprɑfɪtəˈbɪlɪti
 profitable	ˈprɑfətəbəl
 profitably	ˈprɑfətəbli
-profited	ˈprɑfətəd
+profited	ˈprɑfɪtɪd
 profiteer	ˌprɑfəˈtɪr
 profiteering	ˌprɑfəˈtɪrɪŋ
 profiteers	ˌprɑfəˈtɪrz
@@ -89577,7 +89577,7 @@ programs	ˈproʊˌɡræmz
 programs'	ˈproʊˌɡræmz
 progress	ˈprɑˌɡrɛs
 progressed	prəˈɡrɛst
-progresses	ˈprɑˌɡrɛsəz
+progresses	ˈprɑˌɡrɛsɪz
 progressing	prəˈɡrɛsɪŋ
 progression	prəˈɡrɛʃən
 progressive	prəˈɡrɛsɪv
@@ -89585,8 +89585,8 @@ progressively	prɑˈɡrɛsɪvli
 progressives	prɑˈɡrɛsɪvz
 progressivity	ˌprɑɡrɛˈsɪvəti
 prohaska	prəˈhɑskə
-prohibit	proʊˈhɪbət
-prohibited	proʊˈhɪbətəd
+prohibit	proʊˈhɪbɪt
+prohibited	proʊˈhɪbɪtɪd
 prohibiting	proʊˈhɪbətɪŋ
 prohibition	ˌproʊəˈbɪʃən
 prohibition's	ˌproʊəˈbɪʃənz
@@ -89594,12 +89594,12 @@ prohibitions	ˌproʊəˈbɪʃənz
 prohibitive	proʊˈhɪbətɪv
 prohibitively	proʊˈhɪbətɪvli
 prohibitory	proʊˈhɪbəˌtɔri
-prohibits	proʊˈhɪbəts
+prohibits	proʊˈhɪbɪts
 proia	ˈproʊjə
 proietti	prɔɪˈɛti
 project	ˈprɑdʒɛkt
 project's	ˈprɑdʒɛkts
-projected	prəˈdʒɛktəd
+projected	prəˈdʒɛktɪd
 projectile	prəˈdʒɛktəl
 projectiles	prəˈdʒɛktəlz
 projecting	prəˈdʒɛktɪŋ
@@ -89638,14 +89638,14 @@ prometheus	prəˈmiˌθiəs
 promethium	prəˈmiˌθiəm
 promilacidic	proʊmɪləˈsidɪk
 prominence	ˈprɑmənəns
-prominences	ˈprɑmənənsəz
+prominences	ˈprɑmənənsɪz
 prominent	ˈprɑmənənt
 prominently	ˈprɑmənəntli
 promiscuity	ˌproʊmɪskˈjuəti
 promiscuous	ˈproʊmɪskwəs
-promise	ˈprɑməs
+promise	ˈprɑmɪs
 promised	ˈprɑməst
-promises	ˈprɑməsəz
+promises	ˈprɑmɪsɪz
 promising	ˈprɑməsɪŋ
 promissory	ˈprɑməˌsɔri
 promo	ˈproʊˌmoʊ
@@ -89698,9 +89698,9 @@ proofreading	ˈpruˌfridɪŋ
 proofs	ˈprufs
 prop	ˈprɑp
 propaganda	ˌprɑpəˈɡændə
-propagandist	ˌprɑpəˈɡændəst
+propagandist	ˌprɑpəˈɡændɪst
 propagandistic	ˌprɑpəɡənˈdɪstɪk
-propagandists	ˌprɑpəˈɡændəsts
+propagandists	ˌprɑpəˈɡændɪsts
 propagandize	ˌprɑpəˈɡænˌdaɪz
 propagate	ˈprɑpəˌɡeɪt
 propagated	ˈprɑpəˌɡeɪtɪd
@@ -89852,8 +89852,8 @@ prostitutes	ˈprɑstəˌtuts
 prostitution	ˌprɑstəˈtuʃən
 prostrate	ˈprɑstreɪt
 prostration	prɑˈstreɪʃən
-protagonist	proʊˈtæɡənəst
-protagonists	proʊˈtæɡənəsts
+protagonist	proʊˈtæɡənɪst
+protagonists	proʊˈtæɡənɪsts
 protean	proʊˈtiən
 protease	ˈproʊtiˌeɪz
 protect	prəˈtɛkt
@@ -89919,7 +89919,7 @@ protropin	ˈprɑtrəpɪn
 protrude	proʊˈtrud
 protruding	proʊˈtrudɪŋ
 protuberance	proʊˈtubɚəns
-protuberances	proʊˈtubɚənsəz
+protuberances	proʊˈtubɚənsɪz
 protz	ˈprɑts
 protzman	ˈprɑtsmən
 proud	ˈpraʊd
@@ -89970,7 +89970,7 @@ provigo	ˌproʊˈvɪɡoʊ
 provigo's	proʊˈviɡoʊz
 province	ˈprɑvəns
 province's	ˈprɑvənsɪz
-provinces	ˈprɑvənsəz
+provinces	ˈprɑvənsɪz
 provincetown	ˈprɑvənˌstaʊn
 provincial	prəˈvɪnʃəl
 provincialism	prəˈvɪnʃəˌlɪzəm
@@ -90106,9 +90106,9 @@ psyched	ˈsaɪkt
 psychedelic	ˌsaɪkəˈdɛlɪk
 psyches	ˈsaɪkiz
 psychiatric	ˌsaɪkiˈætrɪk
-psychiatrist	səˈkaɪətrəst
-psychiatrist's	səˈkaɪətrəsts
-psychiatrists	səˈkaɪətrəsts
+psychiatrist	səˈkaɪətrɪst
+psychiatrist's	səˈkaɪətrɪsts
+psychiatrists	səˈkaɪətrɪsts
 psychiatry	saɪˈkaɪətri
 psychic	ˈsaɪkɪk
 psychical	ˈsaɪkɪkəl
@@ -90124,8 +90124,8 @@ psychogenic	ˌsaɪkoʊˈdʒɛnɪk
 psychokinesis	ˌsaɪkoʊkəˈnisəs
 psychological	ˌsaɪkəˈlɑdʒɪkəl
 psychologically	ˌsaɪkəˈlɑdʒɪkli
-psychologist	saɪˈkɑlədʒəst
-psychologists	saɪˈkɑlədʒəsts
+psychologist	saɪˈkɑlədʒɪst
+psychologists	saɪˈkɑlədʒɪsts
 psychology	saɪˈkɑlədʒi
 psychopath	ˈsaɪkoʊˌpæθ
 psychopathic	ˌsaɪkəˈpæθɪk
@@ -90184,7 +90184,7 @@ publisher	ˈpʌblɪʃɚ
 publisher's	ˈpʌblɪʃɚz
 publishers	ˈpʌblɪʃɚz
 publishers'	ˈpʌblɪʃɚz
-publishes	ˈpʌblɪʃəz
+publishes	ˈpʌblɪʃɪz
 publishing	ˈpʌblɪʃɪŋ
 publishing's	ˈpʌblɪʃɪŋz
 publishings	ˈpʌblɪʃɪŋz
@@ -90319,7 +90319,7 @@ pulverized	ˈpʌlvɚˌaɪzd
 pulvermacher	ˈpʌlvɚməkɚ
 puma	ˈpumə
 puma's	pˈjuməz
-pumice	ˈpʌməs
+pumice	ˈpʌmɪs
 pumilia	puˈmiliə
 puming	ˈpumɪŋ
 pummel	ˈpʌməl
@@ -90354,7 +90354,7 @@ puncture	ˈpʌŋktʃɚ
 punctured	ˈpʌŋktʃɚd
 punctures	ˈpʌŋktʃɚz
 puncturing	ˈpʌŋktʃɚɪŋ
-pundit	ˈpʌndət
+pundit	ˈpʌndɪt
 punditry	ˈpʌndətri
 pundits	ˈpʌndɪts
 pundt	ˈpʌnt
@@ -90367,7 +90367,7 @@ punish	ˈpʌnɪʃ
 punishable	ˈpʌnɪʃəbəl
 punished	ˈpʌnɪʃt
 punisher	ˈpʌnɪʃɚ
-punishes	ˈpʌnɪʃəz
+punishes	ˈpʌnɪʃɪz
 punishing	ˈpʌnɪʃɪŋ
 punishingly	ˈpʌnɪʃɪŋli
 punishment	ˈpʌnɪʃmənt
@@ -90413,7 +90413,7 @@ purchaser	ˈpɝtʃəsɚ
 purchaser's	ˈpɝtʃəsɚz
 purchasers	ˈpɝtʃəsɚz
 purchasers'	ˈpɝtʃəsɚz
-purchases	ˈpɝtʃəsəz
+purchases	ˈpɝtʃəsɪz
 purchasing	ˈpɝtʃəsɪŋ
 purdham	ˈpɝdəm
 purdie	ˈpɝdi
@@ -90482,7 +90482,7 @@ purposeful	ˈpɝpəsfəl
 purposefully	ˈpɝpəsfəli
 purposeless	ˈpɝpəsləs
 purposely	ˈpɝpəsli
-purposes	ˈpɝpəsəz
+purposes	ˈpɝpəsɪz
 purr	ˈpɝ
 purring	ˈpɝɪŋ
 purrington	ˈpɝɪŋtən
@@ -90534,7 +90534,7 @@ push-ups	ˈpʊˌʃʌps
 pushed	ˈpʊʃt
 pusher	ˈpʊʃɚ
 pushers	ˈpʊʃɚz
-pushes	ˈpʊʃəz
+pushes	ˈpʊʃɪz
 pushing	ˈpʊʃɪŋ
 pushkin	ˈpʊʃkɪn
 pushover	ˈpʊˌʃoʊvɚ
@@ -90877,7 +90877,7 @@ quenby	ˈkwɛnbi
 quench	ˈkwɛntʃ
 quencher	ˈkwɛntʃɚ
 quenchers	ˈkwɛntʃɚz
-quenches	ˈkwɛntʃəz
+quenches	ˈkwɛntʃɪz
 quenching	ˈkwɛntʃɪŋ
 quennel	ˈkwɛnəl
 quenneville	kweɪneɪˈvɪl
@@ -90948,7 +90948,7 @@ quieted	ˈkwaɪətɪd
 quieter	ˈkwaɪətɚ
 quietest	ˈkwaɪətəst
 quieting	ˈkwaɪətɪŋ
-quietist	ˈkwaɪətəst
+quietist	ˈkwaɪətɪst
 quietly	ˈkwaɪətli
 quietness	ˈkwaɪətnəs
 quiets	ˈkwaɪəts
@@ -91114,10 +91114,10 @@ rabbi	ˈræˌbaɪ
 rabbinic	rəˈbɪnɪk
 rabbinical	rəˈbɪnɪkəl
 rabbis	ˈræˌbaɪz
-rabbit	ˈræbət
+rabbit	ˈræbɪt
 rabbitears	ˈræbɪˈtirz
 rabbitlike	ˈræbətˌlaɪk
-rabbits	ˈræbəts
+rabbits	ˈræbɪts
 rabbitt	ˈræbɪt
 rabble	ˈræbəl
 rabe	ˈreɪb
@@ -91166,7 +91166,7 @@ raceman	ˈreɪsmən
 racemes	reɪˈsimz
 racer	ˈreɪsɚ
 racers	ˈreɪsɚz
-races	ˈreɪsəz
+races	ˈreɪsɪz
 racetrack	ˈreɪˌstræk
 racetracks	ˈreɪˌstræks
 racette	rəˈsɛt
@@ -91516,7 +91516,7 @@ raise	ˈreɪz
 raised	ˈreɪzd
 raiser	ˈreɪzɚ
 raisers	ˈreɪzɚz
-raises	ˈreɪzəz
+raises	ˈreɪzɪz
 raisin	ˈreɪzɪn
 raising	ˈreɪzɪŋ
 raisins	ˈreɪzənz
@@ -91683,7 +91683,7 @@ rancher	ˈræntʃɚ
 ranchera	rɑnˈtʃɛrə
 ranchero	rɑnˈtʃɛroʊ
 ranchers	ˈræntʃɚz
-ranches	ˈræntʃəz
+ranches	ˈræntʃɪz
 ranching	ˈræntʃɪŋ
 ranchland	ˈræntʃlənd
 rancho	ˈræntʃoʊ
@@ -91735,7 +91735,7 @@ ranger	ˈreɪndʒɚ
 ranger's	ˈreɪndʒɚz
 rangers	ˈreɪndʒɚz
 rangers'	ˈreɪndʒɚz
-ranges	ˈreɪndʒəz
+ranges	ˈreɪndʒɪz
 ranging	ˈreɪndʒɪŋ
 rangoon	ræŋˈɡun
 rangoon's	ræŋˈɡunz
@@ -91810,10 +91810,10 @@ raphaela	ˈræfaɪˈɛlə
 raphaelite	ræfˈjɛlaɪt
 raphalian	rəˈfeɪliən
 raphel	ˈræfəl
-rapid	ˈræpəd
+rapid	ˈræpɪd
 rapidity	rəˈpɪdəti
 rapidly	ˈræpədli
-rapids	ˈræpədz
+rapids	ˈræpɪdz
 rapier	ˈreɪpiɚ
 raping	ˈreɪpɪŋ
 rapist	ˈreɪpɪst
@@ -92187,7 +92187,7 @@ reabsorbed	ˌriəbˈzɔrbd
 reach	ˈritʃ
 reachable	ˈritʃəbəl
 reached	ˈritʃt
-reaches	ˈritʃəz
+reaches	ˈritʃɪz
 reaching	ˈritʃɪŋ
 reacquire	riəˈkwaɪr
 reacquired	riəˈkwaɪrd
@@ -92319,7 +92319,7 @@ reams	ˈrimz
 reamy	ˈrimi
 reanalyze	riˈænəˌlaɪz
 reanalyzed	riˈænəˌlaɪzd
-reanalyzes	riˈænəˌlaɪzəz
+reanalyzes	riˈænəˌlaɪzɪz
 reanalyzing	riˈænəˌlaɪzɪŋ
 reaney	ˈrini
 reap	ˈrip
@@ -92553,7 +92553,7 @@ recertify	riˈsɝtəfaɪ
 recertifying	riˈsɝtəfaɪɪŋ
 recess	rɪˈsɛs
 recessed	rɪˈsɛst
-recesses	ˈrisɛsəz
+recesses	ˈrisɛsɪz
 recessing	ˌriˈsɛsɪŋ
 recession	rɪˈsɛʃən
 recession's	ˌriˈsɛʃənz
@@ -92644,7 +92644,7 @@ recognizably	ˈrɛkəɡˌnaɪzəbli
 recognizance	rɪˈkɑnəzəns
 recognize	ˈrɛkəɡˌnaɪz
 recognized	ˈrɛkəɡˌnaɪzd
-recognizes	ˈrɛkəɡˌnaɪzəz
+recognizes	ˈrɛkəɡˌnaɪzɪz
 recognizing	ˈrɛkəɡˌnaɪzɪŋ
 recoil	riˈkɔɪl
 recoiled	riˈkɔɪld
@@ -92966,7 +92966,7 @@ redstone	ˈrɛdˌstoʊn
 redstone's	ˈrɛdˌstoʊnz
 reduce	rəˈdus
 reduced	rəˈdust
-reduces	rəˈdusəz
+reduces	rəˈdusɪz
 reducible	rəˈdusəbəl
 reducing	rəˈdusɪŋ
 reduction	rəˈdʌkʃən
@@ -93213,7 +93213,7 @@ refuse	rəfˈjuz
 refused	rəfˈjuzd
 refusenik	rɪfˈjuznɪk
 refuseniks	rɪfˈjuznɪks
-refuses	rəfˈjuzəz
+refuses	rəfˈjuzɪz
 refusing	rəfˈjuzɪŋ
 refutation	ˌrɛfjuˈteɪʃən
 refute	rɪfˈjut
@@ -93748,7 +93748,7 @@ relinquishes	rɪˈlɪŋkwɪʃɪz
 relinquishing	riˈlɪŋkwɪʃɪŋ
 relish	ˈrɛlɪʃ
 relished	ˈrɛlɪʃt
-relishes	ˈrɛlɪʃəz
+relishes	ˈrɛlɪʃɪz
 relishing	ˈrɛlɪʃɪŋ
 relive	riˈlɪv
 relived	riˈlɪvd
@@ -94389,7 +94389,7 @@ resellers	riˈsɛlɚz
 reselling	riˈsɛlɪŋ
 resells	riˈsɛlz
 resemblance	rɪˈzɛmbləns
-resemblances	riˈzɛmblənsəz
+resemblances	riˈzɛmblənsɪz
 resemble	rɪˈzɛmbəl
 resembled	rɪˈzɛmbəld
 resembles	rɪˈzɛmbəlz
@@ -94583,7 +94583,7 @@ restaurants	ˈrɛstɚˌɑnts
 restaurants'	ˈrɛstɚˌɑnts
 restaurateur	ˌrɛstɚəˈtɝ
 restaurateurs	ˌrɛstɚəˈtɝz
-rested	ˈrɛstəd
+rested	ˈrɛstɪd
 rester	ˈrɛstɚ
 restful	ˈrɛstfəl
 resting	ˈrɛstɪŋ
@@ -94616,7 +94616,7 @@ restraint	rɪˈstreɪnt
 restraints	rɪˈstreɪnts
 restrepo	rɛˈstrɛpoʊ
 restrict	riˈstrɪkt
-restricted	riˈstrɪktəd
+restricted	riˈstrɪktɪd
 restricting	riˈstrɪktɪŋ
 restriction	riˈstrɪkʃən
 restrictions	riˈstrɪkʃənz
@@ -94647,7 +94647,7 @@ resumes	rɪˈzumz
 resuming	rɪˈzumɪŋ
 resumption	rɪˈzʌmpʃən
 resupply	risəˈplaɪ
-resurface	riˈsɝfəs
+resurface	riˈsɝfɪs
 resurfaced	riˈsɝfəst
 resurfacing	riˈsɝfəsɪŋ
 resurgence	riˈsɝdʒəns
@@ -94751,7 +94751,7 @@ retracement	riˈtreɪsmənt
 retracing	riˈtreɪsɪŋ
 retract	riˈtrækt
 retractable	riˈtræktəbəl
-retracted	riˈtræktəd
+retracted	riˈtræktɪd
 retracting	riˈtræktɪŋ
 retraction	riˈtrækʃən
 retracts	riˈtrækts
@@ -94763,7 +94763,7 @@ retread	riˈtrɛd
 retreading	riˈtrɛdɪŋ
 retreads	riˈtrɛdz
 retreat	riˈtrit
-retreated	riˈtritəd
+retreated	riˈtritɪd
 retreating	riˈtritɪŋ
 retreats	riˈtrits
 retrench	riˈtrɛntʃ
@@ -94957,7 +94957,7 @@ revisionist	riˈvɪʒənɪst
 revisionists	riˈvɪʒənɪsts
 revisions	riˈvɪʒənz
 revisit	riˈvɪzɪt
-revisited	riˈvɪzətɪd
+revisited	riˈvɪzɪtɪd
 revisiting	riˈvɪzɪtɪŋ
 revisits	riˈvɪzɪts
 revitalization	ˌriˌvaɪtələˈzeɪʃən
@@ -95105,7 +95105,7 @@ rhett	ˈrɛt
 rheumatic	ruˈmætɪk
 rheumatism	ˈruməˌtɪzəm
 rheumatoid	ˈruməˌtɔɪd
-rheumatologist	ˌruməˈtɑlədʒəst
+rheumatologist	ˌruməˈtɑlədʒɪst
 rheumatology	ˌruməˈtɑlədʒi
 rhew	ˈru
 rhin	ˈrɪn
@@ -95255,7 +95255,7 @@ richer	ˈrɪtʃɚ
 richerd	ˈrɪtʃɚd
 richerson	ˈrɪtʃɚsən
 richert	ˈrɪkɚt
-riches	ˈrɪtʃəz
+riches	ˈrɪtʃɪz
 richesin	ˈrɪkɪsɪn
 richeson	ˈrɪkɪsən
 richest	ˈrɪtʃəst
@@ -95359,7 +95359,7 @@ ridged	ˈrɪdʒd
 ridgefield	ˈrɪdʒˌfild
 ridgell	ˈrɪdʒəl
 ridgely	ˈrɪdʒli
-ridges	ˈrɪdʒəz
+ridges	ˈrɪdʒɪz
 ridgeway	ˈrɪdʒˌweɪ
 ridgewood	ˈrɪdʒˌwʊd
 ridgley	ˈrɪdʒli
@@ -95520,7 +95520,7 @@ rights'	ˈraɪts
 rightward	ˈraɪtwɚd
 rightwing	ˈraɪˌtwɪŋ
 righty	ˈraɪti
-rigid	ˈrɪdʒəd
+rigid	ˈrɪdʒɪd
 rigidities	rɪˈdʒɪdɪtiz
 rigidity	rɪˈdʒɪdəti
 rigidly	ˈrɪdʒɪdli
@@ -95718,7 +95718,7 @@ rise	ˈraɪz
 risen	ˈrɪzən
 risenhoover	ˈrɪsɪnhuvɚ
 riser	ˈraɪzɚ
-rises	ˈraɪzəz
+rises	ˈraɪzɪz
 rish	ˈrɪʃ
 rishel	ˈrɪʃəl
 rishell	ˈrɪʃəl
@@ -95929,7 +95929,7 @@ roarke	ˈrɔrk
 roars	ˈrɔrz
 roarty	ˈrɔrti
 roast	ˈroʊst
-roasted	ˈroʊstəd
+roasted	ˈroʊstɪd
 roaster	ˈroʊstɚ
 roasters	ˈroʊstɚz
 roasting	ˈroʊstɪŋ
@@ -96585,7 +96585,7 @@ rooster	ˈrustɚ
 roosters	ˈrustɚz
 roosting	ˈrustɪŋ
 root	ˈrut
-rooted	ˈrutəd
+rooted	ˈrutɪd
 rooter	ˈrutɚ
 rooters	ˈrutɚz
 rooting	ˈrutɪŋ
@@ -96955,7 +96955,7 @@ roulston	ˈraʊlstən
 round	ˈraʊnd
 round's	ˈraʊndz
 roundabout	ˈraʊndəˌbaʊt
-rounded	ˈraʊndəd
+rounded	ˈraʊndɪd
 rounder	ˈraʊndɚ
 roundhead	ˈraʊndˌhɛd
 roundhouse	ˈraʊndˌhaʊs
@@ -97423,7 +97423,7 @@ rumler	ˈrʌmlɚ
 rumley	ˈrʌmli
 rummage	ˈrʌmɪdʒ
 rummaged	ˈrʌmɪdʒd
-rummages	ˈrʌmɪdʒəz
+rummages	ˈrʌmɪdʒɪz
 rummaging	ˈrʌmɪdʒɪŋ
 rummel	ˈrʌməl
 rummell	ˈrʌməl
@@ -97546,7 +97546,7 @@ rushdie	ˈrʌʃdi
 rushdie's	ˈrʌʃdiz
 rushed	ˈrʌʃt
 rusher	ˈrʌʃɚ
-rushes	ˈrʌʃəz
+rushes	ˈrʌʃɪz
 rushford	ˈrʌʃfɚd
 rushin	ˈrʌʃɪn
 rushing	ˈrʌʃɪŋ
@@ -97923,7 +97923,7 @@ sadie	ˈsædi
 sadie's	ˈseɪdiz
 sadira	sɑˈdɪrə
 sadism	ˈseɪdɪzəm
-sadist	ˈseɪdəst
+sadist	ˈseɪdɪst
 sadistic	səˈdɪstɪk
 sadler	ˈsædlɚ
 sadlier	ˈsædliɚ
@@ -97999,7 +97999,7 @@ sagansky	səˈɡænski
 sagar	sɑˈɡɑr
 sagas	ˈsɑɡəz
 sage	ˈseɪdʒ
-sage's	ˈseɪdʒəz
+sage's	ˈseɪdʒɪz
 sagebrush	ˈseɪdʒˌbrʌʃ
 sagen	ˈsæɡən
 sager	ˈseɪɡɚ
@@ -98289,7 +98289,7 @@ salvador's	ˈsælvəˌdɔrz
 salvadoran	ˈsælvəˌdɔrən
 salvadorans	sælvəˈdɔrənz
 salvadore	sɑlvɑˈdɔreɪ
-salvage	ˈsælvədʒ
+salvage	ˈsælvɪdʒ
 salvageable	ˈsælvɪdʒəbəl
 salvaged	ˈsælvɪdʒd
 salvager	ˈsælvɪdʒɚ
@@ -98732,7 +98732,7 @@ saracino	sɑrɑˈtʃinoʊ
 sarafian	sɚˈeɪfiən
 sarafin	ˈsærəfɪn
 sarafina	ˌsærəˈfinə
-sarage	ˈsærədʒ
+sarage	ˈsærɪdʒ
 sarage's	ˈsærədʒɪz
 sarah	ˈsɛrə
 sarah's	ˈsɛrəz
@@ -98904,8 +98904,8 @@ satire	ˈsæˌtaɪɚ
 satires	ˈsæˌtaɪɚz
 satiric	səˈtɪrɪk
 satirical	səˈtɪrəkəl
-satirist	ˈsætɚəst
-satirists	ˈsætɚəsts
+satirist	ˈsætɚɪst
+satirists	ˈsætɚɪsts
 satirize	ˈsætɚˌaɪz
 satirizes	ˈsætɚˌaɪzɪz
 satirizing	ˈsætɚˌaɪzɪŋ
@@ -98951,7 +98951,7 @@ saucedo	saʊˈseɪdoʊ
 saucepan	ˈsɔˌspæn
 saucer	ˈsɔsɚ
 saucers	ˈsɔsɚz
-sauces	ˈsɔsəz
+sauces	ˈsɔsɪz
 saucier	ˈsɔsiɚ
 saucony	ˈsɔkəni
 saucy	ˈsɔsi
@@ -98993,7 +98993,7 @@ saur	ˈsɔr
 saurer	ˈsaʊɚr
 sauro	ˈsɔroʊ
 saus	ˈsɔz
-sausage	ˈsɔsədʒ
+sausage	ˈsɔsɪdʒ
 sausages	ˈsɔsɪdʒɪz
 sausalito	ˌsɔsəˈlitoʊ
 sause	ˈsɔz
@@ -99011,11 +99011,11 @@ sauvageau	ˈsoʊvəʒoʊ
 sauve	ˈsɔv
 sauvignon	ˌsɔˈvɪnjɑn
 sava	ˈsɑvə
-savage	ˈsævədʒ
+savage	ˈsævɪdʒ
 savaged	ˈsævɪdʒd
 savagely	ˈsævɪdʒli
 savagery	ˈsævɪˌdʒɛri
-savages	ˈsævədʒəz
+savages	ˈsævɪdʒɪz
 savaging	ˈsævɪdʒɪŋ
 savaiko	səˈveɪkoʊ
 savala	sɑˈvɑlə
@@ -100274,7 +100274,7 @@ scicom	ˈsɪˌkɑm
 science	ˈsaɪəns
 science's	ˈsaɪənsɪz
 science-fiction	ˈsaɪənsˌfɪkʃən
-sciences	ˈsaɪənsəz
+sciences	ˈsaɪənsɪz
 sciences'	ˈsaɪənsɪz
 scientific	ˌsaɪənˈtɪfɪk
 scientific's	ˌsaɪənˈtɪfɪks
@@ -100284,8 +100284,8 @@ scientist	ˈsaɪəntɪst
 scientist's	ˈsaɪəntɪsts
 scientists	ˈsaɪəntɪsts
 scientists'	ˈsaɪəntɪsts
-scientologist	ˌsaɪənˈtɑlədʒəst
-scientologists	ˌsaɪənˈtɑlədʒəsts
+scientologist	ˌsaɪənˈtɑlədʒɪst
+scientologists	ˌsaɪənˈtɑlədʒɪsts
 scientology	ˌsaɪənˈtɑlədʒi
 scifres	ˈsaɪfɚz
 scilla	ˈsɪlə
@@ -100476,7 +100476,7 @@ scrappy	ˈskræpi
 scraps	ˈskræps
 scratch	ˈskrætʃ
 scratched	ˈskrætʃt
-scratches	ˈskrætʃəz
+scratches	ˈskrætʃɪz
 scratching	ˈskrætʃɪŋ
 scratchy	ˈskrætʃi
 scrawl	ˈskrɔl
@@ -100732,7 +100732,7 @@ seamons	ˈsimənz
 seams	ˈsimz
 seamster	ˈsimstɚ
 seamstress	ˈsimstrɪs
-seamstresses	ˈsimstrəsəz
+seamstresses	ˈsimstrəsɪz
 seamus	ˈʃeɪməs
 seamy	ˈsimi
 sean	ˈʃɔn
@@ -101163,8 +101163,8 @@ seis	ˈsis
 seiser	ˈsaɪsɚ
 seismic	ˈsaɪzmɪk
 seismological	ˌsaɪzməˈlɔdʒəkəl
-seismologist	ˌsaɪzˈmɑlədʒəst
-seismologists	ˌsaɪzˈmɑlədʒəsts
+seismologist	ˌsaɪzˈmɑlədʒɪst
+seismologists	ˌsaɪzˈmɑlədʒɪsts
 seismology	ˌsaɪzˈmɑlədʒi
 seita	ˈseɪtə
 seitel	ˈsiˌtɛl
@@ -101274,7 +101274,7 @@ self-perpetuate	ˌsɛlfpɚˈpɛtʃuˌeɪt
 self-perpetuating	ˌsɛlfpɚˈpɛtʃuˌeɪtɪŋ
 self-perpetuation	ˌsɛlfpɚˌpɛtʃuˈeɪʃən
 self-pollinate	ˌsɛlfˈpɑləˌneɪt
-self-portrait	ˌsɛlfˈpɔrtrət
+self-portrait	ˌsɛlfˈpɔrtrɪt
 self-professed	ˌsɛlfprəˈfɛst
 self-replicate	ˌsɛlˈfrɛplɪˌkeɪt
 self-replicates	ˌsɛlˈfrɛplɪˌkeɪts
@@ -101561,7 +101561,7 @@ sentell	ˈsɛntəl
 sentelle	sɛnˈtɛl
 sentence	ˈsɛntəns
 sentenced	ˈsɛntənst
-sentences	ˈsɛntənsəz
+sentences	ˈsɛntənsɪz
 sentencing	ˈsɛntənsɪŋ
 senter	ˈsɛntɚ
 senters	ˈsɛntɚz
@@ -101631,7 +101631,7 @@ sequeira	seɪˈkwɛrə
 sequel	ˈsikwəl
 sequels	ˈsikwəlz
 sequence	ˈsikwəns
-sequences	ˈsikwənsəz
+sequences	ˈsikwənsɪz
 sequencing	ˈsikwənsɪŋ
 sequent	ˈsikwənt
 sequential	səˈkwɛnʃəl
@@ -101775,7 +101775,7 @@ servello	sɚˈvɛloʊ
 server	ˈsɝvɚ
 servers	ˈsɝvɚz
 serves	ˈsɝvz
-service	ˈsɝvəs
+service	ˈsɝvɪs
 service's	ˈsɝvɪsɪz
 serviceable	ˈsɝvəsəbəl
 serviced	ˈsɝvɪst
@@ -101784,7 +101784,7 @@ servicemaster	ˈsɝvɪˌsmæstɚ
 servicemen	ˈsɝvəsmɛn
 servicemen's	ˈsɝvɪsmɛnz
 servicer	ˈsɝvɪsɚ
-services	ˈsɝvəsəz
+services	ˈsɝvɪsɪz
 services'	ˈsɝvɪsɪz
 servicing	ˈsɝvɪsɪŋ
 servico	ˈsɝvɪˌkoʊ
@@ -101917,7 +101917,7 @@ sevin	ˈsɛvɪn
 sevruga	ˌsɛvˈruɡə
 sevy	ˈsivi
 sew	ˈsoʊ
-sewage	ˈsuədʒ
+sewage	ˈsuɪdʒ
 sewald	ˈsuəld
 sewall	ˈsuəl
 seward	ˈsuɚd
@@ -102918,7 +102918,7 @@ shoebox	ˈʃoʊbɑks
 shoehorn	ˈʃuˌhɔrn
 shoehorned	ˈʃuhɔrnd
 shoelace	ˈʃuˌleɪs
-shoelaces	ˈʃuˌleɪsəz
+shoelaces	ˈʃuˌleɪsɪz
 shoemake	ˈʃuˌmeɪk
 shoemaker	ˈʃuˌmeɪkɚ
 shoemakers	ˈʃuˌmeɪkɚz
@@ -103026,8 +103026,8 @@ short-lived	ˈʃɔrtˈlaɪvd
 short-sighted	ˌʃɔrtˈsaɪtɪd
 short-term	ˌʃɔrtˈtɝm
 short-winded	ˈʃɔrˈtwɪndɪd
-shortage	ˈʃɔrtədʒ
-shortages	ˈʃɔrtədʒəz
+shortage	ˈʃɔrtɪdʒ
+shortages	ˈʃɔrtɪdʒɪz
 shortall	ˈʃɔrtəl
 shortcake	ˈʃɔrtˌkeɪk
 shortchange	ˌʃɔrtˈtʃeɪndʒ
@@ -103978,7 +103978,7 @@ sinsel	ˈsɪnsəl
 sinton	ˈsɪntən
 sinuous	ˈsɪnwəs
 sinus	ˈsaɪnəs
-sinuses	ˈsaɪnəsəz
+sinuses	ˈsaɪnəsɪz
 sinusoid	ˈsaɪnəˌsɔɪd
 sinusoidal	ˈsaɪnəˌsɔɪdəl
 sinusoidally	ˌsaɪnəˈsɔɪdəli
@@ -104159,7 +104159,7 @@ sizeler	ˈsaɪzlɚ
 sizelove	ˈsaɪzˌlʌv
 sizemore	ˈsaɪzmɔr
 sizer	ˈsaɪzɚ
-sizes	ˈsaɪzəz
+sizes	ˈsaɪzɪz
 sizing	ˈsaɪzɪŋ
 sizzle	ˈsɪzəl
 sizzled	ˈsɪzəld
@@ -104238,7 +104238,7 @@ sketch	ˈskɛtʃ
 sketchbook	ˈskɛtʃˌbʊk
 sketchbooks	ˈskɛtʃˌbʊks
 sketched	ˈskɛtʃt
-sketches	ˈskɛtʃəz
+sketches	ˈskɛtʃɪz
 sketching	ˈskɛtʃɪŋ
 sketchy	ˈskɛtʃi
 skew	skˈju
@@ -104615,7 +104615,7 @@ slezak	ˈslɛzək
 slice	ˈslaɪs
 sliced	ˈslaɪst
 slicer	ˈslaɪsɚ
-slices	ˈslaɪsəz
+slices	ˈslaɪsɪz
 slicing	ˈslaɪsɪŋ
 slick	ˈslɪk
 slicked	ˈslɪkt
@@ -105030,7 +105030,7 @@ smoots	ˈsmuts
 smorgasbord	ˈsmɔrɡəsˌbɔrd
 smosh	ˈsmʊʃ
 smoshed	ˈsmʊʃt
-smoshes	ˈsmʊʃəz
+smoshes	ˈsmʊʃɪz
 smoshing	ˈsmʊʃɪŋ
 smother	ˈsmʌðɚ
 smothered	ˈsmʌðɚd
@@ -105391,9 +105391,9 @@ socia	ˈsoʊtʃə
 sociable	ˈsoʊʃəbəl
 social	ˈsoʊʃəl
 socialism	ˈsoʊʃəˌlɪzəm
-socialist	ˈsoʊʃələst
+socialist	ˈsoʊʃəlɪst
 socialistic	ˌsoʊʃəˈlɪstɪk
-socialists	ˈsoʊʃələsts
+socialists	ˈsoʊʃəlɪsts
 socialists'	ˈsoʊʃəlɪsts
 socialite	ˈsoʊʃəˌlaɪt
 socialites	ˈsoʊʃəˌlaɪts
@@ -105455,7 +105455,7 @@ sodom	ˈsɔdəm
 sodomize	ˈsɔdəˌmaɪz
 sodomized	ˈsɔdəˌmaɪzd
 sodomizer	ˈsɔdəˌmaɪzɚ
-sodomizes	ˈsɔdəˌmaɪzəz
+sodomizes	ˈsɔdəˌmaɪzɪz
 sodomizing	ˈsɔdəˌmaɪzɪŋ
 sodomy	ˈsɑdəmi
 sodus	ˈsoʊdəs
@@ -105540,7 +105540,7 @@ sokolow's	ˈsɑkəˌloʊz
 sokolowski	səkəˈlɔfski
 sol	ˈsɑl
 sola	ˈsoʊlə
-solace	ˈsɑləs
+solace	ˈsɑlɪs
 solak	ˈsoʊlək
 solaman	ˈsɑləmən
 solan	ˈsoʊlən
@@ -105593,9 +105593,9 @@ soliciting	səˈlɪsətɪŋ
 solicitor	səˈlɪsətɚ
 solicitors	səˈlɪsətɚz
 solicitous	səˈlɪsətəs
-solicits	səˈlɪsəts
+solicits	səˈlɪsɪts
 solicitude	səˈlɪsɪˌtud
-solid	ˈsɑləd
+solid	ˈsɑlɪd
 solid-state	ˈsɑlədˈsteɪt
 solidarity	ˌsɑləˈdɛrəti
 solidarity's	ˌsɑləˈdɛrətiz
@@ -105607,7 +105607,7 @@ solidify	səˈlɪdəˌfaɪ
 solidifying	səˈlɪdəˌfaɪɪŋ
 solidity	səˈlɪdəti
 solidly	ˈsɑlədli
-solids	ˈsɑlədz
+solids	ˈsɑlɪdz
 solie	ˈsoʊli
 soliloquize	səˈlɪləˌkwaɪz
 soliloquy	səˈlɪləkwi
@@ -105642,8 +105642,8 @@ solly	ˈsɑli
 solo	ˈsoʊˌloʊ
 solodar	ˈsɑlədɚ
 soloff	ˈsɑlɔf
-soloist	ˈsoʊˌloʊəst
-soloists	ˈsoʊˌloʊəsts
+soloist	ˈsoʊˌloʊɪst
+soloists	ˈsoʊˌloʊɪsts
 soloman	soʊloʊˈmæn
 solomon	ˈsɑləmən
 solomon's	ˈsɑləmənz
@@ -105883,7 +105883,7 @@ sorcerers	ˈsɔrsɚɚz
 sorcery	ˈsɔrsɚi
 sorcha	ˈsɔrkə
 sorci	ˈsɔrtʃi
-sordid	ˈsɔrdəd
+sordid	ˈsɔrdɪd
 sordoni	sɔrˈdoʊni
 sore	ˈsɔr
 sorel	ˈsɔrəl
@@ -106010,7 +106010,7 @@ sourby	ˈsaʊrbi
 source	ˈsɔrs
 source's	ˈsɔrsɪz
 sourcebook	ˈsɔrsˌbʊk
-sources	ˈsɔrsəz
+sources	ˈsɔrsɪz
 sources'	ˈsɔrsəz
 sourcing	ˈsɔrsɪŋ
 soured	ˈsaʊɚd
@@ -106150,7 +106150,7 @@ spaceport	ˈspeɪˌspɔrt
 spaceports	ˈspeɪˌspɔrts
 spacer	ˈspeɪsɚ
 spacers	ˈspeɪsɚz
-spaces	ˈspeɪsəz
+spaces	ˈspeɪsɪz
 spaceship	ˈspeɪsˌʃɪp
 spaceships	ˈspeɪsˌʃɪps
 spacesuit	ˈspeɪˌsut
@@ -106343,15 +106343,15 @@ specht	ˈspɛkt
 special	ˈspɛʃəl
 special's	ˈspɛʃəlz
 speciale	ˈspɛtʃəli
-specialist	ˈspɛʃələst
-specialists	ˈspɛʃələsts
+specialist	ˈspɛʃəlɪst
+specialists	ˈspɛʃəlɪsts
 specialists'	ˈspɛʃəlɪsts
 specialities	ˈspɛʃəltiz
 speciality	ˌspɛʃiˈælɪti
 specialization	ˌspɛʃələˈzeɪʃən
 specialize	ˈspɛʃəˌlaɪz
 specialized	ˈspɛʃəˌlaɪzd
-specializes	ˈspɛʃəˌlaɪzəz
+specializes	ˈspɛʃəˌlaɪzɪz
 specializing	ˈspɛʃəˌlaɪzɪŋ
 specially	ˈspɛʃəli
 specials	ˈspɛʃəlz
@@ -106417,7 +106417,7 @@ speculators'	ˈspɛkjəlɚˌteɪz
 sped	ˈspɛd
 speece	ˈspis
 speech	ˈspitʃ
-speeches	ˈspitʃəz
+speeches	ˈspitʃɪz
 speechify	ˈspitʃəˌfaɪ
 speechifying	ˈspitʃəˌfaɪɪŋ
 speechless	ˈspitʃləs
@@ -106544,7 +106544,7 @@ spice	ˈspaɪs
 spiced	ˈspaɪst
 spiceland	ˈspaɪˌslænd
 spicer	ˈspaɪsɚ
-spices	ˈspaɪsəz
+spices	ˈspaɪsɪz
 spicey	ˈspaɪsi
 spicher	ˈspɪtʃɚ
 spicing	ˈspaɪsɪŋ
@@ -106652,7 +106652,7 @@ spiralling	ˈspaɪrəlɪŋ
 spirals	ˈspaɪrəlz
 spire	ˈspaɪr
 spires	ˈspaɪrz
-spirit	ˈspɪrət
+spirit	ˈspɪrɪt
 spirit's	ˈspɪrɪts
 spirited	ˈspɪrɪtɪd
 spiritedness	ˈspɪrɪtɪdnəs
@@ -106741,7 +106741,7 @@ spogli	ˈspɑɡli
 spohn	ˈspɑn
 spohr	ˈspɑr
 spoil	ˈspɔɪl
-spoilage	ˈspɔɪlədʒ
+spoilage	ˈspɔɪlɪdʒ
 spoiled	ˈspɔɪld
 spoiler	ˈspɔɪlɚ
 spoilers	ˈspɔɪlɚz
@@ -106769,7 +106769,7 @@ sponge	ˈspʌndʒ
 spongebob	ˈspʌndʒˌbɑb
 sponged	ˈspʌndʒd
 spongeform	ˈspʌndʒfɔrm
-sponges	ˈspʌndʒəz
+sponges	ˈspʌndʒɪz
 spongiform	ˈspʌndʒɪˌfɔrm
 spongy	ˈspʌndʒi
 sponsel	ˈspɑnsəl
@@ -107035,7 +107035,7 @@ squad's	ˈskwɑdz
 squadron	ˈskwɑdrən
 squadrons	ˈskwɑdrənz
 squads	ˈskwɑdz
-squalid	ˈskwɑləd
+squalid	ˈskwɑlɪd
 squall	ˈskwɔl
 squalls	ˈskwɔlz
 squalor	ˈskwɑlɚ
@@ -107089,7 +107089,7 @@ squier	ˈskwaɪɚ
 squiers	ˈskwaɪɚz
 squiggle	ˈskwɪɡəl
 squiggles	ˈskwɪɡəlz
-squillace	ˈskwɪləs
+squillace	ˈskwɪlɪs
 squillacote	ˈskwɪləkoʊt
 squillacote's	ˈskwɪləkoʊts
 squillante	skwiˈlɑnteɪ
@@ -107183,7 +107183,7 @@ stabilize	ˈsteɪbəˌlaɪz
 stabilized	ˈsteɪbəˌlaɪzd
 stabilizer	ˈsteɪbəˌlaɪzɚ
 stabilizers	ˈsteɪbəˌlaɪzɚz
-stabilizes	ˈsteɪbəˌlaɪzəz
+stabilizes	ˈsteɪbəˌlaɪzɪz
 stabilizing	ˈsteɪbəˌlaɪzɪŋ
 stable	ˈsteɪbəl
 stabler	ˈsteɪbəlɚ
@@ -107250,7 +107250,7 @@ staged	ˈsteɪdʒd
 stagehand	ˈsteɪdʒˌhænd
 stagehands	ˈsteɪdʒˌhændz
 stager	ˈsteɪdʒɚ
-stages	ˈsteɪdʒəz
+stages	ˈsteɪdʒɪz
 stagflate	ˌstæɡˈfleɪt
 stagflation	stæɡˈfleɪʃən
 stagg	ˈstæɡ
@@ -108614,7 +108614,7 @@ stolen	ˈstoʊlən
 stoler	ˈstoʊlɚ
 stolfi	ˈstoʊlfi
 stolichnaya	ˌstoʊlɪkˈnaɪə
-stolid	ˈstɑləd
+stolid	ˈstɑlɪd
 stoll	ˈstoʊl
 stollar	ˈstɑlɚ
 stolle	ˈstɑl
@@ -108712,7 +108712,7 @@ stopwatch	ˈstɑpˌwɑtʃ
 stopwatches	ˈstɑpˌwɑtʃɪz
 stora	ˈstɔrə
 stora's	ˈstɔrəz
-storage	ˈstɔrədʒ
+storage	ˈstɔrɪdʒ
 storagetek	ˈstɔrədʒˌtɛk
 storaska	ˌstɔˈræsə
 storbeck	ˈstɔrbɛk
@@ -108726,7 +108726,7 @@ storefront	ˈstɔrˌfrɑnt
 storefronts	ˈstɔrˌfrɑnts
 storehouse	ˈstɔrˌhaʊs
 storehouse's	ˈstɔrˌhaʊsɪz
-storehouses	ˈstɔrˌhaʊzəz
+storehouses	ˈstɔrˌhaʊzɪz
 storekeeper	ˈstɔrˌkipɚ
 storekeepers	ˈstɔrˌkipɚz
 storer	ˈstɔrɚ
@@ -109034,7 +109034,7 @@ streptococcus	ˌstrɛptəˈkɔkəs
 streptokinase	ˌstrɛptəˈkaɪˌneɪs
 stress	ˈstrɛs
 stressed	ˈstrɛst
-stresses	ˈstrɛsəz
+stresses	ˈstrɛsɪz
 stressful	ˈstrɛsfəl
 stressing	ˈstrɛsɪŋ
 stressor	ˈstrɛsɚ
@@ -109045,7 +109045,7 @@ stretcher	ˈstrɛtʃɚ
 stretcher-bearer	ˈstrɛtʃɚˈbɛrɚ
 stretcher-bearers	ˈstrɛtʃɚˈbɛrɚz
 stretchers	ˈstrɛtʃɚz
-stretches	ˈstrɛtʃəz
+stretches	ˈstrɛtʃɪz
 stretching	ˈstrɛtʃɪŋ
 stretto	ˈstrɛˌtoʊ
 strevig	ˈstrɛvɪɡ
@@ -109379,7 +109379,7 @@ stupak	ˈstupək
 stupar	ˈstupɚ
 stupay	stuˈpeɪ
 stupendous	stuˈpɛndəs
-stupid	ˈstupəd
+stupid	ˈstupɪd
 stupider	ˈstupɪdɚ
 stupidest	ˈstupɪdəst
 stupidity	stuˈpɪdɪˌti
@@ -109620,7 +109620,7 @@ subspace	ˈsʌbˌspeɪs
 subspaces	ˈsʌbˌspeɪsɪs
 subspacing	ˈsʌbˌspeɪsɪŋ
 substance	ˈsʌbstəns
-substances	ˈsʌbstənsəz
+substances	ˈsʌbstənsɪz
 substandard	səbˈstændɚd
 substantial	səbˈstænʃəl
 substantially	səbˈstænʃəli
@@ -109639,7 +109639,7 @@ substitution	ˌsʌbstɪˈtuʃən
 substitutions	ˌsʌbstɪtˈjuʃənz
 substrate	ˈsʌbˌstreɪt
 substrates	ˈsʌbˌstreɪts
-subsurface	ˈsʌbˌsɝfəs
+subsurface	ˈsʌbˌsɝfɪs
 subsystem	ˈsʌbˌsɪstəm
 subsystems	ˈsʌbˌsɪstəmz
 subterfuge	ˈsʌbtɚfˌjudʒ
@@ -109689,7 +109689,7 @@ succeeded	səkˈsidɪd
 succeeding	səkˈsidɪŋ
 succeeds	səkˈsidz
 success	səkˈsɛs
-successes	səkˈsɛsəz
+successes	səkˈsɛsɪz
 successful	səkˈsɛsfəl
 successfully	səkˈsɛsfəli
 succession	səkˈsɛʃən
@@ -109972,8 +109972,8 @@ summertime	ˈsʌmɚˌtaɪm
 summerville	ˈsʌmɚˌvɪl
 summey	ˈsʌmi
 summing	ˈsʌmɪŋ
-summit	ˈsʌmət
-summit's	ˈsʌməts
+summit	ˈsʌmɪt
+summit's	ˈsʌmɪts
 summiteer	ˌsʌmɪˈtɪr
 summiteers	ˌsʌmɪˈtɪrz
 summitry	ˈsʌmɪtri
@@ -110329,16 +110329,16 @@ surette	sɚˈɛt
 surety	ˈʃʊrəti
 surf	ˈsɝf
 surf's	ˈsɝfs
-surface	ˈsɝfəs
+surface	ˈsɝfɪs
 surfaced	ˈsɝfɪst
 surfaceness	ˈsɝfəsnəs
-surfaces	ˈsɝfəsəz
+surfaces	ˈsɝfɪsɪz
 surfacing	ˈsɝfəsɪŋ
 surfactant	sɚˈfæktənt
 surfboard	ˈsɝfˌbɔrd
 surfboards	ˈsɝfˌbɔrdz
 surfed	ˈsɝft
-surfeit	ˈsɝfət
+surfeit	ˈsɝfɪt
 surfer	ˈsɝfɚ
 surfers	ˈsɝfɚz
 surfing	ˈsɝfɪŋ
@@ -110350,7 +110350,7 @@ surgeons	ˈsɝdʒənz
 surgeons'	ˈsɝdʒɪnz
 surgeries	ˈsɝdʒɚiz
 surgery	ˈsɝdʒɚi
-surges	ˈsɝdʒəz
+surges	ˈsɝdʒɪz
 surgical	ˈsɝdʒɪkəl
 surgical's	ˈsɝdʒɪkəlz
 surgically	ˈsɝdʒɪkəli
@@ -110661,7 +110661,7 @@ swastikas	ˈswɑstɪkəz
 swat	ˈswɑt
 swatch	ˈswɑtʃ
 swatched	ˈswɑtʃt
-swatches	ˈswɑtʃəz
+swatches	ˈswɑtʃɪz
 swatching	ˈswɑtʃɪŋ
 swatek	ˈswɔtɪk
 swath	ˈswɑθ
@@ -110878,7 +110878,7 @@ switchboards	ˈswɪtʃˌbɔrdz
 switched	ˈswɪtʃt
 switcher	ˈswɪtʃɚ
 switchers	ˈswɪtʃɚz
-switches	ˈswɪtʃəz
+switches	ˈswɪtʃɪz
 switching	ˈswɪtʃɪŋ
 switzer	ˈswɪtsɚ
 switzerland	ˈswɪtsɚlənd
@@ -110984,7 +110984,7 @@ symbolic	sɪmˈbɑlɪk
 symbolically	sɪmˈbɑlɪkəli
 symbolics	sɪmˈbɑlɪks
 symbolism	ˈsɪmbəˌlɪzəm
-symbolists	ˈsɪmbələsts
+symbolists	ˈsɪmbəlɪsts
 symbolize	ˈsɪmbəˌlaɪz
 symbolized	ˈsɪmbəˌlaɪzd
 symbolizes	ˈsɪmbəˌlaɪzɪz
@@ -111121,7 +111121,7 @@ syrian	ˈsɪriən
 syrians	ˈsɪriənz
 syring	ˈsaɪrɪŋ
 syringe	sɚˈɪndʒ
-syringes	sɚˈɪndʒəz
+syringes	sɚˈɪndʒɪz
 syron	ˈsaɪrən
 syrup	ˈsɝəp
 syrups	ˈsɝəps
@@ -111697,7 +111697,7 @@ taoiseach	ˈtiʃək#title,irish
 taoiseach's	ˈtiʃəks
 taoism	ˈdaʊɪzəm
 taoist	ˈdaʊɪst
-taoists	ˈdaʊəsts
+taoists	ˈdaʊɪsts
 taormina	tɑɔrˈminə
 taos	ˈtaʊz
 tap	ˈtæp
@@ -111924,7 +111924,7 @@ taunting	ˈtɔntɪŋ
 taunton	ˈtɔntən
 taunts	ˈtɔnts
 taurus	ˈtɔrəs
-tauruses	ˈtɔrəsəz
+tauruses	ˈtɔrəsɪz
 tausch	ˈtaʊʃ
 tauscher	ˈtaʊʃɚ
 taussig	ˈtaʊsɪɡ
@@ -111974,8 +111974,8 @@ taxi	ˈtæksi
 taxi's	ˈtæksiz
 taxicab	ˈtæksiˌkæb
 taxicabs	ˈtæksiˌkæbz
-taxidermist	ˈtæksəˌdɝməst
-taxidermists	ˈtæksəˌdɝməsts
+taxidermist	ˈtæksəˌdɝmɪst
+taxidermists	ˈtæksəˌdɝmɪsts
 taxidermy	ˈtæksəˌdɝmi
 taxied	ˈtæksid
 taxiing	ˈtæksiɪŋ
@@ -112013,7 +112013,7 @@ teacher	ˈtitʃɚ
 teacher's	ˈtitʃɚz
 teachers	ˈtitʃɚz
 teachers'	ˈtitʃɚz
-teaches	ˈtitʃəz
+teaches	ˈtitʃɪz
 teachey	ˈtitʃi
 teaching	ˈtitʃɪŋ
 teachings	ˈtitʃɪŋz
@@ -112348,8 +112348,8 @@ teletron	ˈtɛləˌtrɑn
 telettra	ˈtɛlɛtrə
 teletype	ˈtɛləˌtaɪp
 teletypes	ˈtɛləˌtaɪps
-televangelist	ˌtɛləˈvændʒələst
-televangelists	ˌtɛləˈvændʒələsts
+televangelist	ˌtɛləˈvændʒəlɪst
+televangelists	ˌtɛləˈvændʒəlɪsts
 televideo	ˌtɛləˈvɪdioʊ
 televisa	ˈtɛləˈvizə
 televisa's	ˌtɛləˈvizəz
@@ -112649,7 +112649,7 @@ terra's	ˈtɛrəz
 terracciano	tɚɑtʃiˈɑnoʊ
 terrace	ˈtɛrəs
 terraced	ˈtɛrəst
-terraces	ˈtɛrəsəz
+terraces	ˈtɛrəsɪz
 terracotta	ˌtɝəˈkɑtə
 terrain	tɚˈeɪn
 terrains	tɚˈeɪnz
@@ -112698,7 +112698,7 @@ terror	ˈtɛrɚ
 terrorism	ˈtɛrɚˌɪzəm
 terrorist	ˈtɛrɚɪst
 terroristic	ˌtɛrɚˈɪstɪk
-terrorists	ˈtɛrɚəsts
+terrorists	ˈtɛrɚɪsts
 terrorists'	ˈtɛrɚɪsts
 terrorize	ˈtɛrɚˌaɪz
 terrorized	ˈtɛrɚˌaɪzd
@@ -113063,8 +113063,8 @@ therapeutic	ˌθɛrəpˈjutɪk
 therapeutically	ˌθɛrəpˈjutɪkəli
 therapeutics	ˌθɛrəpˈjutɪks
 therapies	ˈθɛrəpiz
-therapist	ˈθɛrəpəst
-therapist's	ˈθɛrəpəsts
+therapist	ˈθɛrəpɪst
+therapist's	ˈθɛrəpɪsts
 therapists	ˈθɛrəpɪsts
 therapists'	ˈθɛrəpɪsts
 therapists's	ˈθɛrəpɪsts
@@ -113483,7 +113483,7 @@ throws	ˈθroʊz
 thru	ˈθru
 thrun	ˈθrʌn
 thrush	ˈθrʌʃ
-thrushes	ˈθrʌʃəz
+thrushes	ˈθrʌʃɪz
 thrust	ˈθrʌst
 thruster	ˈθrʌstɚ
 thrusters	ˈθrʌstɚz
@@ -114329,8 +114329,8 @@ tonkin	ˈtɑŋkɪn
 tonkovich	ˈtɑŋkəvɪtʃ
 tonks	ˈtɑŋks
 tonn	ˈtɑn
-tonnage	ˈtʌnədʒ
-tonnages	ˈtʌnədʒəz
+tonnage	ˈtʌnɪdʒ
+tonnages	ˈtʌnɪdʒɪz
 tonne	ˈtʌn
 tonner	ˈtʌnɚ
 tonnes	ˈtʌnz
@@ -114520,7 +114520,7 @@ torpedoes	tɔrˈpidoʊz
 torpedoing	tɔrˈpiˌdoʊɪŋ
 torpedos	tɔrˈpiˌdoʊz
 torpey	ˈtɔrpi
-torpid	ˈtɔrpəd
+torpid	ˈtɔrpɪd
 torpor	ˈtɔrpɚ
 torque	ˈtɔrk
 torr	ˈtɔr
@@ -114541,7 +114541,7 @@ torres	ˈtɔˌrɛz
 torrey	ˈtɔri
 torrez	tɔˈrɛz
 torricelli	ˌtɔrɪˈsɛli
-torrid	ˈtɔrəd
+torrid	ˈtɔrɪd
 torrijos	tɔˈrioʊs
 torrington	ˈtɔrɪŋtən
 torrisi	tɔˈrisi
@@ -114557,8 +114557,8 @@ torte	ˈtɔrt
 torti	ˈtɔrti
 tortilla	tɔrˈtiə
 tortillas	ˌtɔrˈtiəz
-tortoise	ˈtɔrtəs
-tortoises	ˈtɔrtəsəz
+tortoise	ˈtɔrtɪs
+tortoises	ˈtɔrtɪsɪz
 tortora	tɔrˈtɔrə
 tortorella	tɔrtɔˈrɛlə
 tortorelli	tɔrtɔˈrɛli
@@ -114649,7 +114649,7 @@ touchdown	ˈtʌtʃˌdaʊn
 touchdowns	ˈtʌtʃˌdaʊnz
 touche	ˈtuʃ
 touched	ˈtʌtʃt
-touches	ˈtʌtʃəz
+touches	ˈtʌtʃɪz
 touchet	tuˈʃɛt
 touchette	ˌtuˈʃɛt
 touching	ˈtʌtʃɪŋ
@@ -114685,8 +114685,8 @@ touretzky	tɚˈɛtski
 tourigny	ˈtʊraɪni
 touring	ˈtʊrɪŋ
 tourism	ˈtʊˌrɪzəm
-tourist	ˈtʊrəst
-tourists	ˈtʊrəsts
+tourist	ˈtʊrɪst
+tourists	ˈtʊrɪsts
 tourmaline	ˈtʊrməˌlin
 tournament	ˈtʊrnəmənt
 tournament's	ˈtʊrnəmənts
@@ -114818,7 +114818,7 @@ traceable	ˈtreɪsəbəl
 traced	ˈtreɪst
 tracer	ˈtreɪsɚ
 tracers	ˈtreɪsɚz
-traces	ˈtreɪsəz
+traces	ˈtreɪsɪz
 tracey	ˈtreɪsi
 trachea	ˈtreɪkiə
 tracheal	ˈtreɪkiəl
@@ -114878,7 +114878,7 @@ tradings	ˈtreɪdɪŋz
 tradition	trəˈdɪʃən
 traditional	trəˈdɪʃənəl
 traditionalist	trəˈdɪʃənəlɪst
-traditionalists	trəˈdɪʃnələsts
+traditionalists	trəˈdɪʃnəlɪsts
 traditionally	trəˈdɪʃənəli
 traditions	trəˈdɪʃənz
 traeger	ˈtrɛɡɚ
@@ -115292,8 +115292,8 @@ treater	ˈtritɚ
 treaters	ˈtritɚz
 treaties	ˈtritiz
 treating	ˈtritɪŋ
-treatise	ˈtritəs
-treatises	ˈtritəsəz
+treatise	ˈtritɪs
+treatises	ˈtritɪsɪz
 treatment	ˈtritmənt
 treatments	ˈtritmənts
 treats	ˈtrits
@@ -115504,7 +115504,7 @@ trickster	ˈtrɪkstɚ
 tricksters	ˈtrɪkstɚz
 tricky	ˈtrɪki
 trico	ˈtrikoʊ
-tricuspid	traɪˈkʌspəd
+tricuspid	traɪˈkʌspɪd
 tricycle	ˈtrɪsɪkəl
 trident	ˈtraɪdənt
 tridex	ˈtrɪˌdɛks
@@ -116521,7 +116521,7 @@ typecast	ˈtaɪpˌkæst
 typecasting	ˈtaɪpˌkæstɪŋ
 typed	ˈtaɪpt
 typeface	ˈtaɪpˌfeɪs
-typefaces	ˈtaɪpˌfeɪsəz
+typefaces	ˈtaɪpˌfeɪsɪz
 types	ˈtaɪps
 typeset	ˈtaɪpˌsɛt
 typesetting	ˈtaɪpˌsɛtɪŋ
@@ -116736,9 +116736,9 @@ ultraconservative	ˌʌltrəkənˈsɝvətɪv
 ultrair	ˈʌlˌtrɛr
 ultramar	ˈʌltrəmɑr
 ultramodern	ˌʌltrəˈmɑdɚn
-ultranationalist	ˌʌltrəˈnæʃənələst
-ultranationalist's	ˌʌltrəˈnæʃənələsts
-ultranationalists	ˌʌltrəˈnæʃənələsts
+ultranationalist	ˌʌltrəˈnæʃənəlɪst
+ultranationalist's	ˌʌltrəˈnæʃənəlɪsts
+ultranationalists	ˌʌltrəˈnæʃənəlɪsts
 ultrasonic	ˌʌltrəˈsɑnɪk
 ultrasound	ˌʌltrəˈsaʊnd
 ultrasystem	ˈʌltrəˌsɪstəm
@@ -116858,7 +116858,7 @@ unattached	ˌʌnəˈtætʃt
 unattainable	ˌʌnəˈteɪnəbəl
 unattended	ənəˈtɛndɪd
 unattractive	ˌʌnəˈtræktɪv
-unaudited	əˈnɔdətɪd
+unaudited	əˈnɔdɪtɪd
 unauthentic	ˌʌnɔˈθɛntɪk
 unauthorized	əˈnɔθɚˌaɪzd
 unavailability	ənəˌveɪləˈbɪlɪti
@@ -117256,7 +117256,7 @@ undress	ənˈdrɛs
 undressed	ənˈdrɛst
 undue	ənˈdu
 undulate	ˈʌndʒəˌleɪt
-undulated	ˈʌndʒəˌleɪtəd
+undulated	ˈʌndʒəˌleɪtɪd
 undulates	ˈʌndʒəˌleɪts
 undulating	ˈʌndʒəˌleɪtɪŋ
 unduly	ənˈduli
@@ -117272,7 +117272,7 @@ uneasiness	ˌʌˈnizinəs
 uneasy	əˈnizi
 uneconomic	əˌnɛkəˈnɑmɪk
 uneconomical	əˌnɛkəˈnɑmɪkəl
-unedited	əˈnɛdətɪd
+unedited	əˈnɛdɪtɪd
 uneducated	əˈnɛdʒʊˌkeɪtɪd
 unelectable	ˌʌnɪˈlɛktəbəl
 unelected	ˌʌnɪˈlɛktɪd
@@ -117453,7 +117453,7 @@ uninfected	ˌʌnɪnˈfɛktɪd
 uninformative	ənɪnˈfɔrmətɪv
 uninformed	ˌʌnɪnˈfɔrmd
 uninhabitable	ˌʌnɪnˈhæbətəbəl
-uninhabited	ˌʌnɪnˈhæbətɪd
+uninhabited	ˌʌnɪnˈhæbɪtɪd
 uninhibited	ˌʌnɪnˈhɪbɪtɪd
 uninitiated	ˌʌnɪˈnɪʃiˌeɪtɪd
 uninjured	əˈnɪndʒɚd
@@ -117478,7 +117478,7 @@ union's	ˈjunjənz
 uniondale	ˈjunjənˌdeɪl
 unionfed	ˈjunjənˌfɛd
 unionism	ˈjunjəˌnɪzəm
-unionist	ˈjunjənəst
+unionist	ˈjunjənɪst
 unionists	ˈjunjənɪsts
 unionization	ˌjunjənəˈzeɪʃən
 unionize	ˈjunjəˌnaɪz
@@ -117499,7 +117499,7 @@ unissued	əˈnɪˌʃud
 unisys	ˈjunɪˌsɪs
 unisys'	ˈjunɪˌsɪs
 unisys's	ˈjunɪˌsɪsɪz
-unit	ˈjunət
+unit	ˈjunɪt
 unit's	ˈjunɪts
 unita	ˌjuˈnitə
 unitaf	ˌjunɪˈtæf
@@ -117520,7 +117520,7 @@ unitrin	ˈjunɪˌtrɪn
 unitrin's	ˈjunɪˌtrɪnz
 unitrode	ˈjunɪˌtroʊd
 unitrode's	ˈjunɪˌtroʊdz
-units	ˈjunəts
+units	ˈjunɪts
 units'	ˈjunɪts
 unity	ˈjunəti
 univa	ˈjunɪvə
@@ -117567,7 +117567,7 @@ unleveraged	ənˈlɛvrɪdʒd
 unlicensed	ənˈlaɪsənst
 unlike	ənˈlaɪk
 unlikely	ənˈlaɪkli
-unlimited	ənˈlɪmətɪd
+unlimited	ənˈlɪmɪtɪd
 unlined	ənˈlaɪnd
 unlisted	ənˈlɪstɪd
 unlivable	ənˈlɪvəbəl
@@ -118102,7 +118102,7 @@ urgen's	ˈɝˌdʒɛnz
 urgency	ˈɝdʒənsi
 urgent	ˈɝdʒənt
 urgently	ˈɝdʒəntli
-urges	ˈɝdʒəz
+urges	ˈɝdʒɪz
 urging	ˈɝdʒɪŋ
 urgings	ˈɝdʒɪŋz
 urgo	ˈɝɡoʊ
@@ -118130,8 +118130,8 @@ urman	ˈɝmən
 urn	ˈɝn
 urness	ˈɝnəs
 urokinase	ˌjɝəkəˈneɪz
-urologist	jɚˈɑlədʒəst
-urologists	jɚˈɑlədʒəsts
+urologist	jɚˈɑlədʒɪst
+urologists	jɚˈɑlədʒɪsts
 urology	jɚˈɑlədʒi
 urquhart	ˈɝˌkɑrt
 urquidez	ɚˈkwidɛz
@@ -118163,8 +118163,8 @@ usa	ˌjuˌɛˈseɪ
 usa's	ˈjuˈɛˈseɪz
 usable	ˈjuzəbəl
 usafe	ˈjuseɪf
-usage	ˈjusədʒ
-usages	ˈjusədʒəz
+usage	ˈjusɪdʒ
+usages	ˈjusɪdʒɪz
 usaid	ˌjuˈɛˈseɪd
 usair	ˌjuˌɛˈsɛr
 usair's	ˌjuˌɛˈsɛrz
@@ -118191,7 +118191,7 @@ usernames	ˈjuzɚˌneɪmz
 users	ˈjuzɚz
 users'	ˈjuzɚz
 usery	ˈjuzɚi
-uses	ˈjusəz
+uses	ˈjusɪz
 usher	ˈʌʃɚ
 ushered	ˈʌʃɚd
 ushering	ˈʌʃɚɪŋ
@@ -118443,7 +118443,7 @@ validated	ˈvælədeɪtɪd
 validates	ˈvæləˌdeɪts
 validating	ˈvæləˌdeɪtɪŋ
 validation	ˌvæləˈdeɪʃən
-valided	ˈvælədɪd
+valided	ˈvælɪdɪd
 validity	vəˈlɪdəti
 validly	ˈvælɪdli
 valiente	vɑˈlinti
@@ -118837,7 +118837,7 @@ vanstone	ˌvænˈstoʊn
 vanstory	ˌvænˈstɔri
 vanstraten	ˌvænˈstreɪtən
 vansyckle	ˈvænsaɪkəl
-vantage	ˈvæntədʒ
+vantage	ˈvæntɪdʒ
 vantage's	ˈvæntɪdʒɪz
 vantages	ˈvæntɪdʒɪz
 vantassel	ˌvænˈtæsəl
@@ -118960,7 +118960,7 @@ varney	ˈvɑrni
 varni	ˈvɑrni
 varnish	ˈvɑrnɪʃ
 varnished	ˈvɑrnɪʃt
-varnishes	ˈvɑrnɪʃəz
+varnishes	ˈvɑrnɪʃɪz
 varnon	vɑrˈnɔn
 varnum	ˈvɑrnəm
 varo	ˈvɛroʊ
@@ -118988,7 +118988,7 @@ vasectomies	væˈzɛktəmiz
 vasectomy	væˈzɛktəmi
 vasek	ˈvɑsɛk
 vaseline	ˈvæsəˌlin
-vases	ˈveɪsəz
+vases	ˈveɪsɪz
 vasey	ˈvæsi
 vashinsky	vəˈʃɪnski
 vashti	ˈvæʃti
@@ -119230,7 +119230,7 @@ venezuelan	ˌvɛnɪzˈweɪlən
 venezuelans	ˌvɛnɪzˈweɪlənz
 vengeance	ˈvɛndʒəns
 vengeful	ˈvɛndʒfəl
-venice	ˈvɛnəs
+venice	ˈvɛnɪs
 venice's	ˈvɛnɪsɪz
 venier	ˈviniɚ
 venison	ˈvɛnəsən
@@ -119455,7 +119455,7 @@ versatility	ˌvɝsəˈtɪləti
 verse	ˈvɝs
 versed	ˈvɝst
 verser	ˈvɝsɚ
-verses	ˈvɝsəz
+verses	ˈvɝsɪz
 versicherung	vɚˈsɪtʃɚəŋ
 versicherungs	vɚˈsɪtʃɚəŋz
 version	ˈvɝʒən
@@ -119625,7 +119625,7 @@ vicencio	vɪˈsɛnsioʊ
 vicente	viˈtʃɛnti
 vicenzi	vɪˈsɛnzi
 viceroy	ˈvaɪsrɔɪ
-vices	ˈvaɪsəz
+vices	ˈvaɪsɪz
 vichy	ˈviʃi
 vichyssoise	ˌviʃɪˈswɑz
 vicinity	vəˈsɪnəti
@@ -119818,11 +119818,11 @@ villafana	vilɑˈfænə
 villafane	vilɑˈfɑneɪ
 villafranca	ˌvɪləˈfræŋkə
 villafuerte	vilɑfˈwɛrteɪ
-village	ˈvɪlədʒ
+village	ˈvɪlɪdʒ
 village's	ˈvɪlɪdʒɪz
 villager	ˈvɪlɪdʒɚ
 villagers	ˈvɪlɪdʒɚz
-villages	ˈvɪlədʒəz
+villages	ˈvɪlɪdʒɪz
 villagomez	vilɑˈɡoʊmɛz
 villagran	vilɑˈɡrɑn
 villagrana	vilɑˈɡrænə
@@ -119955,12 +119955,12 @@ violett	ˈvaɪələt
 violetta	vioʊˈlɛtə
 violette	ˌvioʊˈlɛt
 violin	vaɪəˈlɪn
-violinist	vaɪəˈlɪnəst
-violinists	vaɪəˈlɪnəsts
+violinist	vaɪəˈlɪnɪst
+violinists	vaɪəˈlɪnɪsts
 violins	vaɪəˈlɪnz
-violist	ˌviˈoʊləst
-violist's	ˌviˈoʊləsts
-violists	ˌviˈoʊləsts
+violist	ˌviˈoʊlɪst
+violist's	ˌviˈoʊlɪsts
+violists	ˌviˈoʊlɪsts
 vip	ˌviˌaɪˈpi
 vip's	ˌviˌaɪˈpiz
 viper	ˈvaɪpɚ
@@ -120029,13 +120029,13 @@ virulent	ˈvɪrələnt
 virulently	ˈvɪrələntli
 virus	ˈvaɪrəs
 virus's	ˈvaɪrəsɪz
-viruses	ˈvaɪrəsəz
+viruses	ˈvaɪrəsɪz
 virzi	ˈvɪrzi
 vis	ˈvɪs
 vis-a-vis	ˈvizəvi
 visa	ˈvizə
 visa's	ˈvizəz
-visage	ˈvɪzədʒ
+visage	ˈvɪzɪdʒ
 visas	ˈvizəz
 viscardi	viˈskɑrdi
 visceral	ˈvɪsɚəl
@@ -120157,7 +120157,7 @@ vivian	ˈvɪviən
 viviana	vɪviˈænə
 viviani	ˌviviˈɑni
 viviano	ˌviviˈɑnoʊ
-vivid	ˈvɪvəd
+vivid	ˈvɪvɪd
 vividly	ˈvɪvədli
 vividness	ˈvɪvədnəs
 vivie	ˈvɪvi
@@ -120254,7 +120254,7 @@ voiced	ˈvɔɪst
 voiceless	ˈvɔɪsləs
 voicemail	ˈvɔɪˌsmeɪl
 voiceover	ˈvɔɪˌsoʊvɚ
-voices	ˈvɔɪsəz
+voices	ˈvɔɪsɪz
 voicework	ˈvɔɪˌswɝk
 voiceworks	ˈvɔɪˌswɝks
 voicing	ˈvɔɪsɪŋ
@@ -120338,9 +120338,9 @@ volpi	ˈvoʊlpi
 volpicella	ˌvoʊlpɪˈsɛlə
 volt	ˈvoʊlt
 volta	ˈvoʊltə
-voltage	ˈvoʊltədʒ
+voltage	ˈvoʊltɪdʒ
 voltage's	ˈvoʊltɪdʒɪz
-voltages	ˈvoʊltədʒəz
+voltages	ˈvoʊltɪdʒɪz
 voltaire	voʊlˈtɛr
 voltaren	ˈvoʊltɚən
 volts	ˈvoʊlts
@@ -120365,7 +120365,7 @@ volvos	ˈvɔlvoʊz
 volvovitz	ˈvoʊlvəvɪts
 volvox	ˈvɑlvɑks
 volz	ˈvoʊlz
-vomit	ˈvɑmət
+vomit	ˈvɑmɪt
 vomiting	ˈvɑmətɪŋ
 von	ˈvɔn
 von-braun	ˈvɑnˈbrɔn
@@ -120462,12 +120462,12 @@ vowles	ˈvaʊəlz
 vows	ˈvaʊz
 vox	ˈvɑks
 voxforge	ˈvɑksˌfɔrdʒ
-voyage	ˈvɔɪədʒ
+voyage	ˈvɔɪɪdʒ
 voyaged	ˈvɔɪədʒd
 voyager	ˈvɔɪədʒɚ
 voyager's	ˈvɔɪɪdʒɚz
 voyagers	ˈvɔɪɪdʒɚz
-voyages	ˈvɔɪədʒəz
+voyages	ˈvɔɪɪdʒɪz
 voyer	ˈvɔɪɚ
 voyeur	ˌvɔɪˈjur
 voyeurism	ˌvɔɪˈjurɪzəm
@@ -120628,7 +120628,7 @@ wager	ˈweɪdʒɚ
 wagered	ˈweɪdʒɚd
 wagering	ˈweɪdʒɚɪŋ
 wagers	ˈweɪdʒɚz
-wages	ˈweɪdʒəz
+wages	ˈweɪdʒɪz
 wagg	ˈwæɡ
 wagged	ˈwæɡd
 waggener	ˈwæɡənɚ
@@ -120739,7 +120739,7 @@ wakeman	ˈweɪkmən
 waken	ˈweɪkən
 wakes	ˈweɪks
 wakeup	ˈweɪˌkʌp
-wakid	ˈweɪkəd
+wakid	ˈweɪkɪd
 waking	ˈweɪkɪŋ
 wakley	ˈwækli
 wako	ˈwækoʊ
@@ -120860,8 +120860,8 @@ wall-tex	ˈwɔlˌtɛks
 walla	ˈwɔlɑ
 wallabies	ˈwɑləˌbiz
 wallaby	ˈwɑləˌbi
-wallace	ˈwɔləs
-wallace's	ˈwɔləsəz
+wallace	ˈwɔlɪs
+wallace's	ˈwɔləsɪz
 wallach	ˈwɔlək
 wallack	ˈwɔlək
 wallander	ˈwɔləndɚ
@@ -120958,7 +120958,7 @@ waltrip	ˈwɔltrɪp
 walts	ˈwɔlts
 waltz	ˈwɔlts
 waltzer	ˈwɔltsɚ
-waltzes	ˈwɔltsəz
+waltzes	ˈwɔltsɪz
 waltzing	ˈwɔltsɪŋ
 walworth	ˈwɔlwɚθ
 walwyn	ˈwɔlwɪn
@@ -121310,7 +121310,7 @@ watchdogs	ˈwɑtʃˌdɔɡz
 watched	ˈwɑtʃt
 watcher	ˈwɑtʃɚ
 watchers	ˈwɑtʃɚz
-watches	ˈwɑtʃəz
+watches	ˈwɑtʃɪz
 watchful	ˈwɑtʃfəl
 watchin'	ˈwɑtʃɪn
 watching	ˈwɑtʃɪŋ
@@ -121395,7 +121395,7 @@ watson's	ˈwɑtsənz
 watsonville	ˈwɑtsənˌvɪl
 watt	ˈwɑt
 watt's	ˈwɑts
-wattage	ˈwɑtədʒ
+wattage	ˈwɑtɪdʒ
 wattenbarger	ˈwɔtɪnbɑrɡɚ
 wattenberg	ˈwɑtənbɚɡ
 wattenburg	ˈwɑtənbɚɡ
@@ -121484,7 +121484,7 @@ weakley	ˈwikli
 weakling	ˈwiklɪŋ
 weakly	ˈwikli
 weakness	ˈwiknəs
-weaknesses	ˈwiknəsəz
+weaknesses	ˈwiknəsɪz
 weaks	ˈwiks
 wealth	ˈwɛlθ
 wealthier	ˈwɛlθiɚ
@@ -121605,7 +121605,7 @@ wedell	ˈwɛdəl
 wedemeyer	ˈwɛdɪˌmaɪɚ
 wedge	ˈwɛdʒ
 wedged	ˈwɛdʒd
-wedges	ˈwɛdʒəz
+wedges	ˈwɛdʒɪz
 wedgestone	ˈwɛdʒˌstoʊn
 wedgewood	ˈwɛdʒˌwʊd
 wedgewood's	ˈwɛdʒˌwʊdz
@@ -122369,7 +122369,7 @@ wheelus	ˈwiləs
 wheelwright	ˈwilˌraɪt
 wheelwriter	ˈwilˌraɪtɚ
 wheeze	ˈwiz
-wheezes	ˈwizəz
+wheezes	ˈwizɪz
 wheezing	ˈwizɪŋ
 whelan	ˈwɛlən
 whelchel	ˈwɛltʃəl
@@ -122442,7 +122442,7 @@ whiny	ˈwaɪni
 whip	ˈwɪp
 whipkey	ˈwɪpˌki
 whiplash	ˈwɪˌplæʃ
-whiplashes	ˈwɪˌplæʃəz
+whiplashes	ˈwɪˌplæʃɪz
 whipp	ˈwɪp
 whippany	ˈwɪpəni
 whipped	ˈwɪpt
@@ -123536,7 +123536,7 @@ witch	ˈwɪtʃ
 witch's	ˈwɪtʃɪz
 witchcraft	ˈwɪtʃˌkræft
 witcher	ˈwɪtʃɚ
-witches	ˈwɪtʃəz
+witches	ˈwɪtʃɪz
 witchey	ˈwɪtʃi
 witchhunt	ˈwɪtʃˌhʌnt
 witching	ˈwɪtʃɪŋ
@@ -123588,7 +123588,7 @@ witness	ˈwɪtnəs
 witness'	ˈwɪtnəs
 witness's	ˈwɪtnəsɪz
 witnessed	ˈwɪtnəst
-witnesses	ˈwɪtnəsəz
+witnesses	ˈwɪtnəsɪz
 witnesses'	ˈwɪtnəsɪz
 witnessing	ˈwɪtnəsɪŋ
 witowski	vɪˈtɔfski
@@ -124220,7 +124220,7 @@ wreaks	ˈriks
 wreath	ˈriθ
 wreaths	ˈriθs
 wreck	ˈrɛk
-wreckage	ˈrɛkədʒ
+wreckage	ˈrɛkɪdʒ
 wrecked	ˈrɛkt
 wrecker	ˈrɛkɚ
 wrecking	ˈrɛkɪŋ
@@ -125904,8 +125904,8 @@ zook	ˈzʊk
 zoolander	ˈzuˌlændɚ
 zoolander's	ˈzuˌlændɚz
 zoological	ˌzuˈlɑdʒɪkəl
-zoologist	zoʊˈɑlədʒəst
-zoologists	zoʊˈɑlədʒəsts
+zoologist	zoʊˈɑlədʒɪst
+zoologists	zoʊˈɑlədʒɪsts
 zoology	zoʊˈɑlədʒi
 zoom	ˈzum
 zoomed	ˈzumd

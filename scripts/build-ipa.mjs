@@ -39,10 +39,52 @@ function isLegalOnset(bases) {
   return LEGAL_ONSETS.has(bases.join(" "));
 }
 
+/**
+ * CMU 把非重读音节的弱化元音一律记作 AH0，丢掉了 /ɪ/ 与 /ə/ 的区分（promise → P R AA M AH S，
+ * 词典里和 famous 的 -ous 同一个符号）。这里按拼写把它还原回主流词典的记法：
+ * - 屈折词尾 -ed / -es 按英语音系规则读 ɪ（ blasted ˈblæstɪd、promises ˈprɑmɪsɪz）
+ * - 词干后缀 -ist / -ice / -age / -ace / -ise / -ize / -id / -it 的弱读元音读 ɪ（image ˈɪmɪdʒ）
+ * - 其余（-ous / -ion / -al / -en / -on / -ent 等）确实是 ə，保持不动
+ * 只处理最后一个音节（及其前面的词干后缀音节），更早的弱读音节不动。
+ */
+const SHORT_I_SUFFIX = /(?:ist|ice|age|ace|ise|ize|id|it)$/;
+/** -ace 里的 ə 变体，主流词典也标 ə */
+const SCHWA_EXCEPTION = /(?:populace|grimace|terrace)$/;
+/** 屈折词尾：-es 只在咝音后是独立音节，-ed 只在 t/d 后是独立音节 */
+const INFLECTED = /(?:(?:[cszg]|ch|sh|ss)es|[td]ed)$/;
+/** 剥掉屈折后缀后的词干候选（只剥确定的那一层，避免截出伪词干） */
+const stems = (word) => [
+  word,
+  word.replace(/['’]s$/, ""),
+  word.replace(/s$/, ""),
+  word.replace(/e?d$/, ""),
+  word.replace(/ing$/, ""),
+];
+const isShortISuffix = (s) => SHORT_I_SUFFIX.test(s) && !SCHWA_EXCEPTION.test(s);
+
+/** 判断某个 AH0 是否该记作 ɪ */
+function isShortI(word, lastVowel, prevVowel, i) {
+  const isLast = i === lastVowel;
+  // 更早的弱读音节不动；倒数第二个只在孪生屈折音节前（promises 的 i）才判断
+  if (!isLast && (i !== prevVowel || !INFLECTED.test(word))) return false;
+  if (isLast && /[td]ed$/.test(word)) return true; // -ed 在 t/d 后读 ɪd
+  if (isLast && /(?:[cszg]|ch|sh|ss)es$/.test(word)) return true; // -es 在咝音后读 ɪz
+  return stems(word).some(isShortISuffix);
+}
+
 /** ARPAbet 音素串 → IPA；重音符号插到重读音节的起始辅音之前（sprite → ˈspraɪt） */
-function toIpa(arpabet) {
+function toIpa(word, arpabet) {
   const phones = arpabet.trim().split(/\s+/);
   const marks = new Map();
+
+  // 末两个元音的位置，用于判断弱读音节是否读 ɪ
+  const vowelIdx = [];
+  phones.forEach((p, i) => {
+    const m = /^([A-Z]+)/.exec(p);
+    if (m && VOWELS.has(m[1])) vowelIdx.push(i);
+  });
+  const lastVowel = vowelIdx.at(-1) ?? -1;
+  const prevVowel = vowelIdx.at(-2) ?? -1;
 
   phones.forEach((p, i) => {
     const m = /^([A-Z]+)([0-2])$/.exec(p);
@@ -68,7 +110,9 @@ function toIpa(arpabet) {
     const base = m ? m[1] : p;
     const stress = m ? m[2] : "";
     let ipa = MAP[base] ?? base.toLowerCase();
-    if (base === "AH" && stress === "0") ipa = "ə";
+    if (base === "AH" && stress === "0") {
+      ipa = isShortI(word, lastVowel, prevVowel, i) ? "ɪ" : "ə";
+    }
     if (base === "ER" && stress === "0") ipa = "ɚ";
     out.push(ipa);
   });
@@ -105,7 +149,7 @@ const lines = [];
 for (const [word, arpabet] of Object.entries(dictionary)) {
   // 跳过 WORD(2) 这类变体，保留主读音
   if (word.includes("(")) continue;
-  const ipa = toIpa(arpabet);
+  const ipa = toIpa(word, arpabet);
   if (ipa) lines.push(`${word}\t${ipa}`);
 }
 const seen = new Set(lines.map((l) => l.slice(0, l.indexOf("\t"))));
