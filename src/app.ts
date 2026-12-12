@@ -28,6 +28,7 @@ const state = {
   status: "" as "" | TermStatus,
   playingId: null as string | null,
   playingSlow: false,
+  dictPlaying: "" as "" | "play" | "slow",
   seqState: "idle" as SeqState,
   seqCurrentId: null as string | null,
   seqIndex: 0,
@@ -92,7 +93,7 @@ export function mountApp(root: HTMLElement): void {
     <div id="banners"></div>
     <div class="stats" id="stats"></div>
     <div class="toolbar">
-      <input id="search" class="search" type="search" placeholder="搜索代码 / 读法 / 含义 / 备注……" aria-label="搜索词条" />
+      <input id="search" class="search" type="search" placeholder="搜索词条，或输入英文词查读音……" aria-label="搜索词条或查读音" />
       <select id="filter-category" class="select" aria-label="按分类筛选"></select>
       <select id="filter-status" class="select" aria-label="按掌握状态筛选">
         <option value="">全部状态</option>
@@ -192,7 +193,21 @@ function wireEvents(root: HTMLElement): void {
       if (emptyBtn.dataset.empty === "add") openNewDialog();
       else if (emptyBtn.dataset.empty === "bulk") openBulkDialogForApp();
       else if (emptyBtn.dataset.empty === "clear") clearFilters();
-      else if (emptyBtn.dataset.empty === "add-dict") addFromDict();
+      return;
+    }
+    const dictBtn = (e.target as HTMLElement).closest("[data-dict]") as HTMLElement | null;
+    if (dictBtn) {
+      switch (dictBtn.dataset.dict) {
+        case "play":
+          void playDictionary(false);
+          break;
+        case "slow":
+          void playDictionary(true);
+          break;
+        case "add":
+          addFromDict();
+          break;
+      }
       return;
     }
     const actionBtn = (e.target as HTMLElement).closest("[data-action]") as HTMLElement | null;
@@ -371,13 +386,9 @@ function dictHit(): { code: string; speakText: string; ipa: string } | null {
 
 function renderList(): void {
   const filtered = getFiltered();
-  if (filtered.length > 0) {
-    listArea.innerHTML = `<ul class="term-list">${filtered.map(rowHtml).join("")}</ul>`;
-    return;
-  }
-  // 无结果时，若搜索词能被词典完整读出，给出「从词典添加」的出路
+  // 搜索词在词典里能读、但词库中没有这一条时，直接作为一条结果排在最前面
   const hit = dictHit();
-  if (state.data.terms.length === 0 && !hit) {
+  if (filtered.length === 0 && state.data.terms.length === 0 && !hit) {
     listArea.innerHTML = `
       <div class="empty">
         <h3>词库还是空的</h3>
@@ -389,17 +400,41 @@ function renderList(): void {
       </div>`;
     return;
   }
-  listArea.innerHTML = `
-    <div class="empty">
-      <h3>没有匹配词条</h3>
-      ${hit
-        ? `<p><b>${esc(hit.code)}</b> 不在词库中，词典读法 <span class="phonetic" title="IPA 音标">/${esc(hit.ipa)}/</span></p>`
-        : `<p>换个关键词，或清空筛选条件再试。</p>`}
-      <div class="modal-actions">
-        ${hit ? `<button type="button" class="btn btn-primary" data-empty="add-dict">添加到词库</button>` : ""}
-        <button type="button" class="btn${hit ? "" : " btn-primary"}" data-empty="clear">清空筛选</button>
+  if (filtered.length === 0 && !hit) {
+    listArea.innerHTML = `
+      <div class="empty">
+        <h3>没有匹配词条</h3>
+        <p>换个关键词，或清空筛选条件再试。</p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" data-empty="clear">清空筛选</button>
+        </div>
+      </div>`;
+    return;
+  }
+  listArea.innerHTML = `<ul class="term-list">${hit ? dictRowHtml(hit) : ""}${filtered.map(rowHtml).join("")}</ul>`;
+}
+
+/** 词典命中但词库中没有的搜索词，渲染为列表中的一条（不可编辑、不入库） */
+function dictRowHtml(hit: { code: string; speakText: string; ipa: string }): string {
+  const playing = state.dictPlaying;
+  return `
+    <li class="term-row term-row-dict${playing ? " playing" : ""}">
+      <div class="term-head">
+        <b class="dict-code">${esc(hit.code)}</b>
+        <span class="badge badge-dict">词典</span>
+        ${playing ? '<span class="term-playing-label">播放中</span>' : ""}
+        <div class="term-actions">
+          <button type="button" class="btn btn-small" data-dict="play">${playing === "play" ? "停止" : "播放"}</button>
+          <button type="button" class="btn btn-small" data-dict="slow">慢速</button>
+          <button type="button" class="btn btn-small btn-primary" data-dict="add">添加到词库</button>
+        </div>
       </div>
-    </div>`;
+      <div class="term-meta">
+        <span class="phonetic" title="IPA 音标">/${esc(hit.ipa)}/</span>
+        <span>读作 ${esc(hit.speakText)}</span>
+        <span>不在词库中，可试听后再决定是否添加</span>
+      </div>
+    </li>`;
 }
 
 function rowHtml(term: Term): string {
@@ -474,6 +509,7 @@ function playSingle(term: Term, slow: boolean): void {
     stopPlayback();
     return;
   }
+  state.dictPlaying = "";
   state.playingId = term.id;
   state.playingSlow = slow;
   renderList();
@@ -493,14 +529,48 @@ function stopPlayback(): void {
   stopSpeech();
   state.playingId = null;
   state.playingSlow = false;
+  state.dictPlaying = "";
   renderList();
   renderPlaybar();
+}
+
+let dictPlayToken = 0;
+
+/** 试听词典读法，不写库、不计练习次数 */
+async function playDictionary(slow: boolean): Promise<void> {
+  const hit = dictHit();
+  if (!hit) return;
+  const mode = slow ? "slow" : "play";
+  const wasPlaying = state.dictPlaying;
+  if (wasPlaying) stopDictionary();
+  if (wasPlaying === mode) return;
+  if (state.seqState !== "idle") stopPlayback();
+  const token = ++dictPlayToken;
+  state.dictPlaying = mode;
+  renderList();
+  const result = await speak(applySpeakOverrides(hit.speakText), {
+    voiceURI: state.data.settings.voiceURI,
+    rate: slow ? state.data.settings.slowRate : state.data.settings.rate,
+  });
+  if (result.error) toast(result.error, "error");
+  // 期间被停止或被别的播放取代时，状态已由对方重置，旧回调不能再改
+  if (token !== dictPlayToken) return;
+  state.dictPlaying = "";
+  renderList();
+}
+
+function stopDictionary(): void {
+  stopSpeech();
+  if (!state.dictPlaying) return;
+  state.dictPlaying = "";
+  renderList();
 }
 
 function startSequence(): void {
   const terms = getFiltered();
   if (terms.length === 0) return;
   stopSpeech();
+  state.dictPlaying = "";
   state.seqTotal = terms.length;
   state.seqIndex = 0;
   void seq.play(terms.map((t) => t.id), speakInSequence, state.data.settings.pauseBetweenTerms);

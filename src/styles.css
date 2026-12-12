@@ -153,6 +153,15 @@ button { font-family: inherit; }
   border-color: var(--accent);
   box-shadow: 0 0 0 2px var(--accent-weak);
 }
+/* 词典命中但未入库的搜索结果；左边框比其它行宽 2px，padding 同步收 2px 保持文字对齐 */
+.term-row-dict { border-left: 3px solid var(--accent); padding-left: 12px; }
+.dict-code {
+  font-family: var(--mono);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+.badge-dict { background: var(--accent-weak); color: var(--accent); }
 .term-head {
   display: flex;
   align-items: baseline;
@@ -243,7 +252,6 @@ button { font-family: inherit; }
   color: var(--muted);
 }
 .empty h3 { margin: 0 0 6px; color: var(--text); font-size: 16px; }
-.empty p b { color: var(--text); }
 .empty .modal-actions { justify-content: center; margin-top: 14px; }
 
 /* ---------- 底部播放条 ---------- */
